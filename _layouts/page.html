@@ -7,17 +7,18 @@ layout: global
     <div class="columns is-centered">
       <div class="column is-three-quarters-tablet is-two-thirds-desktop has-text-centered">
         <h1 class="title is-1">{{page.title}}</h1>
-        <h2 class="title is-6">
-          <!-- Events -->
-          {% assign events=site.events | where:"lang", page.lang | sort:'event-date' | reverse %}
-          {% for item in events %}
-            {% if page.categories contains item.ref %}
-              {% assign partof=true %}
+        {% assign events = site.events | where: "lang", page.lang | sort: "event-date" | reverse %}
+        {% assign related = events | where_exp: "event", "page.categories contains event.ref" %}
+        {% if related.size > 0 %}
+          <h2 class="title is-6">
+            {% for item in related %}
               <a href="{{site.baseurl}}{{item.url}}">{{item.title}}</a>
-            {% endif %}
-          {% endfor %}
-        </h2>
-        <p class="title is-5 ingress">{{page.ingress-text}}</p>
+            {% endfor %}
+          </h2>
+        {% endif %}
+        {% if page.ingress-text and page.ingress-text != "" %}
+          <p class="title is-5 ingress">{{page.ingress-text}}</p>
+        {% endif %}
       </div>
     </div>
 
@@ -26,8 +27,6 @@ layout: global
         <div class="content">
           {{content}}
         </div>
-
-
 
         <!-- Contact -->
         {% if page.contact %}
@@ -45,13 +44,13 @@ layout: global
                 {% if item.organisation %}
                   <h4 class="has-text-weight-bold"><a href="{{item.organisation-link}}">{{item.organisation}}</a></h4>
                 {% endif %}
-                <p>
-                  {% if item.text %}
-                  {{item.text}}<br>
-                  {% endif %}
-                  {% if item.phone %}{{item.phone}}<br>{% endif %}
-                  <a href="mailto:{{item.mail}}">{{item.mail}}</a>
-                </p>
+                {% if item.text or item.phone or item.mail %}
+                  <p>
+                    {% if item.text %}{{item.text}}<br>{% endif %}
+                    {% if item.phone %}{{item.phone}}<br>{% endif %}
+                    {% if item.mail and item.mail != "" %}<a href="mailto:{{item.mail}}">{{item.mail}}</a>{% endif %}
+                  </p>
+                {% endif %}
               </div>
             </div>
           {% endfor %}
@@ -62,14 +61,12 @@ layout: global
 </article>
 
 <!-- Part of Event -->
-{% if partof %}
+{% if related.size > 0 %}
   <section class="section is-medium has-background-light">
     <div class="container">
       <h2 class="section-title title has-text-centered">{{site.t[page.lang].project-events}}</h2>
-      {% for item in events %}
-        {% if page.categories contains item.ref %}
-          {% include events.html %}
-        {% endif %}
+      {% for item in related %}
+        {% include events.html %}
       {% endfor %}
     </div>
   </section>
