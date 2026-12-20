@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Import Medium posts listed in scripts/medium-blog-urls.txt into _blog/.
+Import Medium posts listed in scripts/medium-blog-urls.txt into content/blog/.
 
 Prefers full HTML from the publication RSS feed when available; otherwise
 attempts a best-effort page fetch (may fail under Cloudflare).
@@ -30,8 +30,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_URLS = ROOT / "scripts" / "medium-blog-urls.txt"
-BLOG_DIR = ROOT / "_blog"
-UPLOAD_DIR = ROOT / "_uploads" / "blog"
+BLOG_DIR = ROOT / "content" / "blog"
+UPLOAD_DIR = ROOT / "static" / "uploads" / "blog"
 CACHE_DIR = ROOT / "tmp" / "medium-cache"
 RSS_URL = "https://medium.com/feed/civictechsweden"
 UA = (
@@ -379,10 +379,8 @@ def write_post(entry: dict, slug: str) -> Path:
     lang = entry["lang"]
     ref = KNOWN_REFS.get(mid or "", "")
     date: datetime = entry["date"]
-    date_str = date.strftime("%Y-%m-%d %H:%M:%S %z")
-    if date_str.endswith("0000"):
-        # normalize +0000 → +00:00 for readability
-        date_str = date.astimezone(timezone.utc).strftime("%Y-%m-%d %H:%M:%S +00:00")
+    if date.tzinfo is None:
+        date = date.replace(tzinfo=timezone.utc)
 
     tags = entry.get("tags") or []
     tags_yaml = "[" + ", ".join(yaml_quote(t) for t in tags) + "]" if tags else "[]"
@@ -390,18 +388,14 @@ def write_post(entry: dict, slug: str) -> Path:
     excerpt = excerpt_from_body(body)
     image = entry.get("image") or ""
 
-    # file name: include lang suffix for non-default en twin
-    fname = f"{date.strftime('%Y-%m-%d')}-{slug}"
-    if lang == "en":
-        fname += "-en"
-    path = BLOG_DIR / f"{fname}.md"
+    path = BLOG_DIR / f"{slug}.{lang}.md"
 
     fm = [
         "---",
         f"title: {yaml_quote(entry['title'])}",
-        f"date: {date.strftime('%Y-%m-%d %H:%M:%S %z') if date.tzinfo else date.strftime('%Y-%m-%d %H:%M:%S') + ' +00:00'}",
-        f"lang: {lang}",
-        f"ref: {ref}" if ref else "ref:",
+        f"date: {date.isoformat()}",
+        *([f"translationKey: {ref}"] if ref else []),
+        *([f"url: /blog/{slug}-en/"] if lang == "en" else []),
         f"author: {yaml_quote(entry.get('author') or 'Civic Tech Sweden')}",
         f"tags: {tags_yaml}",
         f"excerpt: {yaml_quote(excerpt)}",
@@ -412,18 +406,6 @@ def write_post(entry: dict, slug: str) -> Path:
         "",
         body,
     ]
-    # Fix date format to always have colon in offset if possible
-    # Python %z gives +0000; Jekyll accepts it. Leave as iso-like:
-    dt = entry["date"]
-    if dt.tzinfo:
-        off = dt.strftime("%z")
-        if len(off) == 5:
-            off = off[:3] + ":" + off[3:]
-        date_line = f"date: {dt.strftime('%Y-%m-%d %H:%M:%S')} {off}"
-    else:
-        date_line = f"date: {dt.strftime('%Y-%m-%d %H:%M:%S')} +00:00"
-    fm[2] = date_line
-
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n".join(fm), encoding="utf-8")
     return path
