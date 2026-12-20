@@ -19,7 +19,7 @@ links:
 - title: Facebook-event
   url: https://www.facebook.com/events/1095747704218072/
 - title: LinkedIn-event
-  url: 'https://www.linkedin.com/events/6729357955197632512/ '
+  url: 'https://www.linkedin.com/events/6729357955197632512/'
 
 translationKey: workshop-remissvar
 ---

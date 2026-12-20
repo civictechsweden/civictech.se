@@ -12,7 +12,7 @@ event_date_desc: 13 oktober 2020 kl 10-12
 place: Online
 links:
 - title: Anmälan
-  url: 'https://www.goto10.se/evenemang/utfragning-kring-oppna-data-utredningen/ '
+  url: 'https://www.goto10.se/evenemang/utfragning-kring-oppna-data-utredningen/'
 - title: Facebook-event
   url: https://www.facebook.com/events/396254608435657
 - title: LinkedIn-event
