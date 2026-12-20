@@ -13,6 +13,14 @@ const anchors = new Map();
 const links = [];
 const failures = new Set();
 
+// Catch missing language builds and redirects even when no other page links to them.
+for (const path of [
+  '/index.html', '/en/index.html', '/404.html', '/calendar/index.html',
+  '/sitemaps.xml', '/sv/sitemaps.xml', '/en/sitemaps.xml', '/CNAME',
+]) {
+  if (!files.has(path)) failures.add('Missing ' + path);
+}
+
 function visit(node, page) {
   if (node.attrs) {
     const attrs = Object.fromEntries(node.attrs.map(a => [a.name, a.value]));
@@ -21,6 +29,10 @@ function visit(node, page) {
       return;
     }
     if (attrs.id) anchors.get(page).add(attrs.id);
+    if (node.tagName === 'img' && attrs.src?.startsWith('/') &&
+        !(Number(attrs.width) > 0 && Number(attrs.height) > 0)) {
+      failures.add(page + ' → missing image dimensions: ' + attrs.src);
+    }
     if (attrs.property === 'og:image' || attrs.name === 'twitter:image') {
       if (!/^https?:\/\/.+\.(jpe?g|png|webp)(\?|$)/i.test(attrs.content)) {
         failures.add(page + ' → invalid social image: ' + attrs.content);
