@@ -26,6 +26,8 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm run check
+      - name: Check homepage scores with Lighthouse
+        run: npx --yes @lhci/cli@0.18.0 autorun --config=scripts/lighthouserc.json
       - uses: actions/upload-pages-artifact@v5
         if: github.ref == 'refs/heads/main'
 

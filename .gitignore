@@ -7,3 +7,4 @@ path/
 bower_components/
 node_modules/
 tmp/
+.lighthouseci/
