@@ -25,7 +25,7 @@ contact:
   organisation_link: https://www.ri.se
 group: civictechplatform
 events:
-- event: _events/govtech-day-2020.md
+- event: govtechday2020
 translationKey: digifysiska-vardkontakter
 ---
 

@@ -28,7 +28,7 @@ contact:
   organisation_link: https://www.smartakartan.se
 group: goteborg
 events:
-- event: _events/hackathon-2-en.md
+- event: hackathon-2
 
 translationKey: smartakartan
 ---

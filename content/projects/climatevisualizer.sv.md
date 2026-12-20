@@ -14,7 +14,7 @@ contact:
   organisation: klimatsekretariatet.se
   organisation_link: https://www.klimatsekretariatet.se/
 events:
-- event: _events/how-can-data-help-fight-climate-change.md
+- event: climatedata
 group: civictechplatform
 translationKey: climatevisualizer
 ---

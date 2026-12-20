@@ -144,7 +144,7 @@ Vårt förslag:
 
 > När information för vidareutnyttjande görs tillgänglig ska myndigheten eller det offentliga företaget digitalt publicera en beskrivning av informationen i en centralt åtkomlig förteckning, tillsammans med tillhörande metadata.
 
-### 3 kap. Handläggning av begäran om vidareutnyttjande och beslut om vidareutnyttjande
+### 3 kap. Handläggning av begäran om vidareutnyttjande och beslut om vidareutnyttjande {#3-kap-handläggning-av-begäran-om-vidareutnyttjande-och-beslut-om-vidareutnyttjande}
 
 Införandet av “begäran om vidareutnyttjande” är välkommet och vi tolkar det som att det i praktiken kommer leda till att handlingar som begärs ut under TF/OSL och som får tillgängliggöras kommer tillhandahållas elektroniskt i många fall. Detta är väldigt positivt. Sverige har tidigare haft en försiktig inställning till elektroniskt utlämnande av handlingar och vi befarar att denna möjlighet inte kommer infrias i praktiken och vill uppmärksamma lagstiftaren på att det är viktigt att intentionen är tydlig för att effekten ska uppnås. Små förändringar i formuleringar kan få konstruktionen att falla samman och det måste bevakas och undvikas.
 
@@ -160,7 +160,7 @@ Regeringen bör i förslag till Riksdagen förtydliga att villkor för användni
 
 Begäran om viss licenstyp behöver alltså räknas som “tillhandahålls på ett sätt”.
 
-### 4 kap. Krav på format
+### 4 kap. Krav på format {#4-kap-krav-påformat}
 
 Utredningen har valt att skilja på hur olika typer av information ska tillhandahållas. Vi ställer oss frågande till anledningen till och nyttan med det. Kraven på tillhandahållande av olika typer av information bör vara så enhetliga som möjligt för att minimera risken för tidskrävande, kostsamma och felaktiga tolkningar och överklaganden som medför minskade eller uteblivna nyttor.
 
@@ -246,7 +246,7 @@ Vi föreslår därför, i enlighet med den rekommendation om öppna licenser fö
 
 När täckning av marginalkostnaderna eller full kostnadstäckning tillåts (se 2 §) borde lagen precisera att avgifter som tas ut bör fastställas i enlighet med objektivt, öppet redovisade och kontrollerbara kriterier i enlighet med EU-direktivets text (se skäl 36 i inledningen av Direktivet). Regleringen i 6 § är inte så omfattande som direktivet kräver och bör utökas.
 
-### 8 kap. Överklagande
+### 8 kap. Överklagande {#8-kap-överklagande}
 
 Vi anser att det även ska vara möjligt att överklaga ett beslut om tilldelning av en exklusiv rättighet innan det träder i kraft enligt 7 kapitlet om det på ett oönskat sätt begränsar möjligheten till vidareutnyttjande av öppna data.
 
