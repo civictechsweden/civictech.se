@@ -67,50 +67,18 @@ defaults:
       is_post: true
       layout: page
       lang: sv
-      ref:
-      excerpt:
-      ingress-text:
-      image:
-      links:
-        - title:
-          url:
-      contact:
-        - name:
-          image:
-          text:
-          mail:
-          organisation:
-          organisation-link:
   - scope:
       path: ""
       type: events
     values:
       layout: event
       lang: sv
-      ref:
-      group:
-      image:
-      excerpt:
-      ingress-text:
-      event-date:
-      event-date-desc:
-      place:
-      links:
-        - title:
-          url:
-          style:
   - scope:
       path: ""
       type: blog
     values:
       layout: blog
       lang: sv
-      ref:
-      author:
-      excerpt:
-      image:
-      medium_url:
-      tags: []
 permalink: /projects/:title/
 description: Hackathons och Meetups för Sveriges Civic Tech-community
 plugins:
