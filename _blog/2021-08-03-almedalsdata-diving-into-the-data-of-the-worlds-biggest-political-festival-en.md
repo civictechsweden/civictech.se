@@ -15,7 +15,7 @@ medium_id: 267eb6865860
 
 For those who don’t know about it, Almedalsveckan is a political festival taking place every year on the first week of July in Visby, a cute town on the island of Gotland. It was initiated around 50 years ago by then education minister Olof Palme and has now grown to be what I believe is the biggest political festival in the world. Thousands of events, tens of thousands of attendees and about every important Swedish political or economical stakeholder!
 
-![](https://cdn-images-1.medium.com/max/1024/1*HK8uBoJMxHsmRjSC2IzDCQ.jpeg)
+![](/uploads/blog/almedalsdata-diving-into-the-data-of-the-worlds-biggest-political-festival-en/01.webp)
 *Annie Lööf holds her party speech at Almedalen on the 4th of July 2018 (CC-BY 4.0 Pierre Mesure)*
 
 Ever since I arrived to Sweden, I’ve been fascinated by **Almedalsveckan**. I’ve been there every year up to the pandemic and it quickly became part of my Swedish summers. I can safely say it helped me a lot to understand the Swedish society, its political system and culture. I still remember how amazed I was the first year I attended. I could barely speak Swedish but I already managed to speak to two ministers and a few MPs (not sure they understood me 😁).
@@ -24,7 +24,7 @@ As my local network and my understanding of the system grew, I also learnt to se
 
 ### The festival program
 
-![](https://cdn-images-1.medium.com/max/1024/1*3g8quSm_6pLAU3kycwxFkA.jpeg)
+![](/uploads/blog/almedalsdata-diving-into-the-data-of-the-worlds-biggest-political-festival-en/02.webp)
 *Programs from 2017 and 2018 (CC-BY 4.0 Pierre Mesure)*
 
 One object that always fascinated me is that thick program that you get handed when you exit the boat and enter Visby’s city center for the first time. A long list of all the events (actually, all the public events but it took me some time to understand it) that I had to religiously browse to make my own list.
@@ -63,24 +63,24 @@ In the same spirit, it could also help to identify some revolving doors:
 
 For now, I’ve only gathered a few interesting statistics such as the amount of events per year:
 
-![](https://cdn-images-1.medium.com/max/1024/1*q5ha6veqX5dl-sQy3J5yQw.png)
+![](/uploads/blog/almedalsdata-diving-into-the-data-of-the-worlds-biggest-political-festival-en/03.webp)
 *Number of events per year (CC-BY 4.0 Pierre Mesure)*
 
 After a stable growth over the past ten years, culminating in the 50th anniversary of the festival (and election year), Almedalsveckan was simply cancelled in 2020 before reappearing in a much humbler digital 2021 edition.
 
 The 10 most active organisers and the 10 most popular event categories:
 
-![](https://cdn-images-1.medium.com/max/1024/1*ubKEwkEh3D__rjw2oEAAbw.png)
+![](/uploads/blog/almedalsdata-diving-into-the-data-of-the-worlds-biggest-political-festival-en/04.webp)
 *Number of event per organiser and per category, top 10 (CC-BY 4.0 Pierre Mesure)*
 
 And finally, maybe the one piece of information you couldn’t live without!? The proportion of events offering food to attendees, available since 2011!
 
-![](https://cdn-images-1.medium.com/max/1024/1*n8kR41tGuISEuluGKt4mNw.png)
+![](/uploads/blog/almedalsdata-diving-into-the-data-of-the-worlds-biggest-political-festival-en/05.webp)
 *Proportion of events offering food per year (CC-BY 4.0 Pierre Mesure)*
 
 The amount of events locking people with a free breakfast/fika seems to be steadily decreasing since the beginning of the 2010s. The first pandemic Almedalsveckan reaches a bottom of only 4 events with food in 2021.
 
-![](https://cdn-images-1.medium.com/max/1024/1*eI6TqmjSaUuxJze3oJ3rNw.jpeg)
+![](/uploads/blog/almedalsdata-diving-into-the-data-of-the-worlds-biggest-political-festival-en/06.webp)
 *Wraps that will soon be eaten, Almedalsveckan 2017 (CC-BY 4.0 Pierre Mesure)*
 
 ### Now, your turn!

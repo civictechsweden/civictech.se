@@ -23,7 +23,7 @@ We also gathered a list of all the tools discussed in this lab, which you will f
 
 ### Ouishare (Francesca Pick)
 
-![](https://cdn-images-1.medium.com/max/1024/1*SH2WUNsAjl1S_3pMubCYfw.jpeg)
+![](/uploads/blog/tools-to-build-community-civic-tech-lab-2-en/01.webp)
 *CC-BY-SA stefanoborghi.com*
 
 Francesca is now a partner at [GreaterThan](https://greaterthan.works) but she is also one of the co-founders of [Ouishare Fest](https://www.ouisharefest2021.com), the Ouishare community’s biggest event. She has spent many years working in the collective and developing its international community.
@@ -32,19 +32,19 @@ She starts by introducing the trinity of communication tools. It’s a way of ca
 
 These three categories have their own advantages and should be used for different purposes.
 
-![](https://cdn-images-1.medium.com/max/1024/1*TOSIcVU1nv6LVZBSUJkgbA.jpeg)
+![](/uploads/blog/tools-to-build-community-civic-tech-lab-2-en/02.webp)
 *CC BY-SA thehum.org*
 
 In the case of Ouishare, Francesca picks a concrete example of a project she would like to organise. The community needs to decide how to spend money to organise a project in a democratic way. The main tool used for that is [Cobudget](https://cobudget.co/), which makes it easy to send money, to vote and to see all steps of the process.
 
-![](https://cdn-images-1.medium.com/max/1024/1*MyKe0WrNh1kCUAoDaPYLgg.png)
+![](/uploads/blog/tools-to-build-community-civic-tech-lab-2-en/03.webp)
 *A bucket in Ouishare’s cobudget (CC Ouishare, read more in the handbook)*
 
 But Cobudget is not the only tool used in the process.
 
 To gather people to participate. Francesca reaches out to people in the [Telegram](https://telegram.org) channel of the group. In her message, she asks people to join her in a deliberation phase on [Loomio](http://loomio.org) where they can discuss in a dedicated thread and use the built-in functions to reach a decision through consent decision-making. Finally, the knowledge coming out of these discussions is documented in a more permanent way in the [Ouishare handbook](https://handbook.ouishare.net), a wiki built using [Gitbook](http://gitbook.com).
 
-![](https://cdn-images-1.medium.com/max/1024/1*1xBzxliBSAOZsVypbvLQWQ.png)
+![](/uploads/blog/tools-to-build-community-civic-tech-lab-2-en/04.webp)
 *Ouishare’s handbook built using Gitbook*
 
 The process is not linear, Francesca and the other participants do a lot of back and forth between the tools. Over the years, the community of Ouishare has tried many of them and continues to evolve.
@@ -65,7 +65,7 @@ She gives three tasks to do as homework after the session:
 
 ### The Borderland, Blivande, Edgeryders (Hugi Ásgeirsson)
 
-![](https://cdn-images-1.medium.com/max/200/0*40sxjgatVKfzf8cu.jpeg)
+![](/uploads/blog/tools-to-build-community-civic-tech-lab-2-en/05.webp)
 *Hugi Ásgeirsson (CC Edgeryders)*
 
 Hugi’s mission is to find ways to build sustainable communities. He is a co-founder of [Blivande](https://www.blivande.com/), co-director of [Edgeryders](https://edgeryders.eu/) and a co-creator of [The Borderland](http://theborderland.se/). Today, he tells us about the way The Borderland and Blivande are organised.
@@ -86,12 +86,12 @@ Because you have to be where your community is, says Hugi. In the case of The Bo
 
 Hugi shows a great example of decentralised problem-solving. A few years ago, the yearly event of The Borderland lost its location only 6 weeks before taking place. Members of the community immediately started to scout for new places, to adapt the event to new constraints… Without any hierarchy, a new location was found and approved and the event could take place. All the discussions were held in the open on the Borderland’s Loomio platform so that the community could follow. They are still available today.
 
-![](https://cdn-images-1.medium.com/max/1024/1*Pwc-iZsPJwjbKRrkMeRE3A.png)
+![](/uploads/blog/tools-to-build-community-civic-tech-lab-2-en/06.webp)
 *Discussions to relocate the event in 2018 (CC Hugi Ásgeirsson)*
 
 In addition to Loomio, The Borderland has been using homemade tools to create what they call Dreams and Realities. They have now been gathered in a project called [Plato](https://www.platoproject.org/), driven by Edgeryders, Blivande and Stockholm University with funds from Vinnova’s civic tech call. The result is a range of tools where members of any community co-creating a place or event can plan and co-budget projects (dreams) and map the needs and responsibilities of the community to make those projects happen (realities).
 
-![](https://cdn-images-1.medium.com/max/1024/1*WU9zKUFZ5G1nGwmBTigdhw.png)
+![](/uploads/blog/tools-to-build-community-civic-tech-lab-2-en/07.webp)
 *Plato Ideas*
 
 Hugi takes another example: Blivande. Blivande is a house for participatory culture in Frihamnen in Stockholm. People living and working there form a small community and they also use various tools to organise. One of them is [Discourse](https://discourse.org), an online forum on which users discuss in threads.
@@ -112,13 +112,13 @@ The homework given by Hugi is:
 
 ### Collective Tools (Petter Joelsson)
 
-![](https://cdn-images-1.medium.com/max/361/1*9YEGOAj897hFLAHmv6EdbQ.jpeg)
+![](/uploads/blog/tools-to-build-community-civic-tech-lab-2-en/08.webp)
 
 Finally, Petter is our final guest to talk about [Collective Tools](http://collective.tools), a project started to help put all these tools in the hands of communities, nonprofits and other organisations which don’t have the technical resources but still want to keep control over the systems and their data.
 
 Collective Tools is a cooperative in which members pay to get access to tools such as Nextcloud, Rocket.Chat or Discourse. The tools are maintained by the team and they don’t need to care about servers and updates. More importantly, members decide together on where the cooperative is going.
 
-![](https://cdn-images-1.medium.com/max/1024/1*S-y21iVxNyr7AmLZWNXfNA.png)
+![](/uploads/blog/tools-to-build-community-civic-tech-lab-2-en/09.webp)
 *CC collective.tools*
 
 ### How do you get started?

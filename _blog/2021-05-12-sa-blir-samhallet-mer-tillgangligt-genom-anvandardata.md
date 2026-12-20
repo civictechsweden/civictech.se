@@ -11,7 +11,7 @@ medium_url: https://medium.com/civictechsweden/s%C3%A5-blir-samh%C3%A4llet-mer-t
 medium_id: cddcb59cf351
 ---
 
-![](https://cdn-images-1.medium.com/max/1024/1*OLl3SdNm503VXX_23yPQTA.jpeg)
+![](/uploads/blog/sa-blir-samhallet-mer-tillgangligt-genom-anvandardata/01.webp)
 *Handiscovers projekt i Malmö handlar om att förbättra datan kring tillgänglighet för människor med funktionsvariationer. Foto: Handiscover*
 
 **Det är inte alltid så lätt att veta hur man kan ta sig runt i samhället när man har olika funktionsvariationer. Sebastian Mutsson, CTO på företaget Handiscover vill med hjälp av användargenererad data förbättra tillgänglighetsinformationen i samhället. Och startskottet går i Malmö.**
@@ -24,7 +24,7 @@ Nu vill de bygga en teknisk lösning där användarna själva kan bidra med aktu
 
 – Verkligheten ska stämma med den information som ges av offentliga miljöers tillgänglighet. Först kontaktade vi olika intresseföreningar för att se om de kunde bidra, men de hade inga möjligheter att skala upp en sån här lösning. Tidigare har vi jobbat mycket operativt på den privata sidan där vi har byggt en kommersiell produkt, men vi vill även göra nytta på den offentliga sidan.
 
-![](https://cdn-images-1.medium.com/max/1024/1*sXzgo-KvCIIQhRUMClVOQw.jpeg)
+![](/uploads/blog/sa-blir-samhallet-mer-tillgangligt-genom-anvandardata/02.webp)
 *Stämmer verkligheten överens med den information som finns?*
 
 Det Sebastian menar är [Handiscovers](http://www.handiscover.com) söktjänst på nätet för tillgängliga hotell- och lägenheter över hela världen, ungefär som hotels.com.

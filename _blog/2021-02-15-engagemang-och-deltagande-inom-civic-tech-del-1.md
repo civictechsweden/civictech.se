@@ -31,7 +31,7 @@ Civic tech-projekt befinner sig ofta i ett mellanrum när det gäller det deltag
 
 ### Delaktighetstrappan
 
-![](https://cdn-images-1.medium.com/max/392/1*eBWsw6Jj19JuRJgiCcM00A.png)
+![](/uploads/blog/engagemang-och-deltagande-inom-civic-tech-del-1/01.webp)
 *Ladder of Participation (Arnstein 1969)*
 
 ### Ursprung
@@ -64,7 +64,7 @@ Medborgarmakt är den sista nivån där medborgarna själva driver en utveckling
 
 ### SKR:s delaktighetstrappa
 
-![](https://cdn-images-1.medium.com/max/675/1*DcS2RkVB9_I4zcKOswsMfw.png)
+![](/uploads/blog/engagemang-och-deltagande-inom-civic-tech-del-1/02.webp)
 *SKR:s (f.d.SKL) delaktighetstrappa (2009). Bild från Uppsala Kommuns hemsida.*
 
 En annan delaktighetstrappa som är inspirerad av Arnstein och som använts mycket i Sverige är SKR:s delaktighetstrappa. Den är mer skriven utifrån perspektivet hos en godhjärtad och välvillig kommun som vill förstå möjligheterna för medborgarengagemang och är som ett smörgåsbord av möjligheter som alla har för- och nackdelar.

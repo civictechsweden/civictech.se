@@ -15,7 +15,7 @@ medium_id: 760a46ed3b3c
 
 För de som inte vet är **Almedalsveckan** en politisk festival som äger rum varje år under julis första vecka i Visby, en mysig stad på Gotland. Det initierades för cirka 50 år sedan av dåvarande utbildningsminister Olof Palme och har nu vuxit till att bli vad jag tror är världens största politiska festival. Tusentals event, tiotusentals deltagare och nästan alla viktiga svenska politiker och ekonomiska intressen!
 
-![](https://cdn-images-1.medium.com/max/1024/1*HK8uBoJMxHsmRjSC2IzDCQ.jpeg)
+![](/uploads/blog/almedalsdata-diving-into-the-data-of-the-worlds-biggest-political-festival-en/01.webp)
 *Annie Lööf håller sitt partiledartal i Almedalen den 4 juli 2018 (CC-BY 4.0 Pierre Mesure)*
 
 Sedan jag kom till Sverige har jag varit fascinerad av Almedalsveckan. Jag var där varje år fram till pandemin och det blev snabbt en del av mina svenska somrar. Jag kan nog säga att det hjälpte mig mycket att förstå det svenska samhället, det politiska systemet och en del landets kultur. Jag minns fortfarande hur förvånad jag var 2017 när jag först deltog. Jag kunde knappt svenska men lyckades redan prata med två ministrar och några riksdagsledamöter (inte säkert att de förstod mig 😁).
@@ -24,7 +24,7 @@ Småningom fick jag även se festivalens mörkare sidor, vilken plats lobbying o
 
 ### Festivalprogrammet
 
-![](https://cdn-images-1.medium.com/max/1024/1*3g8quSm_6pLAU3kycwxFkA.jpeg)
+![](/uploads/blog/almedalsdata-diving-into-the-data-of-the-worlds-biggest-political-festival-en/02.webp)
 *Program från 2017 och 2018 (CC-BY 4.0 Pierre Mesure)*
 
 Ett föremål som alltid fascinerat mig är det tjocka **programmet** som en får när en lämnar båten och kommer in i Visby centrum för första gången. En lång lista över alla event (fast bara de offentliga event, skulle jag senare förstå) som jag religiöst bläddrade i för att göra min egen lista.
@@ -63,24 +63,24 @@ På samma sätt kan det också hjälpa till att identifiera några svängdörrar
 
 För tillfället har jag bara samlat några intressanta statistik, till exempel antalet event per år:
 
-![](https://cdn-images-1.medium.com/max/1024/1*q5ha6veqX5dl-sQy3J5yQw.png)
+![](/uploads/blog/almedalsdata-diving-into-the-data-of-the-worlds-biggest-political-festival-en/03.webp)
 *Antal event per år (CC-BY 4.0 Pierre Mesure)*
 
 Efter en stabil tillväxt under de senaste tio åren, som kulminerade på festivalens 50-årsjubileum (också ett valår), ställdes in Almedalsveckan helt 2020 innan den kom tillbaka i en mycket mindre skala 2021.
 
 Här finns de 10 mest aktiva arrangörerna och de 10 mest populära ämnena:
 
-![](https://cdn-images-1.medium.com/max/1024/1*ubKEwkEh3D__rjw2oEAAbw.png)
+![](/uploads/blog/almedalsdata-diving-into-the-data-of-the-worlds-biggest-political-festival-en/04.webp)
 *Antal event per arrangör och per ämne, topp 10 (CC-BY 4.0 Pierre Mesure)*
 
 Och till slut informationen du behövde mest idag!? Andelen event som erbjöd mat, sedan 2011!
 
-![](https://cdn-images-1.medium.com/max/1024/1*n8kR41tGuISEuluGKt4mNw.png)
+![](/uploads/blog/almedalsdata-diving-into-the-data-of-the-worlds-biggest-political-festival-en/05.webp)
 *Andel event som erbjuder mat per år (CC-BY 4.0 Pierre Mesure)*
 
 Andelen event som låser människor med gratis frukost/fika verkar minska sedan början av 2010-talet. Den första pandemi-Almedalsveckan når en djup botten med endast 4 event 2021.
 
-![](https://cdn-images-1.medium.com/max/1024/1*eI6TqmjSaUuxJze3oJ3rNw.jpeg)
+![](/uploads/blog/almedalsdata-diving-into-the-data-of-the-worlds-biggest-political-festival-en/06.webp)
 *Wraps som snart ska ätas, Almedalsveckan 2017 (CC-BY 4.0 Pierre Mesure)*
 
 ### Nu är det din tur!
