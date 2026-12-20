@@ -75,14 +75,13 @@
   <body id="{{page.id}}">
     {{ content }}
 
-    <!-- JavaScript -->
-    <script src='{{ "/assets/js/jquery-3.7.1.slim.min.js" | prepend: full_base_url }}'></script>
     <script>
-      $(document).ready(function () {
-        $(".navbar-burger").click(function () {
-          $(".navbar-burger").toggleClass("is-active");
-          $(".navbar-menu").toggleClass("is-active");
-        });
+      const toggle = document.querySelector(".navbar-burger");
+      const menu = document.getElementById(toggle.getAttribute("aria-controls"));
+      toggle.addEventListener("click", () => {
+        const open = menu.classList.toggle("is-active");
+        toggle.classList.toggle("is-active", open);
+        toggle.setAttribute("aria-expanded", String(open));
       });
     </script>
   </body>
