@@ -42,6 +42,10 @@ function visit(node, page) {
 }
 
 for (const page of files) {
+  if (page.endsWith('/manifest.json')) {
+    const manifest = JSON.parse(readFileSync(join(root, page), 'utf8'));
+    for (const icon of manifest.icons ?? []) links.push([page, icon.src]);
+  }
   if (!page.endsWith('.html')) continue;
   anchors.set(page, new Set());
   visit(parse(readFileSync(join(root, page), 'utf8')), page);
