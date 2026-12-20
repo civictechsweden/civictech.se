@@ -26,7 +26,9 @@ layout: global
             <div class="content">
               {{content}}
 
-              {% include form.html %}
+              {% if page.form.size > 0 %}
+                {% include form.html %}
+              {% endif %}
             </div>
           </div>
         </div>
