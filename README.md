@@ -8,8 +8,7 @@ If you want to add or edit content, open a pull request, [open an issue](https:/
 
 Requires **Ruby 3.4+**, **Bundler**, and **Node.js 20+** (for [Bulma](https://bulma.io)).
 
-If you use `rbenv` / `asdf` / RVM and want to match CI exactly: **Ruby 3.4.2** (see [`.ruby-version`](.ruby-version)).  
-Without a version manager, any system Ruby **3.4+** works after `bundle install`.
+To match CI, use the Ruby version pinned in [`.ruby-version`](.ruby-version) with `rbenv`, `asdf` or RVM.
 
 ```bash
 npm install
