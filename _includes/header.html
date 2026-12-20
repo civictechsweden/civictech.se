@@ -1,4 +1,9 @@
-<section class="hero is-info hero-cts is-medium hero-image" {% if page.image %} style="background-image:url('{{site.baseurl}}{{page.image}}');" {% endif %}>
+<section class="hero is-info hero-cts is-medium hero-image">
+  {% if page.image and page.image != "" %}
+    <img class="hero-background" src="{{ site.baseurl }}{{ page.image | escape }}" alt="" fetchpriority="high">
+  {% else %}
+    <img class="hero-background" src="{{ site.baseurl }}/assets/images/hero.jpg" width="1280" height="854" alt="" fetchpriority="high">
+  {% endif %}
   <!-- Hero head: will stick at the top -->
   <div class="hero-head">
     <nav class="navbar">
