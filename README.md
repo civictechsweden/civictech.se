@@ -1,115 +1,47 @@
 # civictech.se
 
-Website for [Civic Tech Sweden](https://civictech.se), the Swedish network for civic tech.
+[Civic Tech Sweden](https://civictech.se) is the Swedish network for civic tech.
 
-If you want to add or edit content, open a pull request, [open an issue](https://github.com/civictechsweden/civictech.se/issues), or ask in [Matrix](https://app.element.io/#/room/#civictechse:matrix.org) / hello(at)civictech.se if you prefer not to edit the repo yourself.
+## Run locally
 
-## Development
+Use the Ruby version in [`.ruby-version`](.ruby-version), Bundler and Node.js 26.
+npm installs Bulma's Sass files. Jekyll compiles them with the site's theme.
 
-Requires **Ruby 3.4+**, **Bundler**, and **Node.js 20+** (for [Bulma](https://bulma.io)).
-
-To match CI, use the Ruby version pinned in [`.ruby-version`](.ruby-version) with `rbenv`, `asdf` or RVM.
-
-```bash
-npm install
-bundle install
-```
-
-Jekyll 4 is installed via Bundler in this project (`gem "jekyll", "~> 4.4"` in `Gemfile`) — you do not need a global Jekyll install.
-
-**Always use `bundle exec`** in front of `jekyll`. If you run the system `jekyll` (e.g. `/usr/bin/jekyll` from Ubuntu) you can get dependency conflicts such as:
-
-```text
-You have already activated public_suffix 6.0.2, but your Gemfile requires public_suffix 7.0.5
-```
-
-Fix: `bundle exec jekyll build` instead of `jekyll build`.
-
-The site is built with **Jekyll 4** + **Bulma 1**. Production is [civictech.se](https://civictech.se) via **GitHub Pages** (custom domain in `CNAME`), deployed by **GitHub Actions**.
-
-### Verify locally
-
-Run from the project root before you commit and push:
-
-```bash
+```sh
 npm ci
-bundle exec jekyll build --trace
-```
-
-### Preview in the browser
-
-```bash
+bundle install
 bundle exec jekyll serve
 ```
 
-Open [http://127.0.0.1:4000/](http://127.0.0.1:4000/) (or the port Jekyll prints). Stop with `Ctrl+C`, or:
+Open [localhost:4000](http://127.0.0.1:4000/) and press Ctrl+C in the terminal to stop the server.
+To check the production build, run `JEKYLL_ENV=production bundle exec jekyll build`.
 
-```bash
-pkill -f 'jekyll serve'
-```
+## Edit content
 
-### Branches and publishing
-
-GitHub Pages is set to **GitHub Actions** (not “Deploy from a branch”). Pushes to **`main`** run [Deploy Jekyll site to Pages](.github/workflows/deploy-pages.yml), which builds with Bundler + npm and deploys the artifact.
-
-| Branch | Role | Deploy on push |
-|--------|------|----------------|
-| `develop` | Day-to-day work | No |
-| `main` | Production → [civictech.se](https://civictech.se) | Yes (GitHub Actions → Pages) |
-
-Flow: feature branch → PR → `develop` → PR → `main` → workflow deploys.
-
-### Publish a change
-
-```bash
-git checkout develop
-git pull origin develop
-git checkout -b your-feature-branch
-# ... make changes ...
-git add -A
-git commit -m "Describe your change"
-git push origin your-feature-branch
-```
-
-Open a pull request against `develop`. When the change should go live: PR `develop` → `main` (Actions deploys from `main`).
-
-## Content
-
-| Path | What it is |
-|------|------------|
-| `_blog/` | Blog posts (collection `blog`, URLs under `/blog/`) |
-| `_posts/` | Projects (permalink under `/projects/`) |
+| Path | Content |
+| --- | --- |
+| `_blog/` | Blog posts at `/blog/` |
+| `_posts/` | Projects at `/projects/` |
 | `_events/` | Events |
 | `_groups/` | Local groups |
 | `en/` | English pages |
-| `_data/menu.yml` | Top navigation (SV + EN) |
-| `_includes/` | Shared layout pieces (menu, footer, social icons, …) |
+| `_data/menu.yml` | Swedish and English navigation |
+| `_includes/` | Shared elements such as the menu and footer |
 
-### Blog import from Medium
+### Import from Medium
 
-Blog posts live in `_blog/` and are separate from **projects** in `_posts/`.
+Add article URLs to [`scripts/medium-blog-urls.txt`](scripts/medium-blog-urls.txt) and run
+`python3 scripts/import_medium_blog.py`. The importer processes the whole list and can
+overwrite existing posts. Review the changes in `_blog/` and `_uploads/blog/` before committing.
 
-To import or re-import from Medium (URL list in `scripts/medium-blog-urls.txt`):
+## Contribute and publish
 
-```bash
-# optional: refresh RSS cache
-curl -sL -A "Mozilla/5.0" "https://medium.com/feed/civictechsweden" -o tmp/medium-cache/feed.xml
-python3 scripts/import_medium_blog.py --rss-file tmp/medium-cache/feed.xml
-```
+Open pull requests against `develop`. To publish, merge a pull request from `develop` into `main`.
+Every push to `main` runs the [GitHub Pages workflow](.github/workflows/deploy-pages.yml).
 
-Add any remaining Medium post URLs to `scripts/medium-blog-urls.txt`, then re-run the importer.
-
-## Contribute
-
-- Code and content: pull requests against `develop`.
-- Ideas, typos, and link tips: [GitHub Issues](https://github.com/civictechsweden/civictech.se/issues).
-- Chat: [Matrix room `#civictechse:matrix.org`](https://app.element.io/#/room/#civictechse:matrix.org).
+For suggestions or help editing, [open an issue](https://github.com/civictechsweden/civictech.se/issues),
+join [Matrix](https://app.element.io/#/room/#civictechse:matrix.org) or email hello(at)civictech.se.
 
 ## License
 
-See [LICENSE](LICENSE) (GNU GPL v3).
-
-## Contact
-
-Matrix: [\#civictechse:matrix.org](https://app.element.io/#/room/#civictechse:matrix.org)  
-Email: hello(at)civictech.se
+[GNU GPL v3](LICENSE)
