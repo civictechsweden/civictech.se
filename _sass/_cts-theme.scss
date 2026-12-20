@@ -1,6 +1,7 @@
 // Civic Tech Sweden brand configuration for Bulma 1.x.
 // Values mirror the previous _custom-variables.sass (Bulma 0.7 era).
 
+@use "sass:map";
 @use "bulma/sass/utilities" with (
   // Greys → black-forward (legacy CTS brand)
   $black: #000,
@@ -52,19 +53,29 @@
 @use "bulma/sass/themes/setup";
 @use "bulma/sass/base";
 @use "bulma/sass/elements/box";
-@use "bulma/sass/elements/button";
+// Limit component color variants to the modifiers used in the templates.
+@use "bulma/sass/elements/button" with (
+  $button-colors: (
+    "black": map.get(utilities.$colors, "black"),
+    "warning": map.get(utilities.$colors, "warning")
+  )
+);
 @use "bulma/sass/elements/content";
 @use "bulma/sass/elements/icon";
 @use "bulma/sass/elements/image";
-@use "bulma/sass/elements/tag";
+@use "bulma/sass/elements/tag" with (
+  $tag-colors: ("light": map.get(utilities.$colors, "light"))
+);
 @use "bulma/sass/elements/title";
-@use "bulma/sass/form";
+@use "bulma/sass/form" with ($form-colors: ());
 @use "bulma/sass/components/card";
-@use "bulma/sass/components/navbar";
+@use "bulma/sass/components/navbar" with ($navbar-colors: ());
 @use "bulma/sass/grid/columns";
 @use "bulma/sass/layout/container";
 @use "bulma/sass/layout/footer";
-@use "bulma/sass/layout/hero";
+@use "bulma/sass/layout/hero" with (
+  $hero-colors: ("info": map.get(utilities.$colors, "info"))
+);
 @use "bulma/sass/layout/section";
 @use "bulma/sass/helpers/typography";
 @use "bulma/sass/helpers/float";
