@@ -1,0 +1,7 @@
+{{- /* A few older projects use the first Markdown paragraph as their excerpt. */ -}}
+{{- $summary := .Params.excerpt -}}
+{{- if and (not $summary) .IsPage (eq .Section "projects") -}}
+  {{- $first := index (split (strings.TrimSpace .RawContent) "\n\n") 0 -}}
+  {{- $summary = .RenderString $first -}}
+{{- end -}}
+{{- return $summary -}}

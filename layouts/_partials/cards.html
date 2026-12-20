@@ -16,11 +16,7 @@
         {{ if eq .Section "blog" }}
           <p class="text-center text-xs"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>{{ with .Params.author }} · {{ . }}{{ end }}</p>
         {{ end }}
-        {{ with .Params.excerpt }}
-          <p>{{ . }}</p>
-        {{ else }}
-          {{ .RenderString (dict "display" "block") (index (split (strings.TrimSpace .RawContent) "\n\n") 0) }}
-        {{ end }}
+        {{ with partial "summary.html" . }}<p>{{ . }}</p>{{ end }}
       </div>
       <a class="card-footer mt-auto flex justify-end px-8 py-6" href="{{ .RelPermalink }}" aria-label="{{ .Title }}">
         <img src="/assets/images/pil.svg" alt="" width="30" height="22" loading="lazy">

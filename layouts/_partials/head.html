@@ -1,4 +1,4 @@
-{{- $description := or .Description .Params.excerpt site.Params.description | plainify -}}
+{{- $description := or .Description (partial "summary.html" .) site.Params.description | plainify -}}
 {{- $title := printf "%s | %s" .Title (cond .IsHome site.Params.description site.Title) -}}
 {{- $image := .Params.image | default "" -}}
 {{- if or (not $image) (hasSuffix $image ".svg") }}{{ $image = "/assets/images/civictech-banner.jpg" }}{{ end -}}
