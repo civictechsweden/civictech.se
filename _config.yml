@@ -127,17 +127,13 @@ sass:
 t:
   sv:
     event-title: Event
-    event-external: Övriga event
     event-previous: Tidigare event
-    event-upcoming: Kommande event
-    more-events: Fler event
     blog-title: Blogg
     more-blog: Fler blogginlägg
     blog-by: Av
     blog-on-medium: Ursprungligen på Medium
     blog-back: Till bloggen
     project-title: Projekt
-    project-chat: Chatta om projektet
     more-projects: Fler projekt
     project-events: Deltog i
     participating-projects: Deltagande projekt
@@ -150,17 +146,13 @@ t:
     language: Svenska
   en:
     event-title: Events
-    event-external: External events
     event-previous: Previous events
-    event-upcoming: Upcoming events
-    more-events: More events
     blog-title: Blog
     more-blog: More blog posts
     blog-by: By
     blog-on-medium: Originally on Medium
     blog-back: Back to the blog
     project-title: Projects
-    project-chat: Chat about the project
     more-projects: More projects
     project-events: Participated in
     participating-projects: Participating projects
