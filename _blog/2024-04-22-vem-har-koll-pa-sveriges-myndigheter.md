@@ -127,7 +127,7 @@ När det gäller datakvalitet finns det inte mycket att säga. Vissa fält inneh
 
 #### Arbetsgivarverket
 
-![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/05.jpg)
+![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/05.svg)
 
 Arbetsgivarverket är statens arbetsgivarorganisation och en myndighet i sig. De förvaltar en lista över sina medlemmar som både saknar vissa myndigheter och inkluderar andra organisationer. Trots detta är de en viktig källa kring HR-frågor. Deras öppna data är tyvärr mycket begränsat men det går att ladda ner en lista över medlemmar sedan 1996, vilket inkluderar många myndigheter som inte längre finns. Eftersom vissa medlemmar inte är myndigheter (t.ex. Svenska kyrkan som var medlem innan 2000) måste de tas bort från listan manuellt. Rent formatmässigt har de valt att erbjuda sin statistik med hjälp av Tableau för att kunna visualisera den. Det gör det omöjligt att automatiskt ladda ner data och filen är inte helt lätt att konvertera till strukturerat data.
 

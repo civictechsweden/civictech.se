@@ -202,7 +202,9 @@ def download_image(url: str, dest_dir: Path, index: int, retries: int = 4) -> st
     # guess extension
     path = urllib.parse.urlsplit(url).path
     ext = Path(path).suffix.lower()
-    if ext not in {".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg"}:
+    if raw.lstrip().startswith(b"<svg"):
+        ext = ".svg"
+    elif ext not in {".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg"}:
         if raw[:3] == b"\xff\xd8\xff":
             ext = ".jpg"
         elif raw[:8] == b"\x89PNG\r\n\x1a\n":
