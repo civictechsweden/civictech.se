@@ -82,7 +82,6 @@ partners:
   logo: "/uploads/logo-solikyl.png"
   link: http://solikyl.se/
 - title: Gothenburg Hackerspace
-  logo: "/uploads/logo-gbghackerspace.jpg"
   link: https://www.facebook.com/gbghackerspace
 - title: Göteborgsregionens Kommunalförbund
   logo: "/uploads/gr_color_ny_stor.png"

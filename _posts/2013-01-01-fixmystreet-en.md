@@ -15,7 +15,7 @@ chat: 'fixamingata'
 lang: en
 ingress-text: With FixMyStreet Platform you can easily launch a website that helps people to report street problems like potholes and broken street lights. Problem reports are then sent to authorities for fixing.
 excerpt: With FixMyStreet Platform you can easily launch a website that helps people to report street problems.
-image: /uploads/fixamingata_logo-400x200.png
+image: /uploads/fixamingata-logo.svg
 contact:
 - name: Göran Westerlund
   image: /uploads/Sambruk_logo.svg
