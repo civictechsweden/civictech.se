@@ -2,7 +2,6 @@
 group: []
 lang: sv
 title: Vill du vara med?
-image: ''
 excerpt: Oavsett om du redan har ett projekt eller vill hitta något att bidra till är du välkommen i vårt nätverk!
 ingress-text: Oavsett om du redan har ett projekt eller vill hitta något att bidra till är du välkommen i vårt nätverk!
 event-date: 2022-01-04 00:00:00 +0100

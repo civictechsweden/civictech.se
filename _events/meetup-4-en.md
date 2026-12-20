@@ -1,7 +1,6 @@
 ---
 title: 'Have a say on the openness of Sweden!'
 ref: meetup-4
-image: ""
 lang: en
 excerpt: 'A meetup for the Civic Tech-community in Stockholm'
 ingress-text: How would you like Sweden to work with transparency in the future? Join the discussion and give your opinion on the action plan!

@@ -1,7 +1,6 @@
 ---
 title: 'Civic Tech Sthlm #1'
 ref: meetup-0
-image: ""
 lang: en
 excerpt: 'A meetup for the Civic Tech-community in Stockholm'
 ingress-text: Our first meetup about Civic Tech. Come to Goto10 if you want to talk about technologies which make it easier for citizens to organise, to exchange with governments and to build a better society together.

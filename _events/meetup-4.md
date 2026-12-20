@@ -1,7 +1,6 @@
 ---
 title: 'Tyck till om Sveriges öppenhet!'
 ref: meetup-4
-image: ""
 excerpt: 'Meetup för Civic Tech-communitiet i Stockholm'
 ingress-text: Hur ska Sveriges jobba med transparens i framtiden? Kom och diskutera och ge din åsikt om landets handlingsplan!
 event-date: 2019-05-20 18:00:00 +02:00

@@ -1,7 +1,6 @@
 ---
 title: 'Hands-on Cryptoparty!'
 ref: meetup-5
-image: ""
 lang: en
 excerpt: 'Hands-on with digital privacy and security!'
 ingress-text: Help each other to install, configure, and get to know tools for improved digital privacy, anonymity, and security.

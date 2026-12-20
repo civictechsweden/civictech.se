@@ -2,7 +2,6 @@
 group: []
 lang: en
 title: Do you wanna join?
-image: ''
 excerpt: Whether you already have a project or want to find something to contribute to, you are welcome in our network!
 ingress-text: Whether you already have a project or want to find something to contribute to, you are welcome in our network!
 event-date: 2022-01-04 00:00:00 +0100

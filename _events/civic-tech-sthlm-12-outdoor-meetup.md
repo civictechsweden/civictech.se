@@ -2,7 +2,6 @@
 group: _groups/stockholm.md
 lang: en
 title: 'Civic Tech Sthlm #12: Online Meetup'
-image: ''
 excerpt: Virtual meetup for people working with digital technology for the common
   good in Stockholm
 ingress-text: 'Come to our virtual meetup for people working with digital technology

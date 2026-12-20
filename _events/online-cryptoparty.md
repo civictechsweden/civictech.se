@@ -2,7 +2,6 @@
 group: _groups/uppsala.md
 lang: en
 title: Online CryptoParty
-image: ''
 excerpt: 'Privacy vs Profiling: a relevancy overview of search engines'
 ingress-text: 'Privacy vs Profiling: a relevancy overview of search engines'
 event-date: 2020-10-23 17:00:00 +0200

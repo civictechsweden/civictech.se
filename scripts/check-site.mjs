@@ -21,6 +21,13 @@ function visit(node, page) {
       return;
     }
     if (attrs.id) anchors.get(page).add(attrs.id);
+    if (attrs.property === 'og:image' || attrs.name === 'twitter:image') {
+      if (!/^https?:\/\/.+\.(jpe?g|png|webp)(\?|$)/i.test(attrs.content)) {
+        failures.add(page + ' → invalid social image: ' + attrs.content);
+      } else {
+        links.push([page, attrs.content]);
+      }
+    }
     if (node.tagName === 'a' && attrs.name) anchors.get(page).add(attrs.name);
     for (const key of ['href', 'src', 'poster']) {
       if (attrs[key]) links.push([page, attrs[key]]);

@@ -1,7 +1,6 @@
 ---
 title: 'Civic Tech Sthlm #2'
 ref: meetup-0b
-image: ""
 excerpt: 'Meetup för Civic Tech-communitiet i Stockholm'
 ingress-text: Vårt andra meetup om Civic Tech. Kom till Goto10 om du vill prata om teknologier som gör det enklare för medborgare att organisera, att interagera med den offentliga och att bygga ett bättre samhälle tillsammans.
 event-date: 2018-09-05 18:00:00 +02:00

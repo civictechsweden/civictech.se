@@ -1,7 +1,6 @@
 ---
 title: 'Hands-on Cryptoparty'
 ref: meetup-5
-image: ""
 excerpt: 'Hands-on med digital integritet och säkerhet!'
 ingress-text: Hjälp varandra med att installera, konfigurera och lär känna verktyg för ökad digital integritet, anonymitet och säkerhet.
 event-date: 2019-06-28 16:00:00 +02:00

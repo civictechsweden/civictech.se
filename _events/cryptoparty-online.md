@@ -2,7 +2,6 @@
 group: _groups/uppsala-en.md
 lang: sv
 title: CryptoParty Online
-image: ''
 excerpt: Privacy vs Profiling i samband med sökmotorer
 ingress-text: Privacy vs Profiling i samband med sökmotorer
 event-date: 2020-10-23 17:00:00 +0200

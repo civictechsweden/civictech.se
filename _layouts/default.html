@@ -9,7 +9,19 @@
     <link rel="preload" href="{{ '/assets/fonts/officecodeprod-regular-webfont.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 
-    {% seo %}
+    {% assign banner = '/assets/images/civictech-banner.jpg' | absolute_url %}
+    {% if page.image contains '.svg' %}
+      {% comment %}Keep vector logos on the page and use a raster image in social cards.{% endcomment %}
+      {% assign logo = page.image | absolute_url %}
+      {% capture seo_tags %}{% seo %}{% endcapture %}
+      {{ seo_tags | replace: logo, banner }}
+    {% else %}
+      {% seo %}
+      {% unless page.image %}
+        <meta property="og:image" content="{{ banner }}">
+        <meta name="twitter:image" content="{{ banner }}">
+      {% endunless %}
+    {% endif %}
 
     <link
       rel="apple-touch-icon"
