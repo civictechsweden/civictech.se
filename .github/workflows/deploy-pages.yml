@@ -22,9 +22,7 @@ jobs:
           node-version: "26"
           cache: npm
       - run: npm ci
-      - run: bundle exec jekyll build
-        env:
-          JEKYLL_ENV: production
+      - run: npm run build
       - uses: actions/upload-pages-artifact@v5
 
   deploy:

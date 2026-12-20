@@ -3,6 +3,14 @@ title: Civic Tech Sweden
 url: "https://civictech.se"
 timezone: Europe/Stockholm
 baseurl: ""
+exclude:
+  - node_modules/
+  - vendor/
+  - tmp/
+  - scripts/
+  - package.json
+  - package-lock.json
+  - "PageSpeed Insights.html"
 collections:
   events:
     title: Events

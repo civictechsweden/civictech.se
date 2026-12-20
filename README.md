@@ -5,7 +5,7 @@
 ## Run locally
 
 Use the Ruby version in [`.ruby-version`](.ruby-version), Bundler and Node.js 26.
-npm installs Bulma's Sass files. Jekyll compiles them with the site's theme.
+npm installs Bulma and the production image tools.
 
 ```sh
 npm ci
@@ -14,7 +14,7 @@ bundle exec jekyll serve
 ```
 
 Open [localhost:4000](http://127.0.0.1:4000/) and press Ctrl+C in the terminal to stop the server.
-To check the production build, run `JEKYLL_ENV=production bundle exec jekyll build`.
+To check the production build, run `npm run build`.
 
 ## Edit content
 

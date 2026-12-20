@@ -9,5 +9,12 @@
   "license": "ISC",
   "dependencies": {
     "bulma": "1.0.4"
+  },
+  "devDependencies": {
+    "parse5": "8.1.1",
+    "sharp": "0.35.6"
+  },
+  "scripts": {
+    "build": "JEKYLL_ENV=production bundle exec jekyll build && node scripts/optimize-images.mjs"
   }
 }

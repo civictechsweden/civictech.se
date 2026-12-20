@@ -3,7 +3,7 @@ layout: default
 ---
 <main>
 <section class="hero is-medium is-info is-front hero-image hero-cts">
-  <img class="hero-background" src="{{ site.baseurl }}/assets/images/hero.jpg" width="1280" height="854" alt="" fetchpriority="high">
+  <img class="hero-background" src="{{ site.baseurl }}/assets/images/hero.jpg" width="1280" height="854" sizes="(max-width: 768px) 768px, 100vw" alt="" fetchpriority="high">
   <!-- Hero head: will stick at the top -->
   <div class="hero-head">
     <nav class="navbar">
@@ -74,7 +74,7 @@ layout: default
       {% for item in page.principles %}
         <div class="column has-text-centered">
           <figure class="principle-image image is-128x128">
-            <img src="{{site.baseurl}}{{item.image}}" width="128" height="128" alt="">
+            <img src="{{site.baseurl}}{{item.image}}" width="128" height="128" sizes="128px" alt="">
           </figure>
           <h2 class="title is-4">{{item.title}}</h2>
           <p class="principle-text">{{item.text}}</p>
