@@ -1,0 +1,39 @@
+{{ $project := and .IsPage (eq .Section "projects") }}
+{{ $cover := .Params.image | default "" }}
+{{ if or .IsHome (not $cover) (and (eq .Section "blog") (in .RawContent $cover)) }}
+  {{ $cover = "/assets/images/hero.webp" }}
+{{ end }}
+<header class="hero relative isolate bg-violet">
+  {{ if not $project }}
+    {{ $sizes := cond (eq $cover "/assets/images/hero.webp") "(max-width: 768px) 768px, 100vw" "100vw" }}
+    {{ partial "image.html" (dict "src" $cover "alt" "" "class" "absolute inset-0 -z-10 size-full object-cover object-top brightness-80" "priority" true "sizes" $sizes) }}
+  {{ end }}
+  {{ partial "nav.html" . }}
+  {{ if .IsHome }}
+    <div class="hero-body px-6 pb-8 md:-mt-12 md:px-18 lg:pb-36">
+      <div class="wrap md:grid md:grid-cols-2 md:gap-6">
+        <div class="box md:col-start-2 max-md:mt-6">
+          {{ with index (where site.RegularPages "Section" "events").ByDate.Reverse 0 }}
+            <h1 class="title mb-6"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h1>
+            <p>{{ .Params.ingress_text }}</p>
+            {{ range .Params.links }}
+              <div class="arrow-line mt-3.5 text-right lg:first-of-type:mt-12">
+                <a href="{{ .url }}" class="arrow font-heading text-base leading-[1.4] uppercase hover:underline">{{ .title }}</a>
+              </div>
+            {{ end }}
+          {{ else }}
+            <h1 class="title">{{ site.Title }}</h1>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+  {{ else if $project }}
+    <div class="hero-body px-6 pt-6 pb-[30px] lg:min-h-75">
+      {{ with .Params.image }}
+        {{ partial "image.html" (dict "src" . "alt" "" "priority" true "class" "mx-auto max-h-75 w-auto" "sizes" "100vw") }}
+      {{ end }}
+    </div>
+  {{ else }}
+    <div class="hero-body h-24 md:h-72"></div>
+  {{ end }}
+</header>

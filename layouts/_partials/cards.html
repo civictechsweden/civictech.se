@@ -1,0 +1,30 @@
+{{ $heading := .heading }}
+<div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+  {{ range .pages }}
+    <article class="card flex min-w-0 flex-col bg-white">
+      {{ if .Params.image }}
+        <a class="block aspect-[4/3] overflow-hidden" href="{{ .RelPermalink }}" tabindex="-1">
+          {{ partial "image.html" (dict "src" .Params.image "alt" .Title "class" "w-full") }}
+        </a>
+      {{ end }}
+      <div class="card-content px-8 pt-8">
+        {{ if eq $heading 2 }}
+          <h2 class="title mb-4 text-center"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        {{ else }}
+          <h3 class="title mb-4 text-center"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        {{ end }}
+        {{ if eq .Section "blog" }}
+          <p class="text-center text-xs"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>{{ with .Params.author }} · {{ . }}{{ end }}</p>
+        {{ end }}
+        {{ with .Params.excerpt }}
+          <p>{{ . }}</p>
+        {{ else }}
+          {{ .RenderString (dict "display" "block") (index (split (strings.TrimSpace .RawContent) "\n\n") 0) }}
+        {{ end }}
+      </div>
+      <a class="card-footer mt-auto flex justify-end px-8 py-6" href="{{ .RelPermalink }}" aria-label="{{ .Title }}">
+        <img src="/assets/images/pil.svg" alt="" width="30" height="22" loading="lazy">
+      </a>
+    </article>
+  {{ end }}
+</div>

@@ -1,0 +1,72 @@
+{{- $description := or .Description .Params.excerpt site.Params.description | plainify -}}
+{{- $title := printf "%s | %s" .Title (cond .IsHome site.Params.description site.Title) -}}
+{{- $image := .Params.image | default "" -}}
+{{- if or (not $image) (hasSuffix $image ".svg") }}{{ $image = "/assets/images/civictech-banner.jpg" }}{{ end -}}
+{{- $article := and .IsPage (in (slice "blog" "projects") .Section) -}}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $description }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{ if .IsTranslated }}
+  {{ range .AllTranslations }}
+    <link rel="alternate" hreflang="{{ .Language.Name }}" href="{{ .Permalink }}">
+  {{ end }}
+{{ end }}
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:locale" content="{{ site.Language.Name }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:image" content="{{ $image | absURL }}">
+<meta property="og:type" content="{{ cond $article "article" "website" }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ .Title }}">
+<meta name="twitter:image" content="{{ $image | absURL }}">
+<meta name="twitter:description" content="{{ $description }}">
+{{ $schema := dict "@context" "https://schema.org" "@type" (cond .IsHome "WebSite" "WebPage") "name" .Title "url" .Permalink "description" $description "image" ($image | absURL) "inLanguage" site.Language.Name }}
+{{ if $article }}
+  {{ $date := .Date.Format "2006-01-02T15:04:05Z07:00" }}
+  <meta property="article:published_time" content="{{ $date }}">
+  {{ $schema = merge $schema (dict "@type" "BlogPosting" "datePublished" $date "headline" .Title) }}
+  {{ with .Params.author }}{{ $schema = merge $schema (dict "author" (dict "@type" "Person" "name" .)) }}{{ end }}
+{{ end }}
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+
+<link rel="preload" href="/assets/fonts/OpenSans-CondBold-webfont.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/officecodeprod-regular-webfont.woff2" as="font" type="font/woff2" crossorigin>
+{{ $styles := resources.Get "css/main.css" | css.TailwindCSS (dict "minify" hugo.IsProduction) | resources.Copy "assets/css/main.css" }}
+<link rel="stylesheet" href="{{ $styles.RelPermalink }}">
+{{ if .Params.form }}
+  {{ $forms := resources.Get "css/forms.css" | resources.Copy "assets/css/forms.css" }}
+  <link rel="stylesheet" href="{{ $forms.RelPermalink }}">
+{{ end }}
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon/android-icon-192x192.png">
+{{ range slice 32 96 16 }}
+  <link rel="icon" type="image/png" sizes="{{ . }}x{{ . }}" href="/assets/favicon/favicon-{{ . }}x{{ . }}.png">
+{{ end }}
+<link rel="manifest" href="/assets/favicon/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/assets/favicon/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+<!-- Matomo -->
+<script type="text/javascript">
+  var _paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(["trackPageView"]);
+  _paq.push(["enableLinkTracking"]);
+  (function () {
+    if (location.hostname !== "civictech.se") return;
+    var u = "https://matomo.digidemlab.org/";
+    _paq.push(["setTrackerUrl", u + "matomo.php"]);
+    _paq.push(["setSiteId", "3"]);
+    var d = document,
+      g = d.createElement("script"),
+      s = d.getElementsByTagName("script")[0];
+    g.type = "text/javascript";
+    g.async = true;
+    g.defer = true;
+    g.src = u + "matomo.js";
+    s.parentNode.insertBefore(g, s);
+  })();
+</script>
+<!-- End Matomo Code -->

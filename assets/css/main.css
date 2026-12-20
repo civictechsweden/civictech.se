@@ -1,0 +1,90 @@
+@import "tailwindcss" source(none);
+@source "layouts";
+
+@theme {
+  --color-mint: #50e3c2;
+  --color-violet: #8c00ff;
+  --color-sun: #f2e610;
+  --color-mist: #f5f5f5;
+  --font-sans: OfficeCodeProD, monospace;
+  --font-heading: "Open Sans Condensed", sans-serif;
+}
+
+@font-face {
+    font-family: 'Open Sans Condensed';
+    src: url('../fonts/OpenSans-CondBold-webfont.woff2') format('woff2'),
+         url('../fonts/OpenSans-CondBold-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OfficeCodeProD';
+    src: url('../fonts/officecodeprod-regular-webfont.woff2') format('woff2'),
+         url('../fonts/officecodeprod-regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OfficeCodeProD';
+    src: url('../fonts/officecodeprod-bold-webfont.woff2') format('woff2'),
+         url('../fonts/officecodeprod-bold-webfont.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@layer base {
+  body { font-size: 14px; line-height: 23px; }
+  button { cursor: pointer; }
+  a:hover, .contact a, .content a { text-decoration: underline; }
+  iframe { height: auto; min-height: 800px; max-width: 100%; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto lg:max-w-[960px] min-[76rem]:max-w-[1152px] min-[88rem]:max-w-[1344px]; }
+  .band { @apply px-6 py-12 lg:px-18 lg:py-36; }
+  .intro { @apply mx-auto mb-10 text-center md:w-[calc(75%-0.375rem)] lg:w-[calc(66.667%-0.5rem)]; }
+  .reading { @apply mx-auto md:w-[calc(75%-0.375rem)] lg:w-[calc(50%-0.75rem)]; }
+  .box { @apply bg-mint p-6 md:p-5; }
+  .box p { margin-bottom: 1.5rem; }
+  .title { @apply font-heading text-[26px] leading-[1.4] uppercase md:text-[30px]; }
+  .headline { @apply mb-4 text-[30px] md:text-[48px] lg:text-[60px]; }
+  .lead { @apply text-[20px] md:text-[22px]; }
+  .section-title { @apply mb-10 text-center lg:-mt-10 lg:mb-16; }
+  .card { box-shadow: 0 .5em 1em -.125em #0001, 0 0 0 1px #00000005; }
+  .card-footer { border-top: 1px solid #eee; }
+  .button {
+    @apply inline-block cursor-pointer px-[15px] py-[7px] text-base font-bold;
+    min-height: 40px;
+  }
+  .button:hover { text-decoration: none; }
+  .arrow-line { background: url("../images/pil-line.svg") repeat-x 0 10px; }
+  .arrow { background: var(--color-mint) url("../images/pil-thin.svg") no-repeat; padding-left: 2rem; }
+  #navbarMenuHeroA :is(a, summary) {
+    @apply flex items-center gap-2 px-3 py-2 leading-[21px] whitespace-nowrap;
+  }
+  #navbarMenuHeroA summary:hover { text-decoration: underline; }
+  .navbar-burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+  .navbar-burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .navbar-burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+  /* Markdown content */
+  .content { @apply wrap-anywhere leading-[1.75] md:text-[16px]; }
+  .content :is(p, dl, ol, ul, blockquote, pre, table):not(:last-child) { margin-bottom: 1.75em; }
+  .content :is(h1,h2,h3,h4,h5,h6) { @apply mb-3 font-bold leading-tight; }
+  .content h2:not(:first-child) { @apply mt-12 mb-8; }
+  .content h3:not(:first-child) { @apply mt-7; }
+  .content ul { @apply ml-8 list-disc; }
+  .content ol { @apply ml-8 list-decimal; }
+  .content li + li { margin-top: .25em; }
+  .content blockquote { @apply border-l-4 border-neutral-300 bg-mist px-6 py-5; }
+  .content pre { @apply overflow-auto bg-mist p-4; }
+  .content table { @apply w-full; }
+  .content :is(th,td) { @apply border-b border-neutral-300 p-2 text-left; }
+  .content hr { @apply my-6 border-neutral-300; }
+  .content .footnotes { @apply mt-8 text-sm; }
+}

@@ -1,0 +1,5 @@
+{{- if hasPrefix .Destination "/" -}}
+  {{ partial "image.html" (dict "src" .Destination "alt" .PlainText) }}
+{{- else -}}
+  <img src="{{ .Destination }}" alt="{{ .PlainText }}" loading="lazy"{{ with .Title }} title="{{ . }}"{{ end }}>
+{{- end -}}

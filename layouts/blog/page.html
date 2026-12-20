@@ -1,0 +1,25 @@
+{{ define "main" }}
+  <article class="band">
+    <div class="wrap">
+      <div class="intro">
+        <h1 class="title headline">{{ .Title }}</h1>
+        <p class="mb-6 font-heading text-base uppercase">
+          {{ with .Params.author }}{{ i18n "blog-by" }} {{ . }} · {{ end }}
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+        </p>
+        {{ with .Params.tags }}
+          <ul class="flex flex-wrap justify-center gap-2">
+            {{ range . }}<li class="bg-mist px-2 py-1 text-xs">{{ . }}</li>{{ end }}
+          </ul>
+        {{ end }}
+      </div>
+      <div class="reading">
+        <div class="content">{{ .Content }}</div>
+        <p class="mt-6">
+          <a href="{{ .CurrentSection.RelPermalink }}">← {{ i18n "blog-back" }}</a>
+          {{ with .Params.medium_url }} · <a href="{{ . }}" rel="noopener noreferrer">{{ i18n "blog-on-medium" }}</a>{{ end }}
+        </p>
+      </div>
+    </div>
+  </article>
+{{ end }}

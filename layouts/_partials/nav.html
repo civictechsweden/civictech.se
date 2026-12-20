@@ -1,0 +1,43 @@
+<nav class="relative z-10 lg:pt-[2.3rem]" aria-label="{{ i18n "navigation" }}">
+  <div class="wrap lg:flex lg:items-start">
+    <div class="flex min-h-13 items-center lg:-ml-3">
+      <a class="min-w-0 px-3 py-2" href="{{ site.Home.RelPermalink }}">
+        {{ if .IsHome }}
+          <img src="/assets/images/cts-logo.svg" alt="Civic Tech Sweden" width="232" height="178">
+        {{ else }}
+          <img src="/assets/images/cts-logo-h.svg" alt="Civic Tech Sweden" width="414" height="37">
+        {{ end }}
+      </a>
+      <button type="button" class="navbar-burger ml-auto flex size-13 shrink-0 flex-col items-center justify-center gap-1 lg:hidden"
+              aria-controls="navbarMenuHeroA" aria-expanded="false" aria-label="{{ i18n "menu" }}">
+        <span class="h-0.5 w-5 bg-sun"></span><span class="h-0.5 w-5 bg-sun"></span><span class="h-0.5 w-5 bg-sun"></span>
+      </button>
+    </div>
+    <div id="navbarMenuHeroA" class="hidden font-bold text-sun max-lg:bg-violet max-lg:py-2 lg:-mr-3 lg:ml-auto lg:flex">
+      {{ range .Translations }}
+        <a lang="{{ .Language.Name }}" hreflang="{{ .Language.Name }}" href="{{ .RelPermalink }}">{{ .Language.Label }}</a>
+      {{ else }}
+        {{ if and .IsPage (eq .Section "blog") }}
+          {{ range .CurrentSection.Translations }}
+            <a lang="{{ .Language.Name }}" hreflang="{{ .Language.Name }}" href="{{ .RelPermalink }}">{{ .Language.Label }}</a>
+          {{ end }}
+        {{ end }}
+      {{ end }}
+      {{ range index hugo.Data.menu site.Language.Name }}
+        {{ if eq .type "groups" }}
+          <details class="relative">
+            <summary class="cursor-pointer list-none">{{ .title }} <span aria-hidden="true">⌄</span></summary>
+            <div class="bg-violet px-3 py-2 lg:absolute lg:left-0 lg:min-w-max">
+              {{ range sort (where site.RegularPages "Section" "groups") "File.Path" }}
+                <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+              {{ end }}
+              <a href="{{ i18n "start-group-url" | safeURL }}">{{ i18n "start-group" }}</a>
+            </div>
+          </details>
+        {{ else }}
+          <a href="{{ .url }}">{{ .title }}{{ if eq .type "chat" }} <span class="inline-block size-4 align-middle">{{ partial "icons/comments.svg" }}</span>{{ end }}</a>
+        {{ end }}
+      {{ end }}
+    </div>
+  </div>
+</nav>

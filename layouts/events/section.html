@@ -1,0 +1,15 @@
+{{ define "main" }}
+  {{ $events := .RegularPages.ByDate.Reverse }}
+  <section class="band">
+    <div class="wrap">
+      <h1 class="title headline section-title">{{ .Title }}</h1>
+      {{ range where $events "Date" "ge" now }}{{ partial "event-card.html" . }}{{ end }}
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <h2 class="title section-title text-[40px]">{{ i18n "event-previous" }}</h2>
+      {{ range where $events "Date" "lt" now }}{{ partial "event-card.html" . }}{{ end }}
+    </div>
+  </section>
+{{ end }}

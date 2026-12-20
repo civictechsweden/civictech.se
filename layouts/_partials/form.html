@@ -1,0 +1,32 @@
+<form action="https://getsimpleform.com/messages?form_api_token=664c93d75c29481adefb93fcedf0be86" method="POST" encType="multipart/form-data">
+  {{ range . }}
+    {{ $field := . }}
+    {{ $type := .type | default "text" }}
+    {{ if eq $type "hidden" }}
+      <input type="hidden" name="{{ .id }}" value="{{ .value }}">
+    {{ else if eq $type "submit" }}
+      <button type="submit" class="button bg-sun hover:bg-white">{{ .title }}</button>
+    {{ else if in (slice "checkbox" "radio") $type }}
+      <fieldset>
+        <legend>{{ .title }}</legend>
+        {{ range .options }}
+          <label>
+            <input type="{{ $type }}" name="{{ cond (eq $type "radio") $field.id .id }}"
+                   value="{{ cond (eq $type "radio") .id .name }}" id="{{ $field.id }}-{{ .id }}"> {{ .name }}
+          </label>
+        {{ end }}
+        {{ with .description }}<small>{{ . | safeHTML }}</small>{{ end }}
+      </fieldset>
+    {{ else }}
+      <div>
+        <label for="{{ .id }}">{{ .title }}</label>
+        {{ if eq $type "textarea" }}
+          <textarea name="{{ .id }}" id="{{ .id }}" rows="3" {{ if .required }}required{{ end }}></textarea>
+        {{ else }}
+          <input type="{{ $type }}" id="{{ .id }}" name="{{ .id }}" {{ if .required }}required{{ end }}>
+        {{ end }}
+        {{ with .description }}<small>{{ . | safeHTML }}</small>{{ end }}
+      </div>
+    {{ end }}
+  {{ end }}
+</form>

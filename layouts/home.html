@@ -1,0 +1,35 @@
+{{ define "main" }}
+  {{ range after 1 (where site.RegularPages "Section" "events").ByDate.Reverse }}
+    {{ if ge .Date now }}{{ partial "event-card.html" . }}{{ end }}
+  {{ end }}
+  <section id="principles" class="pb-3 px-6 pt-12 lg:px-18 lg:pt-36">
+    <div class="wrap grid gap-6 text-center md:grid-cols-3">
+      {{ range .Params.principles }}
+        <div>
+          <img class="principle-image mx-auto mb-6" src="{{ .image }}" width="128" height="128" alt="">
+          <h2 class="mb-6 font-heading text-[26px] leading-[1.4] uppercase">{{ .title }}</h2>
+          <p class="px-8">{{ .text }}</p>
+        </div>
+      {{ end }}
+    </div>
+  </section>
+  <section id="mission" class="band -mt-3">
+    <div class="mission wrap bg-violet px-6 pt-4 pb-6 text-center text-white md:px-12 md:pt-8 md:pb-12 lg:px-30 lg:pt-12 lg:pb-28">
+      <p class="font-heading text-xl leading-[1.4] uppercase before:block before:content-['”'] md:text-2xl md:leading-[1.4] lg:text-[32px] lg:before:mb-8">{{ i18n "mission" }}</p>
+    </div>
+  </section>
+  {{ range slice "projects" "blog" }}
+    {{ $section := site.GetPage . }}
+    {{ with $section.RegularPages.ByDate.Reverse }}
+      <section id="{{ $section.Section }}" class="band {{ if eq $section.Section "projects" }}bg-mist{{ end }}">
+        <div class="wrap">
+          <h2 class="title section-title">{{ $section.Title }}</h2>
+          {{ partial "cards.html" (dict "pages" (first 3 .) "heading" 3) }}
+          <div class="mx-auto mt-6 md:w-[calc(33.333%-1rem)] {{ if eq $section.Section "projects" }}md:mt-19{{ end }}">
+            <a class="button block w-full border text-center hover:bg-black hover:text-white" href="{{ $section.RelPermalink }}">{{ i18n (printf "more-%s" $section.Section) }}</a>
+          </div>
+        </div>
+      </section>
+    {{ end }}
+  {{ end }}
+{{ end }}

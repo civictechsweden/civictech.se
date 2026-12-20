@@ -34,3 +34,9 @@ module:
       target: static/LICENSE
     - source: README.md
       target: static/README.md
+sitemap:
+  filename: sitemaps.xml
+disableDefaultLanguageRedirect: true
+security:
+  exec:
+    allow: ['^tailwindcss$', '^node$']

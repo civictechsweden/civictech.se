@@ -3,7 +3,7 @@ import { globSync, readFileSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 import { parse } from 'parse5';
 
-const root = process.argv[2] ?? '_site';
+const root = process.argv[2] ?? 'public';
 const origin = 'https://civictech.se';
 const files = new Set(globSync('**/*', { cwd: root, withFileTypes: true })
   .filter(entry => entry.isFile())

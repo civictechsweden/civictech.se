@@ -1,0 +1,16 @@
+{{ $title := cond .IsHome "partner-title" (cond (eq .Section "groups") "local-partners" "participating-partners") }}
+<section id="partners" class="bg-mist px-6 py-12">
+  <div class="wrap">
+    <h2 class="title mb-10 text-center">{{ i18n $title }}</h2>
+    <div class="grid grid-cols-2 items-center gap-6 border-y-3 border-[#dbdbdb] py-10 text-center md:grid-cols-4">
+      {{ range .Params.partners }}
+        <a href="{{ .link }}">
+          {{ if .logo }}
+            {{ partial "image.html" (dict "src" .logo "alt" (cond (not .needs_text) .title "") "class" "partner-image mx-auto my-8 max-w-4/5") }}
+          {{ end }}
+          {{ if or .needs_text (not .logo) }}<p>{{ .title }}</p>{{ end }}
+        </a>
+      {{ end }}
+    </div>
+  </div>
+</section>

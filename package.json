@@ -1,21 +1,20 @@
 {
   "name": "civictech.se",
   "private": true,
-  "description": "Website for Civic Tech Sweden (Jekyll + Bulma)",
+  "description": "Civic Tech Sweden website (Hugo and Tailwind CSS)",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/civictechsweden/civictech.se.git"
   },
   "license": "ISC",
-  "dependencies": {
-    "bulma": "1.0.4"
-  },
   "devDependencies": {
-    "image-size": "2.4.0",
-    "parse5": "8.1.1"
+    "@tailwindcss/cli": "4.3.5",
+    "parse5": "8.1.1",
+    "tailwindcss": "4.3.5"
   },
   "scripts": {
-    "build": "JEKYLL_ENV=production bundle exec jekyll build && node scripts/optimize-images.mjs",
-    "check": "node scripts/check-site.mjs"
+    "build": "hugo --gc --cleanDestinationDir",
+    "check": "node scripts/check-site.mjs",
+    "dev": "hugo server"
   }
 }

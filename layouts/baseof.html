@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="{{ site.Language.Name }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{ partial "head.html" . }}
+</head>
+<body>
+  {{ partial "hero.html" . }}
+  <main>
+    {{ block "main" . }}{{ end }}
+    {{ with .Params.partners }}{{ partial "partners.html" $ }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+  <script>
+    const toggle = document.querySelector('.navbar-burger');
+    const menu = document.getElementById(toggle.getAttribute('aria-controls'));
+    toggle.addEventListener('click', () => {
+      const open = !menu.classList.toggle('hidden');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+  </script>
+</body>
+</html>

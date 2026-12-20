@@ -1,0 +1,8 @@
+{{ define "main" }}
+  <section class="band">
+    <div class="wrap">
+      <h1 class="title headline section-title">{{ .Title }}</h1>
+      {{ partial "cards.html" (dict "pages" .RegularPages.ByDate.Reverse "heading" 2) }}
+    </div>
+  </section>
+{{ end }}

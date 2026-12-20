@@ -1,0 +1,34 @@
+{{- /* Responsive variants are checked in next to the original. No encoding at build time. */ -}}
+{{- $src := .src -}}
+{{- $file := path.Join "static" $src -}}
+{{- $width := .width -}}
+{{- $height := .height -}}
+{{- $sources := slice -}}
+{{- if not $width -}}
+  {{- if hasSuffix $src ".svg" -}}
+    {{- $tag := index (findRE "<svg[^>]+>" (readFile $file) 1) 0 -}}
+    {{- $svg := transform.Unmarshal (dict "format" "xml") (printf "%s</svg>" $tag) -}}
+    {{- $box := findRE "[0-9.]+" (index $svg "-viewBox" | default "") -}}
+    {{- $width = index $svg "-width" | default (index $box 2) | strings.TrimSuffix "px" | float | math.Round | int -}}
+    {{- $height = index $svg "-height" | default (index $box 3) | strings.TrimSuffix "px" | float | math.Round | int -}}
+  {{- else -}}
+    {{- $info := images.Config $file -}}
+    {{- $width = $info.Width -}}
+    {{- $height = $info.Height -}}
+  {{- end -}}
+{{- end -}}
+{{- if hasSuffix $src ".webp" -}}
+  {{- range slice 320 640 960 -}}
+    {{- $variant := printf "%s.%d.webp" (strings.TrimSuffix ".webp" $src) . -}}
+    {{- if and (lt . $width) (fileExists (path.Join "static" $variant)) -}}
+      {{- $sources = $sources | append (printf "%s %dw" $variant .) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<img src="{{ $src }}" alt="{{ .alt }}" width="{{ $width }}" height="{{ $height }}"
+  {{- with .class }} class="{{ . }}"{{ end }}
+  {{- if .priority }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}
+  {{- if $sources }}
+    srcset="{{ delimit ($sources | append (printf "%s %dw" $src $width)) ", " }}"
+    sizes="{{ .sizes | default "auto, 100vw" }}"
+  {{- end }}>

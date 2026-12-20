@@ -1,7 +1,7 @@
 {
   "ci": {
     "collect": {
-      "staticDistDir": "./_site",
+      "staticDistDir": "./public",
       "url": ["http://localhost/"],
       "numberOfRuns": 3,
       "settings": {

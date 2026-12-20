@@ -1,0 +1,71 @@
+{{ define "main" }}
+  {{ $events := (where site.RegularPages "Section" "events").ByDate.Reverse }}
+  {{ $related := where $events "TranslationKey" "in" (.Params.categories | default slice) }}
+  <article id="page" class="band lg:pt-20">
+    <div class="wrap">
+      <div class="intro">
+        <h1 class="title headline">{{ .Title }}</h1>
+        {{ with $related }}
+          <h2 class="font-heading text-base uppercase">
+            {{ range . }}<a class="hover:underline" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+          </h2>
+        {{ end }}
+        {{ with .Params.ingress_text }}<p class="title lead mt-10 mb-6">{{ . }}</p>{{ end }}
+      </div>
+      <div class="reading">
+        <div class="content">{{ .Content }}</div>
+        {{ range .Params.contact }}
+          <div class="contact mt-8 flex gap-6 max-md:text-xs lg:mt-16">
+            {{ if .image }}
+              <div class="size-24 shrink-0">
+                {{ partial "image.html" (dict "src" .image "alt" "" "class" "size-full rounded-full object-cover" "sizes" "96px") }}
+              </div>
+            {{ end }}
+            <div class="min-w-0 wrap-anywhere">
+              <h3 class="font-bold">{{ .name }}</h3>
+              {{ if .organisation }}<h4 class="font-bold"><a href="{{ .organisation_link }}">{{ .organisation }}</a></h4>{{ end }}
+              {{ with .text }}<p>{{ . }}</p>{{ end }}
+              {{ with .phone }}<p>{{ . }}</p>{{ end }}
+              {{ with .mail }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
+            </div>
+          </div>
+        {{ end }}
+      </div>
+    </div>
+  </article>
+  {{ with $related }}
+    <section class="band bg-mist">
+      <div class="wrap">
+        <h2 class="title section-title">{{ i18n "project-events" }}</h2>
+        {{ range . }}{{ partial "event-card.html" . }}{{ end }}
+      </div>
+    </section>
+  {{ end }}
+  {{ if eq .Section "groups" }}
+    {{ with where $events "Params.group" .TranslationKey }}
+      <section class="band bg-mist">
+        <div class="wrap">
+          <h2 class="title section-title">{{ i18n "event-title" }}</h2>
+          {{ range . }}{{ partial "event-card.html" . }}{{ end }}
+        </div>
+      </section>
+    {{ end }}
+    {{ $pages := site.RegularPages }}
+    {{ if not .IsTranslated }}
+      {{/* A group with only one language page lists its projects in both languages. */}}
+      {{ range hugo.Sites }}
+        {{ if ne .Language.Name $.Language.Name }}
+          {{ $pages = $pages | append .RegularPages }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
+    {{ with (where (where $pages "Section" "projects") "Params.group" .TranslationKey).ByDate.Reverse }}
+      <section class="band bg-mist">
+        <div class="wrap">
+          <h2 class="title section-title">{{ i18n "project-title" }}</h2>
+          {{ partial "cards.html" (dict "pages" . "heading" 3) }}
+        </div>
+      </section>
+    {{ end }}
+  {{ end }}
+{{ end }}

@@ -1,0 +1,20 @@
+{{ define "main" }}
+  <article class="band relative -mt-28 md:-mt-76 lg:-mt-96">
+    <div class="box mx-auto md:w-[calc(75%-0.375rem)] lg:px-24 lg:py-16">
+      <h1 class="title headline">{{ .Title }}</h1>
+      {{ with .Params.event_date_desc }}<p><strong>{{ . }} / {{ $.Params.place }}</strong></p>{{ end }}
+      <p class="title lead">{{ .Params.ingress_text }}</p>
+      {{ with .Params.links }}
+        <div class="my-10 flex flex-col gap-6 md:flex-row md:flex-wrap">
+          {{ range . }}
+            <a class="button flex-1 bg-white text-center hover:bg-mist" href="{{ .url }}">{{ .title }}</a>
+          {{ end }}
+        </div>
+      {{ end }}
+      <div class="content mx-auto lg:w-[calc(75%-0.375rem)]">
+        {{ .Content }}
+        {{ with .Params.form }}{{ partial "form.html" . }}{{ end }}
+      </div>
+    </div>
+  </article>
+{{ end }}
