@@ -12,7 +12,7 @@ ref: civilkurage
 lang: en
 excerpt: How can we help more people to be able to take a stand by simple means?
 ingress-text: How can we help more people to be able to take a stand by simple means?
-image: /uploads/impact.png
+image: /uploads/impact.webp
 contact:
 - name: Noelle Madsen
   text: Noelle Madsen and Oscar Börjesson developed the site Make Impact together during 2018. Oscar studies at Chalmers and Noelle works as a communicator for Chalmers student union, and the site is a side project. Noelle got the idea for the project during the metoo-fall of 2017 and the discussion on taking a stand against unacceptable behavious was brought up over and over again, seldom providing any ideas on how to create change. During metoohack in Gothenburg a small team created the base of what is now the site makeimpact.se. The site is driven voluntarily without external sponsors or similar.

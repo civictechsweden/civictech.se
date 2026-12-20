@@ -2,7 +2,7 @@
 group: []
 lang: en
 title: Civic Tech Demo Day
-image: "/uploads/folk.jpg"
+image: "/uploads/folk.webp"
 excerpt: Demo day for 14 civic tech projects (note, this event is held in Swedish)
 ingress-text: Demo day for 14 civic tech projects (note, this event is held in Swedish)
 event-date: 2021-10-05 09:00:00 +0200
@@ -20,7 +20,7 @@ links:
 ref: civic-tech-demodag
 
 ---
-![](/uploads/demodag.jpg)
+![](/uploads/demodag.webp)
 
 Civic tech är digitala lösningar som kan göra det offentliga mer öppet och transparent, där medborgare kan vara både medskapare och behovsägare. Med andra ord – teknik för samhällsnytta.
 

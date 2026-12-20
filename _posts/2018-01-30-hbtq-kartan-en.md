@@ -17,7 +17,7 @@ ingress-text: An interactive map of Gothenburg (or maybe Sweden?) where LGBTQ pe
   or allies can review places based on their accessibility for LGBTQ people.
 contact:
 - name: Sofi Ingersdotter
-  image: /uploads/ohlorde.jpg
+  image: /uploads/ohlorde.webp
   text: Oh Lorde is a network that does curiously queer and revolutionary things togheter
     in the spirit of Audre Lorde. The projectleaders in the hackathon are Nino and
     Shelly who togheter long for a more just and democratic queer health.

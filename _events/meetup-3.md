@@ -1,7 +1,7 @@
 ---
 title: 'Integritets-häng'
 ref: meetup-3
-image: "/uploads/hackathon3proj.jpg"
+image: "/uploads/hackathon3proj.webp"
 excerpt: 'Meetup för Civic Tech-communitiet i Stockholm'
 ingress-text: En dag med workshops om integritet och anonymitet. Lär dig mer eller sprid det du redan kan!
 group: stockholm

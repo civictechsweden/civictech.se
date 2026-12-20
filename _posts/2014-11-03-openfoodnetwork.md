@@ -12,10 +12,10 @@ tags:
 ref: openfoodnetwork
 ingress-text: Open Food Networks plattform
 excerpt:
-image: /uploads/ofn-global-logo.png
+image: /uploads/ofn-global-logo.webp
 contact:
 - name: Open Food Network Scandinavia
-  image: /uploads/ofn-scandinavia-logo.png
+  image: /uploads/ofn-scandinavia-logo.webp
   mail: info@openfoodnetwork.no
   organisation: openfoodnetwork.no
   organisation-link: https://www.openfoodnetwork.no/

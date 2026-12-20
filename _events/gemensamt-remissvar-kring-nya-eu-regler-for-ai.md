@@ -2,7 +2,7 @@
 group: []
 lang: sv
 title: Gemensamt remissvar kring nya EU-regler för AI
-image: "/uploads/clean_till_hemsidan.jpg"
+image: "/uploads/clean_till_hemsidan.webp"
 excerpt: 'Nu skriver vi tillsammans igen - i ett öppet gemensamt dokument!  Den 21
   maj skickades Europeiska kommissionens förslag till "Förordning om harmoniserade
   regler för artificiell intelligens" ut på remiss från Regeringskansliet, och Civic

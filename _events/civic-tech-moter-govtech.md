@@ -2,7 +2,7 @@
 group: []
 lang: sv
 title: Civic Tech möter GovTech
-image: "/uploads/civic-tech-moter-govtech-fb.jpg"
+image: "/uploads/civic-tech-moter-govtech-fb.webp"
 excerpt: Civic Tech Sweden visar en rad exempel på projekt och digitala verktyg för
   demokrati, delaktighet och transparens under denna session som är en fristående
   del av GovTech Day 2020.
@@ -26,7 +26,7 @@ links:
 ref: civictechgovtech2020
 
 ---
-![](/uploads/civic-tech-moter-govtech-fb.jpg)
+![](/uploads/civic-tech-moter-govtech-fb.webp)
 
 Du behöver inte ha biljett till hela konferensen för att delta i denna breakout session utan här är deltagande gratis! En länk för deltagande via Zoom kommer att skickas ut till dig som anmält dig på [https://pretix.eu/civictechse/govtechday2020/](https://pretix.eu/civictechse/govtechday2020/ "https://pretix.eu/civictechse/govtechday2020/") eller som anmält dig till hela GovTech Day.
 

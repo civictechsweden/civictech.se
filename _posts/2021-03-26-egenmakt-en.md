@@ -5,7 +5,7 @@ ref: egenmakt
 lang: en
 ingress-text: Digital support for work rehabilitation
 excerpt: Digital support for work rehabilitation
-image: /uploads/egenmakt-digitalt_stod-1024x584.jpg
+image: /uploads/egenmakt-digitalt_stod-1024x584.webp
 contact:
 - name: Karin Jacobsen
   mail: karin.jacobsen@extern.stockholm.se

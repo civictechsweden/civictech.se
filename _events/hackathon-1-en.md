@@ -3,7 +3,7 @@ title: 'Hackathon #1'
 permalink: "/en/hackathon-1/"
 lang: en
 ref: hackathon-1
-image: "/uploads/hackathon-1.jpg"
+image: "/uploads/hackathon-1.webp"
 excerpt: 'Hackathon #1 for the civic tech community of Gothenburg'
 ingress-text: Welcome to Gothenburg's new meeting point for the civic tech community!
   The first hackathon will be a full day of exciting projects, good food and fika

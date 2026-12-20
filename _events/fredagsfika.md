@@ -2,7 +2,7 @@
 group: []
 lang: sv
 title: Fredagsfika (avslutat)
-image: "/uploads/fredagsfika.jpg"
+image: "/uploads/fredagsfika.webp"
 excerpt: Var med på digitalt fika för folk i Civic Tech Sweden-communityn varje fredag
   klockan 15!
 ingress-text: 'Var med på digitalt fika för folk i Civic Tech Sweden-communityn varje
@@ -16,7 +16,7 @@ links:
 ref: fredagsfika
 
 ---
-![](/uploads/fredagsfika.jpg)
+![](/uploads/fredagsfika.webp)
 
 Uppdaterat: vi har inte längre fredagsfika.
 

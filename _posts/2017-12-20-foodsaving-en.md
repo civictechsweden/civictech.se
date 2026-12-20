@@ -15,10 +15,10 @@ excerpt: Karrot is a sleek and user-friendly open source tool where people can c
   pickups to save food from being wasted and to share it freely.
 ingress-text: Karrot is a sleek and user-friendly open source tool where people can
   coordinate pickups to save food from being wasted and to share it freely.
-image: /uploads/logo-karrot.png
+image: /uploads/logo-karrot.webp
 contact:
 - name: Solidariskt Kylskåp
-  image: /uploads/logo-solikyl.png
+  image: /uploads/logo-solikyl.webp
   mail: kontakt@solikyl.se
   organisation: solikyl.se
   organisation-link: https://solikyl.se/

@@ -1,7 +1,7 @@
 ---
 title: Ta tillbaka rummet!
 ref: hackathon-3
-image: /uploads/hackathon3proj.jpg
+image: /uploads/hackathon3proj.webp
 excerpt: 'Hackathon #3 för Civic Tech-communitiet i Stockholm'
 ingress-text: Civic Tech Sweden's tredje hackathon "Ta tillbaka rummet!" är nu öppet för deltagare att anmäla sig till! Hacket är separatistiskt för kvinnor och icke-binära och äger rum den 26e Januari i Stockholm. Vi bjuder på mat och fika, intressanta projekt och skönt häng!
 group: stockholm

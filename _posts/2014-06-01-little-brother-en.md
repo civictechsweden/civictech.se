@@ -13,7 +13,7 @@ ref: lillebror
 lang: en
 ingress-text: DFRI worked on a crowdsourced translation of Cory Doctorow’s Little Brother.
 excerpt: DFRI are currently working on a crowdsourced translation of Cory Doctorow’s Little Brother into Swedish.
-image: /uploads/little-brother-logo.jpg
+image: /uploads/little-brother-logo.webp
 contact:
 - name: :DFRI - The digital freedom and rights association
   image: /uploads/dfri_logotype_english_orange.svg

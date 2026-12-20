@@ -1,7 +1,7 @@
 ---
 title: 'OpenHeroines meetup'
 ref: meetup-9
-image: "/uploads/openheroines.png"
+image: "/uploads/openheroines-event.webp"
 excerpt: 'Kom och diskutera om civic tech och hur vi kan göra det svenska systemet inkluderande för alla!'
 ingress-text: Kom och diskutera om civic tech och hur vi kan göra det svenska systemet inkluderande för alla!
 event-date: 2019-11-19 18:00:00 +02:00

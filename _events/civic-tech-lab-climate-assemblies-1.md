@@ -2,7 +2,7 @@
 group: []
 lang: sv
 title: 'Civic Tech Lab: Climate Assemblies'
-image: "/uploads/assemblies.jpg"
+image: "/uploads/assemblies.webp"
 excerpt: 'Welcome to our 2-part lab about climate assemblies!  Climate assemblies
   is a method where randomly selected citizens deliberate, meet experts and develop
   concrete recommendations for governments. '

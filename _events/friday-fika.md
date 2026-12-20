@@ -2,7 +2,7 @@
 group: []
 lang: en
 title: Friday Fika (not anymore)
-image: "/uploads/fredagsfika.jpg"
+image: "/uploads/fredagsfika.webp"
 excerpt: 'Join our informal digital "fika" for people in the Civic Tech Sweden community
   every Friday at 3 pm! '
 ingress-text: 'Join our informal digital "fika" for people in the Civic Tech Sweden
@@ -16,7 +16,8 @@ links:
 ref: fredagsfika
 
 ---
-![](/uploads/fredagsfika.jpg)  
+![](/uploads/fredagsfika.webp)
+
 Updated: We don't have Friday fikas anymore.
 
 Previous text:

@@ -6,7 +6,7 @@ ref:
 author: "Pierre Mesure"
 tags: ["open-data", "myndigheter", "sweden"]
 excerpt: "För några veckor sedan gick Statskontoret ut med ett förvånande besked: de hade hittat 25 nya myndigheter som ingen verkade ha koll på."
-image: /uploads/blog/vem-har-koll-pa-sveriges-myndigheter/01.png
+image: /uploads/blog/vem-har-koll-pa-sveriges-myndigheter/01.webp
 medium_url: https://medium.com/civictechsweden/vem-har-koll-p%C3%A5-sveriges-myndigheter-dc8ca8e9dab7
 medium_id: dc8ca8e9dab7
 ---
@@ -50,7 +50,7 @@ Alla dessa har sitt eget mål för att kartlägga den statliga förvaltningen oc
 
 Därför har jag startat projektet [Myndighetsdata](https://github.com/civictechsweden/myndighetsdata): myndigheternas nyckelinformation på en och samma plats. Datamängden innehåller information från alla listor ovan, inklusive nedlagda myndigheter, gamla och alternativa namn, och försöker att slå ihop informationen på ett automatiserat sätt.
 
-![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/01.png)
+![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/01.webp)
 
 Här är ett exempel med Ekonomistyrningsverkets data sammanslaget:
 
@@ -91,7 +91,7 @@ Nedan redovisar jag mer i detalj vad jag lärde mig från varje källa samt de o
 
 #### SCB:s myndighetsregister
 
-![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/02.png)
+![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/02.webp)
 
 SCB har sedan 2007 ([SFS 2007:755](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2007755-om-det-allmanna_sfs-2007-755/)) i uppdrag att hålla ett myndighetsregister med grundläggande information. Som förordningen säger ska registret innehålla domstolar, affärsverk och utlandsmyndigheter men inte kommittéer eller särskilda utredare. Eftersom den skrevs 2007 fanns det bara instruktion om att göra registret “tillgängligt för allmänheten genom en publik webbplats”.
 
@@ -103,7 +103,7 @@ Utöver kvaliteten är det också förvånande att SCB blockerar besökaren om m
 
 #### Statskontorets fakta om statsförvaltningen
 
-![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/03.png)
+![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/03.webp)
 
 Statskontoret har i uppdrag att följa och beskriva den offentliga sektorns utveckling och publicerar i samband med sina kvalitativa rapporter en lista över myndigheter i en Excel-fil. Det är utan tvivel den mest pålitliga källan, inte minst för att myndigheten får riktade uppdrag som kompletterar den översiktliga bilden över statlig förvaltning. Det var under ett uppdrag att kartlägga nämndmyndigheter som 25 små nämnder hittades och blev tillagda till listan. Statskontoret är dessutom väldigt mån om att definiera vad de anser är en myndighet och vad som ingår i deras kartläggning: utlandsrepresentation och riksdagsmyndigheter exkluderas samt tillfälliga verksamheter.
 
@@ -111,7 +111,7 @@ Listan innehåller många uppgifter som måste ha samlats manuellt, såsom alter
 
 #### Ekonomistyrningsverket
 
-![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/04.jpg)
+![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/04.webp)
 
 ESV (OBS: min nuvarande arbetsgivare men detta inlägg är inget som myndigheten står bakom) har ganska bra koll på Sveriges myndigheter av olika anledningar:
 
@@ -133,7 +133,7 @@ Arbetsgivarverket är statens arbetsgivarorganisation och en myndighet i sig. De
 
 #### Regeringskansliets rättsdatabaser
 
-![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/06.png)
+![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/06.webp)
 
 Inte per se en lista över myndigheter men kanske den viktigaste källan eftersom den innehåller alla myndigheters instruktioner. Inte alla myndigheter har ett regleringsbrev eller en årsredovisning, men i princip alla har en instruktion. De allra flesta instruktionerna har ett väldigt tydligt namn “Förordning med instruktion för XXX” eller “Lag med instruktion för YYY” för riksdagsmyndigheter, vilket gör det väldigt enkelt att hitta de allra flesta myndigheterna ända sedan 1960-talet. Tyvärr delar vissa myndigheter en instruktion så det går t.ex. inte att veta hur många [lokala säkerhetsnämnder vid kärntekniska anläggningar](https://beta.rkrattsbaser.gov.se/sfs/item?bet=2007%3A1054) det finns utan att koppla det till en annan källa (som Statskontorets lista).
 
@@ -141,7 +141,7 @@ I övrigt är databasen av väldigt bra kvalitet, med några få undantag ([Form
 
 #### Wikipedia och Wikidata
 
-![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/07.png)
+![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/07.webp)
 
 Alla känner nog till Wikipedia men det är kanske färre som har hört talas om syskonprojektet Wikidata. Databasen innehåller mycket av Wikipedias information i ett strukturerat format (SPARQL), vilket gör det möjligt att hämta alla myndigheter och mycket metadata (om sådana finns). Tack vare projektets många volontärer och initiativ som [Govdirectory](https://www.wikidata.org/wiki/Wikidata:WikiProject_Govdirectory) och [Wikidata Riksdag](https://www.wikidata.org/wiki/Wikidata:WikiProject_Sweden/Swedish_Riksdag_documents) finns många svenska myndigheter på Wikidata, och mycket mer!
 
@@ -151,6 +151,6 @@ På sikt hoppas jag att mitt lilla projekt gör att vi kan samla ännu mer infor
 
 #### Handlingar.se
 
-![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/08.png)
+![](/uploads/blog/vem-har-koll-pa-sveriges-myndigheter/08.webp)
 
 Ännu en inofficiell källa är [handlingar.se](http://handlingar.se/), ett viktigt initiativ från Open Knowledge Sweden för att modernisera Sveriges offentlighetsprincip. Det är en plattform som gör det lätt att begära allmänna handlingar, kartlägga offentliga aktörers svar och publicera det som lämnas ut som öppna data. Elenor Weimar, Mattias Axell m.fl. gör ett grymt jobb med denna tjänst som bygger på öppen källkod och finns i [många länder i världen](http://alaveteli.org/deployments/), och en av deras insatser är en lista över organisationer som omfattas av offentlighetsprincipen, vilken de publicerar som öppna data (CSV). Listan innehåller mer än bara myndigheter men det går att filtrera på vissa kategorier.

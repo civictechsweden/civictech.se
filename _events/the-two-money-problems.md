@@ -2,7 +2,7 @@
 group: []
 lang: en
 title: 'Civic Tech Lab: The Two Money Problems'
-image: "/uploads/bg_hemsidan.jpg"
+image: "/uploads/bg_hemsidan.webp"
 excerpt: Are you running a Civic Tech project anywhere in the world, or planning to
   do so? Welcome to our lab about money problems on May 5th!
 ingress-text: Are you running a Civic Tech project anywhere in the world, or planning
@@ -22,7 +22,7 @@ links:
 ref: money-problems
 
 ---
-![](/uploads/02money.jpg)
+![](/uploads/02money.webp)
 
 **Are you running a project within the civic tech field?** Then you recognise “The Two Money Problems”, where the first problem is about getting started and the second is about sustaining and scaling your solution over time.
 

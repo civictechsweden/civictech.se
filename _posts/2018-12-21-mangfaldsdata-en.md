@@ -12,7 +12,7 @@ ref: mangfaldsdata
 lang: en
 excerpt: Site to publish diversity data of organisations
 ingress-text: Site to publish diversity data of organisations
-image: /uploads/oppna-mangfaldsdata-logo.png
+image: /uploads/oppna-mangfaldsdata-logo.webp
 contact:
 - name: Mattias Axell
   text: I created this project during a hackathon and thought it could brought back into the light for this hack. I’ve been involved in the open data-movement for a long time and I’ve felt that the lack of diversity of the movement has had a negative effect on the development. I feel like there is a real need for more and different perspectives in many organisations which could really help them to easier achieve their goals. I believe this project can help organisations in Sweden to be more aware of and better understand that the current situation is problematic. I believe the world will develop in a healthier way if more perspectives are included by improving the diversity and equality within organisations!

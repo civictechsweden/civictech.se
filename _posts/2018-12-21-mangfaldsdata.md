@@ -11,7 +11,7 @@ tags:
 ref: mangfaldsdata
 excerpt: Sida för att publicera mångfaldsdata om organisationer.
 ingress-text: Sida för att publicera mångfaldsdata om organisationer.
-image: /uploads/oppna-mangfaldsdata-logo.png
+image: /uploads/oppna-mangfaldsdata-logo.webp
 contact:
 - name: Mattias Axell
   text: Jag startade det här projektet under ett hack och tänkte att det kunde få nytt liv under detta hack! Jag har länge varit involverad i öppna data-rörelsen och känt av hur bristen på olika aspekter av mångfald bland engagerade har hämmat utvecklingen. Som jag har förstått det behövs verkligen fler och annorlunda perspektiv i många organisationer som verkligen kan hjälpa dem att bli framgångsrika. Därför tror jag starkt på att detta projekt kan hjälpa organisationer i Sverige att bli medvetna och bättre förstå att nuvarande situation är problematisk och skadlig. Jag tror att världen utvecklas hälsosammare om fler perspektiv inkluderas genom mer jämlikhet och jämställdhet inom organisationer!

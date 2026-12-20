@@ -1,7 +1,7 @@
 ---
 title: 'Debian Day 2019'
 ref: meetup-6
-image: "/uploads/debian-cake-meetup-6.jpeg"
+image: "/uploads/debian-cake-meetup-6.webp"
 excerpt: 'Vi firar Debian som fyller 26 år!'
 ingress-text: Den 16 augusti fyller Debian 26 år. Kom och fira Debian Day 2019 på Goto 10!
 event-date: 2019-08-16 16:00:00 +02:00

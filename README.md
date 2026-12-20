@@ -5,7 +5,6 @@
 ## Run locally
 
 Use the Ruby version in [`.ruby-version`](.ruby-version), Bundler and Node.js 26.
-npm installs Bulma and the production image tools.
 
 ```sh
 npm ci
@@ -14,7 +13,7 @@ bundle exec jekyll serve
 ```
 
 Open [localhost:4000](http://127.0.0.1:4000/) and press Ctrl+C in the terminal to stop the server.
-To check the production build, run `npm run build`.
+To check the production build, run `npm run build && npm run check`.
 
 ## Edit content
 
@@ -27,6 +26,8 @@ To check the production build, run `npm run build`.
 | `en/` | English pages |
 | `_data/menu.yml` | Swedish and English navigation |
 | `_includes/` | Shared elements such as the menu and footer |
+
+Add WebPs to `_uploads/` and link to `/uploads/name.webp`. The build picks up optional `name.320.webp`, `name.640.webp` and `name.960.webp` variants alongside it.
 
 ## Contribute and publish
 

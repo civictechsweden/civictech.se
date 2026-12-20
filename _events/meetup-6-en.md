@@ -1,7 +1,7 @@
 ---
 title: 'Debian Day 2019'
 ref: meetup-6
-image: "/uploads/debian-cake-meetup-6.jpeg"
+image: "/uploads/debian-cake-meetup-6.webp"
 lang: en
 excerpt: 'We celebrate Debian which turns 26 years old!'
 ingress-text: On the 16th of August, Debian turns 26 years old. Come and celebrate Debian Day 2019 at Goto 10!

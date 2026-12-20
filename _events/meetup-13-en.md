@@ -2,7 +2,7 @@
 title: 'Civic Tech Sthlm #11 – What future for open data in Sweden?'
 ref: meetup-13
 lang: en
-image: "/uploads/opendata.jpg"
+image: "/uploads/opendata.webp"
 excerpt: "Come and discuss with your government about Sweden's open data policy for 2020, and listen to Canada's Open gov executive director tell us how her country became a leader in open data!"
 ingress-text: "Come and discuss with your government about Sweden's open data policy for 2020, and listen to Canada's Open gov executive director tell us how her country became a leader in open data!"
 event-date: 2020-02-04 18:00:00 +02:00

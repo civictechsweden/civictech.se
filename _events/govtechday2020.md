@@ -2,7 +2,7 @@
 group: _groups/civic-tech-platform.md
 lang: sv
 title: GovTech Day 2020
-image: "/uploads/govtechday_facebook_linkedin_2.jpg"
+image: "/uploads/govtechday_facebook_linkedin_2.webp"
 excerpt: 'GovTech innebär nya digitala välfärdstjänster för medarbetare och medborgare
   som skapas i samverkan mellan innovativa företag och offentlig sektor. På GovTech
   Day 2020 samlas olika aktörer för att sätta fokus på att mobilisera ett framgångsrikt
@@ -22,7 +22,7 @@ links:
 ref: govtechday2020
 
 ---
-![](/uploads/govtechday_facebook_linkedin_2.jpg)
+![](/uploads/govtechday_facebook_linkedin_2.webp)
 
 GovTech innebär nya välfärdstjänster för medarbetare och medborgare som skapas i samverkan mellan innovativa företag och offentlig sektor. Innovation inom GovTech kan effektivisera användandet av skattepengar och förbättra livet för medborgare. Till exempel genom satsningar på innovativ teknik inom hälso- och sjukvård eller digitalisering av offentliga tjänster. Globalt sker en snabb utveckling inom området.
 

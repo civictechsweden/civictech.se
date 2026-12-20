@@ -16,10 +16,10 @@ lang: en
 ref: dinriksdag
 excerpt: How will we create laws in the future?
 ingress-text: How will we create laws in the future?
-image: /uploads/dinriksdag.png
+image: /uploads/dinriksdag.webp
 contact:
 - name: Pierre Mesure
-  image: /uploads/pierre.jpg
+  image: /uploads/pierre.webp
   text:
   mail: pierre(at)mesu.re
 group: _groups/stockholm-en.md

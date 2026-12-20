@@ -15,10 +15,10 @@ tags:
 ref: dinriksdag
 excerpt: Hur ska vi skapa lagar i framtiden?
 ingress-text: Hur ska vi skapa lagar i framtiden?
-image: /uploads/dinriksdag.png
+image: /uploads/dinriksdag.webp
 contact:
 - name: Pierre Mesure
-  image: /uploads/pierre.jpg
+  image: /uploads/pierre.webp
   text:
   mail: pierre(at)mesu.re
 group: _groups/stockholm.md

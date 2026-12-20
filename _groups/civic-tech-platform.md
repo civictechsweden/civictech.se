@@ -6,33 +6,33 @@ excerpt: Civic Tech Platform stöder civic tech-ekosystemet i Sverige.
 ingress-text: ''
 contact:
 - name: Pernilla Näsfors Östmar
-  image: "/uploads/pernilla.jpg"
+  image: "/uploads/pernilla.webp"
   mail: hello@civictech.se
 partners:
 - title: Vinnova
   link: https://www.vinnova.se/e/civic-tech/digitala-tjanster-for-2019-04507/
-  logo: "/uploads/vinnova_green_payoff_rgb.png"
+  logo: "/uploads/vinnova_green_payoff_rgb.webp"
 - title: Digidem Lab
   link: https://digidemlab.org/
   logo: "/uploads/digidemlab-logo.svg"
 - title: Coompanion Sverige
   link: https://coompanion.se/
-  logo: "/uploads/coompanion.jpg"
+  logo: "/uploads/coompanion.webp"
 - title: RISE
   logo: "/uploads/rise-logo.svg"
   link: https://ri.se
 - title: Centrum för Tjänsteforskning
   link: https://www.kau.se/ctf
-  logo: "/uploads/logotype-text-ctf.png"
+  logo: "/uploads/logotype-text-ctf.webp"
 - title: Code for All
   link: https://codeforall.org/
-  logo: "/uploads/codeforall.png"
+  logo: "/uploads/codeforall.webp"
 - title: Mötesplats Social Innovation
   link: https://socialinnovation.se/
-  logo: "/uploads/msi-logo-farg.png"
+  logo: "/uploads/msi-logo-farg.webp"
 - title: Bron Innovation
   link: https://www.broninnovation.se/
-  logo: "/uploads/bron_svart-png.png"
+  logo: "/uploads/bron_svart-png.webp"
 
 ---
 Mellan april 2020 och december 2021 fick Digidem Lab förtroendet av Vinnova att samordna och utveckla ett nationellt civic tech-ekosystem i Sverige.

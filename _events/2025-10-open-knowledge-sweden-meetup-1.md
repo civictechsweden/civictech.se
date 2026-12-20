@@ -1,7 +1,7 @@
 ---
 title: "Open Knowledge Sweden Meetup #1"
 ref: 2025-10-open-knowledge-sweden-meetup-1
-image: "/uploads/group-pic.jpg"
+image: "/uploads/group-pic.webp"
 excerpt: "Kom och prata om öppen kunskap och till något att dricka och äta!"
 ingress-text: "Kom och prata om öppen kunskap och till något att dricka och äta"
 event-date: 2025-10-23 18:00:00 +02:00

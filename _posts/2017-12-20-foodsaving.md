@@ -13,10 +13,10 @@ excerpt: Karrot är en användarvänlig open source-plattform för att samordna 
   av mat som annars skulle kastas, för att dela ut den gratis.
 ingress-text: Karrot är en användarvänlig open source-plattform för att samordna insamling
   av mat som annars skulle kastas, för att dela ut den gratis.
-image: /uploads/logo-karrot.png
+image: /uploads/logo-karrot.webp
 contact:
 - name: Solidariskt Kylskåp
-  image: /uploads/logo-solikyl.png
+  image: /uploads/logo-solikyl.webp
   mail: kontakt@solikyl.se
   organisation: solikyl.se
   organisation-link: https://solikyl.se/

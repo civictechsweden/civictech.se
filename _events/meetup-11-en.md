@@ -1,7 +1,7 @@
 ---
 title: 'Hands-on Cryptoparty in Uppsala!'
 ref: meetup-11
-image: "/uploads/cryptoparty-logo.png"
+image: "/uploads/cryptoparty-logo.webp"
 lang: en
 excerpt: 'Hands-on with digital privacy and security!'
 ingress-text: Help each other to install, configure, and get to know tools for improved digital privacy, anonymity, and security.

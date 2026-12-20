@@ -14,13 +14,13 @@ partners:
   link: https://digidemlab.org
   logo: /uploads/digidemlab-logo.svg
 - title: Solidariskt Kylskåp
-  logo: /uploads/logo-solikyl.png
+  logo: /uploads/logo-solikyl.webp
   link: https://solikyl.se/
 - title: Sharing cities Sweden
-  logo: /uploads/sharingcities.png
+  logo: /uploads/sharingcities.webp
   link: https://www.sharingcities.se/
 - title: Skjutsgruppen
-  logo: /uploads/skjutsgruppen.png
+  logo: /uploads/skjutsgruppen.webp
   link: https://skjutsgruppen.nu/
 
 ---

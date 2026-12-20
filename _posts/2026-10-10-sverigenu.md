@@ -10,10 +10,10 @@ tags:
 ref: sverigenu
 ingress-text: Öppna data från hela Sverige på ett ställe!
 excerpt: Öppna data från hela Sverige på ett ställe!
-image: /uploads/sverigenu.png
+image: /uploads/sverigenu.webp
 contact:
 - name: Hamed Adeli
-  image: /uploads/hamed.jpg
+  image: /uploads/hamed.webp
   text: Medlem i Open Knowledge Sweden och drivande i SverigeNu och SundsvallNu
   mail: adeli.hamed@pm.me
   organisation: SverigeNu

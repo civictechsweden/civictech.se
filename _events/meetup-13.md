@@ -1,7 +1,7 @@
 ---
 title: 'Civic Tech Sthlm #11 – Vilken framtid har öppna data i Sverige?'
 ref: meetup-13
-image: "/uploads/opendata.jpg"
+image: "/uploads/opendata.webp"
 excerpt: 'Kom och prata med regeringen och dina myndigheter om öppna data policies för 2020, och lyssna på Kanadas OpenGov chef berättelse om hur de blev ett av de bästa länderna inom området!'
 ingress-text: Kom och prata med regeringen och dina myndigheter om öppna data policies för 2020, och lyssna på Kanadas OpenGov chef berättelse om hur de blev ett av de bästa länderna inom området!
 event-date: 2020-02-04 18:00:00 +02:00

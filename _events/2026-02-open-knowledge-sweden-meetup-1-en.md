@@ -2,7 +2,7 @@
 title: "Open Knowledge Sweden Meetup 2026 #1"
 ref: 2026-02-open-knowledge-sweden-meetup-1
 lang: en
-image: "/uploads/group-pic.jpg"
+image: "/uploads/group-pic.webp"
 excerpt: "Come and talk open knowledge and buy something to drink and eat!"
 ingress-text: "Come and talk open knowledge and buy something to drink and eat"
 event-date: 2026-02-24 18:00:00 +02:00

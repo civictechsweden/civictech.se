@@ -13,10 +13,10 @@ ref: wikidata
 lang: en
 ingress-text: Build and reuse the biggest knowledge database!
 excerpt: Build and reuse the biggest knowledge database!
-image: /uploads/wikidata.png
+image: /uploads/wikidata.webp
 contact:
 - name: Jan Ainali
-  image: /uploads/janainali.jpg
+  image: /uploads/janainali.webp
 ---
 
 Wikidata is a central storage for structured data for all the Wikimedia projects, including Wikipedia. It can be freely queried and edited and it uses standards which make it easy to compare data internationally and manipulate it.

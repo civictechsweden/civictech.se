@@ -4,7 +4,7 @@ date: 2000-12-01 12:27:24 +0100
 ref: medborgarnavet
 ingress-text: En medborgar-centrerad informationsdelningstjänst för en öppen e-förvaltning.
 excerpt: En medborgar-centrerad informationsdelningstjänst för en öppen e-förvaltning.
-image: /uploads/hub-4413618__480.jpg
+image: /uploads/hub-4413618__480.webp
 contact:
 - name: Britta Sandblom
   text: Verkställande tjänsteperson

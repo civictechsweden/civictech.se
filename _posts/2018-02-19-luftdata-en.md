@@ -12,10 +12,10 @@ ref: luftdata
 lang: en
 ingress-text: Build your own measuring station for air particles and become part of a global citizen science network
 excerpt: Build your own measuing station for air particles
-image: /uploads/luftdaten-footer-logo.png
+image: /uploads/luftdaten-footer-logo.webp
 contact:
 - name: Ideella föreningen Luftdata
-  image: /uploads/luftdaten-footer-logo.png
+  image: /uploads/luftdaten-footer-logo.webp
   mail: info@luftdata.se
   organisation: luftdata.se
   organisation-link: https://luftdata.se/

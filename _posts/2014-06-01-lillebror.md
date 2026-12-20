@@ -12,7 +12,7 @@ tags:
 ref: lillebror
 ingress-text: DFRI anordnade en volontärdriven översättning av Cory Doctorows bok Little Brother.
 excerpt: En översättning av Cory Doctorows bok Little Brother.
-image: /uploads/little-brother-logo.jpg
+image: /uploads/little-brother-logo.webp
 contact:
 - name: :DFRI - Föreningen för digitala fri- och rättigheter
   image: /uploads/dfri_logotype_english_orange.svg

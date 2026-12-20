@@ -2,7 +2,7 @@
 group: []
 lang: en
 title: Civic Tech meets GovTech
-image: "/uploads/civic-tech-moter-govtech-fb.jpg"
+image: "/uploads/civic-tech-moter-govtech-fb.webp"
 excerpt: Civic Tech Sweden shows a number of projects and digital tools for democracy,
   participation and transparency during this session, which is an independent part
   of GovTech Day 2020.
@@ -18,7 +18,7 @@ links:
 ref: civictechgovtech2020
 
 ---
-![](/uploads/civic-tech-moter-govtech-fb.jpg)
+![](/uploads/civic-tech-moter-govtech-fb.webp)
 
 **Note! The event is held in Swedish, hence the description below in Swedish.**
 

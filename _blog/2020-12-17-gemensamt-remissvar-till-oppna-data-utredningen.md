@@ -6,14 +6,14 @@ ref:
 author: "Pernilla Näsfors Östmar"
 tags: ["open-data", "öppna-data"]
 excerpt: "Idag är vi 12 organisationer som har skickat in ett gemensamt remissvar till Öppna data-utredningens huvudbetänkande Innovation genom information, SOU 2020:55 (dnr I2020/02346). Vårt remissvar, samt…"
-image: /uploads/blog/gemensamt-remissvar-till-oppna-data-utredningen/01.png
+image: /uploads/blog/gemensamt-remissvar-till-oppna-data-utredningen/01.webp
 medium_url: https://medium.com/civictechsweden/gemensamt-remissvar-till-%C3%B6ppna-data-utredningen-fa3724fce173
 medium_id: fa3724fce173
 ---
 
 Idag är vi 12 organisationer som har skickat in ett gemensamt remissvar till [Öppna data-utredningens huvudbetänkande Innovation genom information](https://www.regeringen.se/remisser/2020/09/remiss-av-oppna-data-utredningens-huvudbetankande-innovation-genom-information-sou-202055/), SOU 2020:55 (dnr I2020/02346). Vårt remissvar, samt flera andra organisationers remissvar, finns även samlade i en [mapp på Google Drive](https://drive.google.com/drive/u/0/folders/14DJW59lpVWS2T7z_GYs6dx4jVjhW2tUA), men vi har också valt att publicera remissvaret här nedan.
 
-![](/uploads/blog/gemensamt-remissvar-till-oppna-data-utredningen/01.png)
+![](/uploads/blog/gemensamt-remissvar-till-oppna-data-utredningen/01.webp)
 
 Följande organisationer står bakom det gemensamma remissvaret:
 

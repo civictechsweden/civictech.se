@@ -2,7 +2,7 @@
 group: _groups/civic-tech-platform.md
 lang: en
 title: Cocreate Technology for the Common Good
-image: "/uploads/almedalen_eventbrite.jpg"
+image: "/uploads/almedalen_eventbrite.webp"
 excerpt: " Civic Tech Lab during Digital Almedalen (Note! The event is held in Swedish!)"
 ingress-text: " Civic Tech Lab during Digital Almedalen (Note! The event is held in
   Swedish!)"
@@ -21,7 +21,7 @@ links:
 ref: almedalen2021
 
 ---
-![](/uploads/almedalen_eventbrite.jpg)
+![](/uploads/almedalen_eventbrite.webp)
 
 **Träffa svenska civic tech-projekt och hjälp dem bli ännu bättre!**
 

@@ -13,10 +13,10 @@ ref: handlingar
 lang: en
 ingress-text: Access to information in the XXIth century!
 excerpt: Access to information in the XXIth century!
-image: /uploads/handlingar.png
+image: /uploads/handlingar.webp
 contact:
 - name: Elenor Weijmar
-  image: /uploads/elle.jpg
+  image: /uploads/elle.webp
   text: Expert in Swedish access to information and open data, co-chair for Open Knowledge Sweden
   mail: elenor@undervaka.se
   organisation: handlingar.se

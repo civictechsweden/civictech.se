@@ -10,10 +10,10 @@ ingress-text: Digital and local carbon budgets as a cloud service to municipalit
   regions and their inhabitants
 excerpt: Digital and local carbon budgets as a cloud service to municipalities, regions
   and their inhabitants
-image: /uploads/climatevisualizer-skarmdump-liten.png
+image: /uploads/climatevisualizer-skarmdump-liten.webp
 contact:
 - name: Anders Heggestad
-  image: /uploads/bild-anders-heggestad-square.jpg
+  image: /uploads/bild-anders-heggestad-square.webp
   mail: anders@klimatsekretariatet.se
   organisation: klimatsekretariatet.se
   organisation-link: https://www.klimatsekretariatet.se/

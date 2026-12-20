@@ -8,13 +8,13 @@ image: "/assets/images/civictech-banner.jpg"
 principles:
 - title: Power to the people
   text: Demokrati, deltagande och transparens.
-  image: "/assets/images/power.png"
+  image: "/assets/images/power.webp"
 - title: Sharing is caring
   text: Kollaborativ ekonomi, gemensamma resurser och hållbar konsumtion.
-  image: "/assets/images/sharing.png"
+  image: "/assets/images/sharing.webp"
 - title: I like to move it
   text: Hållbara transporter, resande och rörlighet.
-  image: "/assets/images/moveit.png"
+  image: "/assets/images/moveit.webp"
 partners:
 - title: Digidem Lab
   link: http://digidemlab.org
@@ -27,13 +27,13 @@ partners:
   logo: /uploads/dfri_logotype_english_orange.svg
 - title: Datastory
   link: https://www.datastory.org
-  logo: /uploads/datastory.png
+  logo: /uploads/datastory.webp
 - title: NOSAD
   link: https://nosad.se
-  logo: /uploads/nosad.png
+  logo: /uploads/nosad.webp
 - title: Goto 10
   link: https://goto10.se
-  logo: /uploads/logo-goto10.png
+  logo: /uploads/logo-goto10.webp
 - title: J++
   link: https://jplusplus.org/
   logo: /uploads/jplusplus.svg
@@ -46,13 +46,13 @@ partners:
   link: https://www.klimatkollen.se
   logo: /uploads/klimatkollen.svg
 - title: Solidariskt Kylskåp
-  logo: /uploads/logo-solikyl.png
+  logo: /uploads/logo-solikyl.webp
   link: http://solikyl.se/
 - title: Sharing cities Sweden
-  logo: /uploads/sharingcities.png
+  logo: /uploads/sharingcities.webp
   link: https://www.sharingcities.se/
 - title: Skjutsgruppen
-  logo: /uploads/Skjutsgruppen_square_logo.png
+  logo: /uploads/Skjutsgruppen_square_logo.webp
   link: https://forum.skjutsgruppen.se/t/en-minuts-introduktion-till-rorelsen/32
 - title: Smarta Kartan
   logo: /uploads/smarta-kartan-logo.svg
@@ -62,7 +62,7 @@ partners:
   logo: /uploads/voteit-logo-purple.svg
   link: https://voteit.se
 - title: Öppna Skolplattformen
-  logo: /uploads/oppna-skolplattformen.png
+  logo: /uploads/oppna-skolplattformen.webp
   link: https://skolplattformen.org
   needs_text: true
 ---

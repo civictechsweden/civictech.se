@@ -1,7 +1,7 @@
 ---
 title: 'Praktiskt Cryptoparty i Uppsala!'
 ref: meetup-12
-image: "/uploads/cryptoparty-logo.png"
+image: "/uploads/cryptoparty-logo.webp"
 excerpt: 'Hands-on med digital integritet och säkerhet!'
 ingress-text: Hjälp varandra med att installera, konfigurera och lär känna verktyg för ökad digital integritet, anonymitet och säkerhet.
 event-date: 2020-01-20 17:00:00 +01:00

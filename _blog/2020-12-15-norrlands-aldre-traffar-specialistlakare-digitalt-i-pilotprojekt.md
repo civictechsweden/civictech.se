@@ -6,12 +6,12 @@ ref:
 author: "Digidem Lab"
 tags: []
 excerpt: "Entusiasmen i projektgruppen går nästan att ta på, trots att vi träffas digitalt via Teams. Jag har bestämt träff med en grupp personer som arbetar med projektet Digifysiska vårdkontakter och precis…"
-image: /uploads/blog/norrlands-aldre-traffar-specialistlakare-digitalt-i-pilotprojekt/01.jpeg
+image: /uploads/blog/norrlands-aldre-traffar-specialistlakare-digitalt-i-pilotprojekt/01.webp
 medium_url: https://medium.com/civictechsweden/norrlands-%C3%A4ldre-tr%C3%A4ffar-specialistl%C3%A4kare-digitalt-i-pilotprojekt-327919f49b5f
 medium_id: 327919f49b5f
 ---
 
-![](/uploads/blog/norrlands-aldre-traffar-specialistlakare-digitalt-i-pilotprojekt/01.jpeg)
+![](/uploads/blog/norrlands-aldre-traffar-specialistlakare-digitalt-i-pilotprojekt/01.webp)
 *Specialistläkaren “rondar” digitalt och träffar patienterna med hjälp av videosamtal*
 
 Entusiasmen i projektgruppen går nästan att ta på, trots att vi träffas digitalt via Teams. Jag har bestämt träff med en grupp personer som arbetar med projektet Digifysiska vårdkontakter och precis har testat sitt nya verktyg.
@@ -32,7 +32,7 @@ Bland patienterna som ofta är äldre finns en ovana i att använda såväl den 
 
 – Läkarna som medverkar via Kry har dubbel kompetens, och den typen av specialistkompetens behöver vi verkligen. Vi är väldigt väldigt glada för att få den tillgången, säger Oksana Renström, Medicinskt ansvarig sjuksköterska i Malå kommun
 
-![](/uploads/blog/norrlands-aldre-traffar-specialistlakare-digitalt-i-pilotprojekt/02.png)
+![](/uploads/blog/norrlands-aldre-traffar-specialistlakare-digitalt-i-pilotprojekt/02.webp)
 
 Kry kommer att ha ett team med specialistläkare som deltar i projektet. De tror att det mesta kommer att kunna klaras av digitalt, och med hjälp från sjuksköterskor på plats. Endast i ett fåtal situationer tror de att ett fysiskt besök av en läkare kommer att behövas.
 

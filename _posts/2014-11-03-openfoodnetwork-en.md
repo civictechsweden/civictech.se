@@ -13,10 +13,10 @@ ref: openfoodnetwork
 lang: en
 ingress-text: The Open Food Network software platform allows farmers to sell produce online, at a price that works for them.
 excerpt: The open source platform that enables new, ethical supply chains.
-image: /uploads/ofn-global-logo.png
+image: /uploads/ofn-global-logo.webp
 contact:
 - name: Open Food Network
-  image: /uploads/ofn-scandinavia-logo.png
+  image: /uploads/ofn-scandinavia-logo.webp
   mail: info@openfoodnetwork.no
   organisation: openfoodnetwork.no
   organisation-link: https://openfoodnetwork.no

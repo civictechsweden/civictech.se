@@ -1,7 +1,7 @@
 ---
 title: 'Hackathon #2'
 ref: hackathon-2
-image: "/uploads/hackathon-2.jpg"
+image: "/uploads/hackathon-2.webp"
 excerpt: 'Hackathon #2 för Civic Tech-communitiet i Göteborg'
 ingress-text: Välkommen att delta i Civic Tech Swedens andra hackathon den 2 september!
   Det blir en heldag med spännande projekt, mat, fika och skönt häng.
@@ -74,26 +74,26 @@ partners:
   logo: "/uploads/digidemlab-logo.svg"
 - title: Allmänna Arvsfonden
   link: http://arvsfonden.se
-  logo: "/uploads/logo-arvsfonden.png"
+  logo: "/uploads/logo-arvsfonden.webp"
 - title: Göteborgs Stad - Förvaltningen för konsument- och medborgarservice
-  logo: "/uploads/logo-goteborg.png"
+  logo: "/uploads/logo-goteborg.webp"
   link: http://goteborg.se/wps/portal/start/kommun-o-politik/kommunens-organisation/forvaltningar/forvaltningar/forvaltningen-for-konsument--och-medborgarservice-/!ut/p/z1/hU7NCoMwGHsar_1q_Wm7WxlD0P3ALrpehrpOZauVWjfY00-Pg40FcghJSEBCAbIvH11Tus705X3WJxmfQ5JgPw39LNkIikW0JtFufwiyI4H8X0DONv4BgSEF2VUaPWuNMCIkoowwzhkNGY85XfZFXwWsAWnVVVll0WTnW61zw7jysIcvU31b2BhUG-3hb5XWjA6KzyQMunhtVS7e-Y0waA!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/
 - title: Solidariskt Kylskåp
-  logo: "/uploads/logo-solikyl.png"
+  logo: "/uploads/logo-solikyl.webp"
   link: http://solikyl.se/
 - title: Gothenburg Hackerspace
   link: https://www.facebook.com/gbghackerspace
 - title: Göteborgsregionens Kommunalförbund
-  logo: "/uploads/gr_color_ny_stor.png"
+  logo: "/uploads/gr_color_ny_stor.webp"
   link: http://www.grkom.se/toppmenyn/dettajobbargrmed/miljoochsamhallsbyggnad/miljoochkretslopp.4.4fea3bce111092982468000586.html
 - title: 'ABF '
-  logo: "/uploads/ABF_logo_w.svg.png"
+  logo: "/uploads/ABF_logo_w.svg.webp"
   link: http://www.abf.se
 - title: Sharing cities Sweden
-  logo: "/uploads/sharingcities.png"
+  logo: "/uploads/sharingcities.webp"
   link: https://www.sharingcities.se/
 - title: Skjutsgruppen
-  logo: "/uploads/skjutsgruppen.png"
+  logo: "/uploads/skjutsgruppen.webp"
   link: https://skjutsgruppen.nu/
 ---
 

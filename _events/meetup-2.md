@@ -1,7 +1,7 @@
 ---
 title: 'Koda med oss!'
 ref: meetup-2
-image: "/uploads/group-pic.jpg"
+image: "/uploads/group-pic.webp"
 excerpt: 'Gör din första hemsida eller kom och koda på ett projekt du redan jobbar med.'
 ingress-text: En meetup i Uppsala för kvinnor och icke-binära som vill testa på att göra sin första egna hemsida eller koda på sina egna projekt.
 group: stockholm

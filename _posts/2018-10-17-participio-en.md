@@ -13,10 +13,10 @@ ref: participio
 lang: en
 ingress-text: A software for participatory and co-created culture.
 excerpt: A software for co-created culture.
-image: /uploads/participio-logo.png
+image: /uploads/participio-logo.webp
 contact:
 - name: Edgeryders
-  image: /uploads/edgeryders-logo.png
+  image: /uploads/edgeryders-logo.webp
   organisation: edgeryders.eu
   organisation-link: http://particip.io
 ---

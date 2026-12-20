@@ -5,7 +5,7 @@ ref: placetoplan
 lang: en
 ingress-text: A digital platform for place- and plan dialogue
 excerpt: A digital platform for place- and plan dialogue
-image: "/uploads/placetoplan_illustration_ny-web.jpg"
+image: "/uploads/placetoplan_illustration_ny-web.webp"
 contact:
 - name: Alexander Ståhle
   text: Founder

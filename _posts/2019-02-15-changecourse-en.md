@@ -12,10 +12,10 @@ ref: changecourse
 lang: en
 ingress-text: change course is an education for changemakers; individuals who feel that there are issues in the world which require immediate attention, and are ready to take action.
 excerpt: change course is an education for changemakers;
-image: /uploads/changecourse.png
+image: /uploads/changecourse.webp
 contact:
 - name: Change Course
-  image: /uploads/changecourse.png
+  image: /uploads/changecourse.webp
   text: E-mail
   mail: info@changecourse.se
   organisation: Väddö Folk High School

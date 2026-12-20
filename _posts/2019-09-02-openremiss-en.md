@@ -14,10 +14,10 @@ ref: openremiss
 lang: en
 ingress-text: This project aims at obtaining data from the remissprocess (formal lobbying in the Swedish legislation process) and reusing it.
 excerpt: Which organisations lobby your government the most?
-image: /uploads/openremiss.png
+image: /uploads/openremiss.webp
 contact:
 - name: Pierre
-  image: /uploads/pierre.jpg
+  image: /uploads/pierre.webp
   text:
   mail: pierre(at)mesu.re
   organisation:

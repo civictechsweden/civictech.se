@@ -2,7 +2,7 @@
 group: []
 lang: en
 title: Workshop for writing responses to the Open Data Inquiry
-image: "/uploads/jonathan-borba-fnmutzqwerm-unsplash.jpg"
+image: "/uploads/jonathan-borba-fnmutzqwerm-unsplash.webp"
 excerpt: 'Participate in writing responses to the Open Data Inquiry''s main report,
   which contains a proposal for a new law on open data. Note! The workshop will be
   held in Swedish! '
@@ -22,7 +22,7 @@ links:
 ref: workshop-remissvar
 
 ---
-![](/uploads/jonathan-borba-fnmutzqwerm-unsplash.jpg)
+![](/uploads/jonathan-borba-fnmutzqwerm-unsplash.webp)
 
 Vad finns det för saker som behöver ses över i förslaget till lag om öppna data och vidareutnyttjande av information från myndigheter och offentliga företag som nu är ute på remiss? Under detta arbetsmöte går vi igenom de olika synpunkter på lagförslaget som kommit in i ett gemensamt dokument för remissvar till Öppna data-utredningen som ett antal organisationer gått ihop för att skriva tillsammans på initiativ av bl.a. Civic Tech Sweden.
 

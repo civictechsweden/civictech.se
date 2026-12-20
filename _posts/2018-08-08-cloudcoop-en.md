@@ -15,10 +15,10 @@ lang: en
 ref: cloudcoop
 excerpt: Free cloud services for social movements.
 ingress-text: Free cloud services for social movements.
-image: /uploads/cloud.jpg
+image: /uploads/cloud.webp
 contact:
 - name: Petter Joelson
-  image: /uploads/petter.jpg
+  image: /uploads/petter.webp
   text: I am a digital strategist and activist. Now a coordinator and co-founder of
     Digidem Lab, earlier I started and ran a cooperative web agency for eight years
     and before that I was a professional demonstrator ;)

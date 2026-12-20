@@ -2,7 +2,7 @@
 group: []
 lang: en
 title: 'Civic Tech Lab: Community Tools'
-image: "/uploads/bild_lab_community_tools.jpg"
+image: "/uploads/bild_lab_community_tools.webp"
 excerpt: Do you want to grow a community with the help of digital tools? This lab
   is for you! We will both see examples, talk about best practices and try out tools
   during the lab.
@@ -24,7 +24,7 @@ links:
 ref: community-tools
 
 ---
-![](/uploads/bild_lab_community_tools.jpg)
+![](/uploads/bild_lab_community_tools.webp)
 
 Do you want to grow a community with the help of digital tools? This lab is for you! We will both see examples, talk about best practices and try out tools during the lab. The lab is free to join and all you have to do is sign up. After you have signed up we will also send you stickers and chocolate in the mail! Sign up here: [https://www.eventbrite.com/x/140276682333/](https://www.eventbrite.com/x/140276682333/ "https://www.eventbrite.com/x/140276682333/")
 

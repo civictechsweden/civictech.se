@@ -4,7 +4,7 @@ date: 2000-06-10 19:12:54 +0200
 ref: placetoplan
 ingress-text: Digital plattform för plats- och plandialog
 excerpt: Digital plattform för plats- och plandialog
-image: /uploads/placetoplan_illustration_ny-web.jpg
+image: /uploads/placetoplan_illustration_ny-web.webp
 contact:
 - name: Alexander Ståhle
   text: Grundare

@@ -11,7 +11,7 @@ tags:
 ref: civilkurage
 excerpt: Hur kan vi hjälpa fler att säga till med små och enkla medel?
 ingress-text: Hur kan vi hjälpa fler att säga till med små och enkla medel?
-image: /uploads/impact.png
+image: /uploads/impact.webp
 contact:
 - name: Noelle Madsen
   text: Noelle Madsen och Oscar Börjesson har utvecklat sidan Make Impact under 2018. De är verksamma på Chalmers, Oscar som student och Noelle som anställd kommunikatör på studentkåren, men de har skapat projektet på sin fritid. Idén till projektet fick Noelle under metoo-hösten där det började talas om tystnadskulturer och att våga säga ifrån, men sällan eller aldrig hur det skulle gå till att tillsammans skapa en bättre samtalskultur. Under ett metoo-hack i Göteborg 2018 skapade ett mindre team ramarna för det som idag är hemsidan makeimpact.se. Sidan drivs ideellt utan externa aktörer.

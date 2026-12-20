@@ -2,7 +2,7 @@
 group: []
 lang: sv
 title: Good Tech Hack 2021
-image: "/uploads/good-tech-hack.jpg"
+image: "/uploads/good-tech-hack.webp"
 excerpt: '19-20 februari arrangerar våra vänner på Bron Innovation Good Tech Hack
   - ett 24-timmars online-hackathon med fokus på tjänstedesign för att lösa samhällsutmaningar. '
 ingress-text: '19-20 februari arrangerar våra vänner på Bron Innovation Good Tech
@@ -16,7 +16,7 @@ links:
 ref: goodtechhack2021
 
 ---
-![](/uploads/good-tech-hack.jpg)
+![](/uploads/good-tech-hack.webp)
 
 Det finns tre olika möjligheter att bidra till [Good Tech Hack](https://www.goodtechhack.se/):
 

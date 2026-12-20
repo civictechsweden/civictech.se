@@ -12,10 +12,10 @@ tags:
 ref: participio
 ingress-text: En mjukvara för deltagande och samskapad kultur.
 excerpt: En mjukvara för samskapande kultur.
-image: /uploads/participio-logo.png
+image: /uploads/participio-logo.webp
 contact:
 - name: Edgeryders
-  image: /uploads/edgeryders-logo.png
+  image: /uploads/edgeryders-logo.webp
   organisation: edgeryders.eu
   organisation-link: https://edgeryders.eu/t/participio-development-lab/9108/18
 ---

@@ -11,10 +11,10 @@ tags:
 ref: changecourse
 ingress-text: change course är en utbildning för samhällsförändrare; människor som anser att världen står inför utmaningar som kräver omedelbara åtgärder. Människor som är redo att agera för en positiv förändring.
 excerpt: change course är en utbildning för samhällsförändrare
-image: /uploads/changecourse.png
+image: /uploads/changecourse.webp
 contact:
 - name: Change Course
-  image: /uploads/changecourse.png
+  image: /uploads/changecourse.webp
   mail: info@changecourse.se
   organisation: Väddö Folkhögskola
   organisation-link: http://www.vaddo.fhsk.se/

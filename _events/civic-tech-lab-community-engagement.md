@@ -2,7 +2,7 @@
 group: _groups/civic-tech-platform.md
 lang: sv
 title: 'Civic Tech Lab: Community Engagement'
-image: "/uploads/community-engagement-bara-bild.jpg"
+image: "/uploads/community-engagement-bara-bild.webp"
 excerpt: Workshop med fokus på hur civic tech-projekt kan att bygga community och
   engagera deltagare i sina projekt. Leds av Magnus Eriksson från forskningsinstitutet
   RISE.
@@ -22,7 +22,7 @@ links:
 ref: communityengagement
 
 ---
-![](/uploads/civic-tech-lab-community-engagement.jpg)
+![](/uploads/civic-tech-lab-community-engagement.webp)
 
 Den här workshopen syftar till att utveckla de sätt som era civic tech-projekt kan bygga community och engagera slutanvändare eller få deltagare att bidra till era projekt på olika sätt. Vi kommer också att titta på vilka incitament och värden vi kan skapa för användare att bidra.
 

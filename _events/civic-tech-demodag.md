@@ -2,7 +2,7 @@
 group: []
 lang: sv
 title: Civic Tech Demodag
-image: "/uploads/folk.jpg"
+image: "/uploads/folk.webp"
 excerpt: Vinnova har under 2020 och 2021 genomfört en satsning på civic tech där 14
   projekt fått stöd för att utveckla medborgarnära tjänster i samverkan med idéburna
   organisationer, offentliga verksamheter och digital talang. Nu är det dags för rapportering
@@ -26,7 +26,7 @@ links:
 ref: civic-tech-demodag
 
 ---
-![](/uploads/demodag.jpg)
+![](/uploads/demodag.webp)
 
 Civic tech är digitala lösningar som kan göra det offentliga mer öppet och transparent, där medborgare kan vara både medskapare och behovsägare. Med andra ord – teknik för samhällsnytta.
 

@@ -11,10 +11,10 @@ tags:
 ref: handlingar
 ingress-text: Offentlighetsprincipen i det tjugoförsta århundradet!
 excerpt: Offentlighetsprincipen i det tjugoförsta århundradet!
-image: /uploads/handlingar.png
+image: /uploads/handlingar.webp
 contact:
 - name: Elenor Weijmar
-  image: /uploads/elle.jpg
+  image: /uploads/elle.webp
   text: Expert i offentlighetsprincipen och öppna data, medordförande för Open Knowledge Sweden
   mail: elenor@undervaka.se
   organisation: handlingar.se

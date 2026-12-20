@@ -17,10 +17,10 @@ links:
   url:
 ingress-text: En icke vinstdrivande samåkningsrörelse A non-profit ridesharing movement
 excerpt: En icke vinstdrivande samåkningsrörelse
-image: /uploads/Skjutsgruppen_square_logo.png
+image: /uploads/Skjutsgruppen_square_logo.webp
 contact:
 - name: Skjutsgruppen
-  image: /uploads/Skjutsgruppen_square_logo.png
+  image: /uploads/Skjutsgruppen_square_logo.webp
   mail: hej@skjutsgruppen.se
   organisation: skjutsgruppen.se
   organisation-link: https://skjutsgruppen.se

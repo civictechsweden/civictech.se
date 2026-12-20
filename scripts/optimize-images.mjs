@@ -1,34 +1,26 @@
-// Run on the generated site so Markdown images and template images share the
-// same delivery rules. Keep original files and social preview URLs intact.
-import { existsSync, globSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+// Add dimensions and responsive sources to template and Markdown images.
+// Smaller WebPs live next to their full-size image, e.g. hero.640.webp.
+import { existsSync, globSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve, sep } from 'node:path';
 import { parse, serializeOuter } from 'parse5';
-import sharp from 'sharp';
+import { imageSize } from 'image-size';
 
 const root = resolve(process.argv[2] ?? '_site');
 const images = new Map();
 
-async function variants(source, file) {
-  const image = sharp(file);
-  const { format, width, height, autoOrient, pages } = await image.metadata();
-  const result = { width: autoOrient?.width ?? width, height: autoOrient?.height ?? height };
-  if (!['jpeg', 'png'].includes(format) || pages > 1) return result;
-
-  const originalBytes = statSync(file).size;
-  const largest = Math.min(result.width, 1920);
-  const widths = [320, 640, 960, 1280].filter(w => w < largest * 0.9);
+function imageInfo(source, file) {
+  const { width, height } = imageSize(readFileSync(file));
   const candidates = [];
-  for (const w of [...widths, largest]) {
-    const data = await image.clone().autoOrient().resize(w).webp({ quality: 82 }).toBuffer();
-    if (data.length >= originalBytes) continue;
-    const suffix = `.${w}.webp`;
-    writeFileSync(file + suffix, data);
-    candidates.push(`${source}${suffix} ${w}w`);
-    if (w === largest) result.src = source + suffix;
+  if (source.endsWith('.webp')) {
+    for (const w of [320, 640, 960]) {
+      const suffix = '.' + w + '.webp';
+      if (w < width && existsSync(file.replace(/\.webp$/, suffix))) {
+        candidates.push(source.replace(/\.webp$/, suffix) + ' ' + w + 'w');
+      }
+    }
   }
-  if (!result.src) candidates.push(`${source} ${result.width}w`);
-  if (candidates.length > 1) result.srcset = candidates.join(', ');
-  return result;
+  if (candidates.length) candidates.push(source + ' ' + width + 'w');
+  return { width, height, srcset: candidates.join(', ') };
 }
 
 function* imageElements(node) {
@@ -49,10 +41,9 @@ for (const page of globSync('**/*.html', { cwd: root })) {
 
     const path = resolve(root, '.' + decodeURIComponent(src));
     if (!path.startsWith(root + sep) || !existsSync(path)) continue;
-    if (!images.has(src)) images.set(src, await variants(src, path));
-    const { width, height, src: optimized, srcset } = images.get(src);
+    if (!images.has(src)) images.set(src, imageInfo(src, path));
+    const { width, height, srcset } = images.get(src);
     if (!attrs.width && !attrs.height) Object.assign(attrs, { width, height });
-    if (optimized) attrs.src = optimized;
     if (srcset) {
       attrs.srcset = srcset;
       attrs.sizes ??= attrs.loading === 'lazy' ? 'auto, 100vw' : '100vw';

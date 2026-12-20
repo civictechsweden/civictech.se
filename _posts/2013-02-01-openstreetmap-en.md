@@ -13,10 +13,10 @@ ref: openstreetmap
 lang: en
 ingress-text: OpenStreetMap creates and supplies free maps for free use.
 excerpt: OpenStreetMap creates and supplies free maps.
-image: /uploads/osm_logo.png
+image: /uploads/osm_logo.webp
 contact:
 - name: OpenStreetMap Sweden
-  image: /uploads/osm_logo.png
+  image: /uploads/osm_logo.webp
   organisation: Mailing list
   organisation-link: https://lists.openstreetmap.org/listinfo/talk-se
 

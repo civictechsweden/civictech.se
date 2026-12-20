@@ -1,7 +1,7 @@
 ---
 title: 'OpenHeroines meetup'
 ref: meetup-9
-image: "/uploads/openheroines.png"
+image: "/uploads/openheroines-event.webp"
 lang: en
 excerpt: 'Come to discuss about Civic Tech with us!'
 ingress-text: 'Come to discuss about Civic Tech with us!'

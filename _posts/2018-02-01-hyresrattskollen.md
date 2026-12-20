@@ -14,10 +14,10 @@ excerpt: En hemsida som Allt åt alla Göteborg byggt för att besökare ska kun
   hyresnivåer på olika platser samt för att synliggöra hyreskonflikter.
 ingress-text: En hemsida som Allt åt alla Göteborg byggt för att besökare ska kunna
   jämföra hyresnivåer på olika platser samt för att synliggöra hyreskonflikter.
-image: /uploads/logo-hyresrattskollen.png
+image: /uploads/logo-hyresrattskollen.webp
 contact:
 - name: Fredrik Ekelund
-  image: /uploads/Fredrik.jpg
+  image: /uploads/Fredrik.webp
   text: Jobbar till vardags som webbutvecklare med ganska mycket fokus på design.
     Utanför jobbet är han sedan ett par år tillbaka engagerad i olika aktivistsammanhang,
     i det här fallet har han jobbat med Hyresrättskollen sedan 2015. Olika frågor

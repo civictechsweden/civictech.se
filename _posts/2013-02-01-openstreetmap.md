@@ -12,10 +12,10 @@ tags:
 ref: openstreetmap
 ingress-text: OpenStreetMap skapar och tillhandahåller fria kartor för fri användning.
 excerpt: OpenStreetMap skapar och tillhandahåller fria kartor.
-image: /uploads/osm_logo.png
+image: /uploads/osm_logo.webp
 contact:
 - name: OpenStreetMap-gemenskapen
-  image: /uploads/osm_logo.png
+  image: /uploads/osm_logo.webp
   organisation: Epostlista
   organisation-link: https://lists.openstreetmap.org/listinfo/talk-se
 ---

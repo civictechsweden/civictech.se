@@ -3,7 +3,7 @@ title: Reclaim the room!
 permalink: /en/hackathon-3/
 lang: en
 ref: hackathon-3
-image: /uploads/hackathon3proj.jpg
+image: /uploads/hackathon3proj.webp
 excerpt: 'Hackathon #3 for the civic tech community of Stockholm'
 ingress-text: Civic Tech Sweden’s third hackathon "Reclaim the room!" is now open for participants to register for! The hack is exclusive for women and non-binary people and takes place the 26th of January in Goto10’s space in Stockholm, 10am-6pm. We will provide food and fika, interesting projects and a chill atmosphere.
 group: stockholm

@@ -2,7 +2,7 @@
 group: []
 lang: sv
 title: Workshop kring remissvar till Öppna data-utredningen
-image: "/uploads/jonathan-borba-fnmutzqwerm-unsplash.jpg"
+image: "/uploads/jonathan-borba-fnmutzqwerm-unsplash.webp"
 excerpt: Kom med dina synpunkter och var med och författa remissvar till Öppna data-utredningens
   huvudbetänkande som innehåller ett förslag till ny lag om öppna data och vidareutnyttjande
   av information från myndigheter och offentliga företag.
@@ -25,7 +25,7 @@ links:
 ref: workshop-remissvar
 
 ---
-![](/uploads/jonathan-borba-fnmutzqwerm-unsplash.jpg)
+![](/uploads/jonathan-borba-fnmutzqwerm-unsplash.webp)
 
 Öppna data-utredningens huvudbetänkande [Innovation genom information, SOU 2020:55](https://www.regeringen.se/rattsliga-dokument/statens-offentliga-utredningar/2020/09/sou-202055/) ger förslag på hur EU:s öppna data-direktiv ska anpassas till svensk lag. Betänkandet har skickats ut på remiss med sista svarsdag den 17 december 2020 och går att ladda ner i sin helhet från [Regeringens webbplats](https://www.regeringen.se/4a63bd/contentassets/9b6505e3b3964b4a9a7de4557c08e78d/sou-2020_55_webb.pdf).
 

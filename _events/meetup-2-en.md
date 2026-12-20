@@ -1,7 +1,7 @@
 ---
 title: 'Code with us!'
 ref: meetup-2
-image: "/uploads/group-pic.jpg"
+image: "/uploads/group-pic.webp"
 lang: en
 excerpt: 'Make your first website!'
 ingress-text: Meetup for women and non-binary people who wants to make their first website or code on their own projects.

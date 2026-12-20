@@ -18,7 +18,7 @@ ingress-text: Start designing an open-source sharing/gifting platform to be firs
   implemented in Gothenburg!
 contact:
 - name: Bruno Chies
-  image: /uploads/bruno_medialabprado.jpg
+  image: /uploads/bruno_medialabprado.webp
   text: As a co-founder of Solikyl, Bruno has brought Foodsharing to the city of Gothenburg
     and now he's into digital tools that can boost the gifting and commons economy
     locally and internationally.
@@ -30,7 +30,7 @@ contact:
     and aimed to explore how design thinking, tools and methods could be used in the
     activism against food waste. Now she is looking for new ways on how the concept
     of sharing could be spread further and deeper, and how design can help it happen.
-  image: /uploads/agnese.jpg
+  image: /uploads/agnese.webp
   mail: agnese.priekule@gmail.com
   organisation: foodfriendship.org
   organisation-link: http://foodfriendship.org
@@ -39,7 +39,7 @@ contact:
     of creative processes, and most importantly, a citizen of the world, dedicated
     to the issues of sustainability and inclusion. She likes to teach design thinking
     methods and tools and work on social projects that bring value to society.
-  image: /uploads/amina.jpg
+  image: /uploads/amina.webp
   mail: amina.kz@gmail.com
 group: _groups/goteborg-en.md
 

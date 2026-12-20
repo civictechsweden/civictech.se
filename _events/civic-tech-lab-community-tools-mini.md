@@ -2,7 +2,7 @@
 group: []
 lang: sv
 title: 'Civic Tech Lab: Community Tools MINI'
-image: "/uploads/mini_community_tools.jpg"
+image: "/uploads/mini_community_tools.webp"
 excerpt: 'Vill du underlätta för ett community med hjälp av digitala verktyg? Då är
   det här ett labb för dig! Vi har paketerat om succén “Civic Tech Lab: Community
   Tools” till en mini-version! Denna gång på kvällstid - och på svenska!'
@@ -26,7 +26,7 @@ links:
 ref: community-tools-mini
 
 ---
-![](/uploads/mini_community_tools.jpg)
+![](/uploads/mini_community_tools.webp)
 
 **Bakgrund**
 

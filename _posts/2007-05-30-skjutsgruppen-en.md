@@ -18,10 +18,10 @@ links:
   url:
 ingress-text: A non-profit ridesharing movement
 excerpt: A non-profit ridesharing movement
-image: /uploads/Skjutsgruppen_square_logo.png
+image: /uploads/Skjutsgruppen_square_logo.webp
 contact:
 - name: Skjutsgruppen
-  image: /uploads/Skjutsgruppen_square_logo.png
+  image: /uploads/Skjutsgruppen_square_logo.webp
   mail: hej@skjutsgruppen.se
   organisation: skjutsgruppen.se
   organisation-link: https://skjutsgruppen.se

@@ -13,10 +13,10 @@ tags:
 ref: cloudcoop
 excerpt: Fria molntjänster för sociala rörelser.
 ingress-text: Fria molntjänster för sociala rörelser.
-image: /uploads/cloud.jpg
+image: /uploads/cloud.webp
 contact:
 - name: Petter Joelson
-  image: /uploads/petter.jpg
+  image: /uploads/petter.webp
   text: Jag är digital strateg och aktivist. Nu koordinator och medgrundare av Digidem
     Lab, tidigare startade och drev jag en kooperativ webbyrå i åtta år och innan
     dess var jag yrkesdemonstrant ;)

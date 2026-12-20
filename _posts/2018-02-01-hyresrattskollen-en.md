@@ -16,10 +16,10 @@ excerpt: A website by Allt åt alla Göteborg to keep track of tenancy prices an
   conflicts with landlords.
 ingress-text: A website by Allt åt alla Göteborg to keep track of tenancy prices and
   acknowledge conflicts with landlords.
-image: /uploads/logo-hyresrattskollen.png
+image: /uploads/logo-hyresrattskollen.webp
 contact:
 - name: Fredrik Ekelund
-  image: /uploads/Fredrik.jpg
+  image: /uploads/Fredrik.webp
   text: Works as a webdeveloper with focus on design. He is also engaged in different
     types of activism, in this case he has worked with Hyresrättskollen since 2015.
     Different issues regarding city development lies close to his heart.

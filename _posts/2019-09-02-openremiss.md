@@ -13,10 +13,10 @@ tags:
 ref: openremiss
 ingress-text: Hämta och använda data från remissprocessen (lobbying i lagstiftningsprocessen).
 excerpt: Vilka lobbar mest din regering?
-image: /uploads/openremiss.png
+image: /uploads/openremiss.webp
 contact:
 - name: Pierre
-  image: /uploads/pierre.jpg
+  image: /uploads/pierre.webp
   text:
   mail: pierre(at)mesu.re
 ---

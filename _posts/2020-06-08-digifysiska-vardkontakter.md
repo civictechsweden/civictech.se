@@ -10,10 +10,10 @@ ref: digifysiska-vardkontakter
 lang: sv
 ingress-text: Skapar trygghet för medborgare i särskilda boenden och deras anhöriga.
 excerpt: Skapar trygghet för medborgare i särskilda boenden och deras anhöriga.
-image: /uploads/kliniker_7_web.jpg
+image: /uploads/kliniker_7_web.webp
 contact:
 - name: Mona Jonsson
-  image: /uploads/mona-jonsson-rise.png
+  image: /uploads/mona-jonsson-rise.webp
   text: Senior strateg inom digital hälsa
   mail: mona.jonsson@ri.se
   url: https://www.ri.se/sv/mona-jonsson

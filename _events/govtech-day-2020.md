@@ -2,7 +2,7 @@
 group: []
 lang: en
 title: GovTech Day 2020
-image: "/uploads/govtechday_facebook_linkedin_2.jpg"
+image: "/uploads/govtechday_facebook_linkedin_2.webp"
 excerpt: GovTech means new digital welfare services for employees and citizens that
   are created in collaboration between innovative companies and the public sector.
   At GovTech Day 2020, various actors gather to focus on mobilizing a successful ecosystem
@@ -20,7 +20,7 @@ links:
 ref: govtechday2020
 
 ---
-![](/uploads/govtechday_facebook_linkedin_2.jpg)
+![](/uploads/govtechday_facebook_linkedin_2.webp)
 
 **Note! The event is held mainly in Swedish, hence the description below in Swedish.**
 
