@@ -4,30 +4,23 @@
 
 ## Run locally
 
-Use the Ruby version in [`.ruby-version`](.ruby-version), Bundler and Node.js 26.
+Use [Hugo](https://gohugo.io/installation/) 0.172.4 and Node.js 26.
 
 ```sh
 npm ci
-bundle install
-bundle exec jekyll serve
+npm run dev
 ```
 
-Open [localhost:4000](http://127.0.0.1:4000/) and press Ctrl+C in the terminal to stop the server.
-To check the production build, run `npm run build && npm run check`.
+Open [localhost:1313](http://localhost:1313/). Run `npm run build && npm run check` to verify the production site.
 
 ## Edit content
 
-| Path | Content |
-| --- | --- |
-| `_blog/` | Blog posts at `/blog/` |
-| `_posts/` | Projects at `/projects/` |
-| `_events/` | Events |
-| `_groups/` | Local groups |
-| `en/` | English pages |
-| `_data/menu.yml` | Swedish and English navigation |
-| `_includes/` | Shared elements such as the menu and footer |
+Markdown lives in `content/`, with sections for `blog`, `events`, `groups` and `projects`.
+Pair Swedish and English pages with `.sv.md` and `.en.md`. For different filenames, give both pages the same `translationKey`. Keep existing `url` overrides to preserve published links.
 
-Add WebPs to `_uploads/` and link to `/uploads/name.webp`. The build picks up optional `name.320.webp`, `name.640.webp` and `name.960.webp` variants alongside it.
+Edit navigation in `data/menu.yaml`, translations in `i18n/`, templates in `layouts/` and Tailwind styles in `assets/css/`.
+
+Add WebPs to `static/uploads/` and link to `/uploads/name.webp`. Hugo picks up optional `name.320.webp`, `name.640.webp` and `name.960.webp` variants alongside it.
 
 ## Contribute and publish
 
