@@ -37,7 +37,7 @@ form:
   title: Vilket/vilka projekt är du intresserad av?
   type: checkbox
   required: required
-  description: Läs mer om <a href="/projects/mdgh"> Vem äger staden </a>, <a href="/projects/handlingar"> Handlingar </a>, <a href="/projects/mangfaldsdata"> Öppna mångfaldsdata </a> eller <a href="/projects/civilkurage">Släktmiddag och civilkurage</a>!
+  description: Läs mer om <a href="/projects/mdgh/"> Vem äger staden </a>, <a href="/projects/handlingar/"> Handlingar </a>, <a href="/projects/mangfaldsdata/"> Öppna mångfaldsdata </a> eller <a href="/projects/civilkurage/">Släktmiddag och civilkurage</a>!
   options:
   - option:
     name: Vem äger staden?

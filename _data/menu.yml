@@ -1,11 +1,11 @@
 ---
 sv:
 - title: Om oss
-  url: "/about"
+  url: "/about/"
 - title: Event
-  url: "/events"
+  url: "/events/"
 - title: Projekt
-  url: "/projects"
+  url: "/projects/"
 - title: Grupper
   type: groups
 - title: Blogg
@@ -17,11 +17,11 @@ sv:
   url: https://forum.civictech.se
 en:
 - title: About
-  url: "/en/about"
+  url: "/en/about/"
 - title: Events
-  url: "/en/events"
+  url: "/en/events/"
 - title: Projects
-  url: "/en/projects"
+  url: "/en/projects/"
 - title: Groups
   type: groups
 - title: Blog

@@ -12,7 +12,7 @@ links:
 - title: Gå med i chatten
   url: https://app.element.io/#/room/#civictechse:matrix.org
 - title: Anmäl dig här!
-  url: "/form/integrity-register"
+  url: "/form/integrity-register/"
   style: button
 ---
 Vi anordnar en dag med workshops på tema integritet och anonymitet. Ämnet är mer relevant än någonsin i och med hur micro-targeting används för att påverka vår världsbild och politiska åsikter, att svenska polisen ska börja använda ansiktsigenkänning i sitt arbete och storföretag hela tiden utvecklar sätt att samla in information om oss. När övervakningsaktörer expanderar måste vi kontra med att utveckla vår förståelse för övervaknings-algoritmerna, samt använda, sprida och utveckla verktyg för att försöka undfly de fällor som vi riskerar att falla i.

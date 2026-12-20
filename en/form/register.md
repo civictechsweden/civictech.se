@@ -38,7 +38,7 @@ form:
   title: Which project/s are you interested in?
   type: checkbox
   required: required
-  description: Information about <a href="/projects/mdgh-en"> Who owns the city? </a>, <a href="/projects/handlingar-en"> Documents </a>, <a href="/projects/mangfaldsdata-en"> Open diversity data </a> or <a href="/projects/civilkurage-en"> Family dinner and courage</a>!
+  description: Information about <a href="/projects/mdgh-en/"> Who owns the city? </a>, <a href="/projects/handlingar-en/"> Documents </a>, <a href="/projects/mangfaldsdata-en/"> Open diversity data </a> or <a href="/projects/civilkurage-en/"> Family dinner and courage</a>!
   options:
   - option:
     name: Who owns the city?
