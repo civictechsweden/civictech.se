@@ -1,7 +1,7 @@
 // Civic Tech Sweden brand configuration for Bulma 1.x.
 // Values mirror the previous _custom-variables.sass (Bulma 0.7 era).
 
-@use "bulma/sass" with (
+@use "bulma/sass/utilities" with (
   // Greys → black-forward (legacy CTS brand)
   $black: #000,
   $black-bis: #000,
@@ -47,6 +47,42 @@
   $radius-medium: 0,
   $radius-large: 0
 );
+
+@use "bulma/sass/themes/light";
+@use "bulma/sass/themes/setup";
+@use "bulma/sass/base";
+@use "bulma/sass/elements/box";
+@use "bulma/sass/elements/button";
+@use "bulma/sass/elements/content";
+@use "bulma/sass/elements/icon";
+@use "bulma/sass/elements/image";
+@use "bulma/sass/elements/tag";
+@use "bulma/sass/elements/title";
+@use "bulma/sass/form";
+@use "bulma/sass/components/card";
+@use "bulma/sass/components/navbar";
+@use "bulma/sass/grid/columns";
+@use "bulma/sass/layout/container";
+@use "bulma/sass/layout/footer";
+@use "bulma/sass/layout/hero";
+@use "bulma/sass/layout/section";
+@use "bulma/sass/helpers/typography";
+@use "bulma/sass/helpers/float";
+
+// All layouts use the light theme.
+:root {
+  @include light.light-theme;
+  @include setup.setup-theme;
+}
+
+// Only these color and spacing helpers are used in the templates.
+@each $color in black, info, light {
+  .has-background-#{$color} {
+    background-color: var(--bulma-#{$color}) !important;
+  }
+}
+.has-text-white { color: var(--bulma-white) !important; }
+.mt-5 { margin-top: 1.5rem !important; }
 
 // Component-level CSS variables that Sass `with` does not fully cover.
 :root,

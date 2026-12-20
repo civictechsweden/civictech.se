@@ -110,6 +110,8 @@ plugins:
   - jekyll-seo-tag
   - jekyll-redirect-from
 sass:
+  style: compressed
+  sourcemap: never
   load_paths:
     - node_modules
   quiet_deps: true
