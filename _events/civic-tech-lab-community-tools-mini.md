@@ -59,7 +59,7 @@ Alla som vill får delta! Vi uppmuntrar att ni är minst två personer med från
 * Samtalet och testandet står i fokus! Vi kommer ha gott om tid för att prata med varandra och testa verktygen!
 * Riktiga exempel snarare än teoretiska. Vårt fokus är att ni ska kunna implementera det vi pratar om både under och efter labbet.
 
-Som vanligt så pratar vi om labbet i vårt forum! Titta in och säg hej till oss och andra deltagare genom att skriva en kommentar här:[ ](https://forum.civictech.se/t/civic-tech-lab-community-tools-mini-13e-april-kl-19-00-till-20-00/190)[https://forum.civictech.se/t/civic-tech-lab-community-tools-mini-13e-april-kl-19-00-till-20-00/190](https://forum.civictech.se/t/civic-tech-lab-community-tools-mini-13e-april-kl-19-00-till-20-00/190 "https://forum.civictech.se/t/civic-tech-lab-community-tools-mini-13e-april-kl-19-00-till-20-00/190")
+Som vanligt så pratar vi om labbet i vårt forum! Titta in och säg hej till oss och andra deltagare genom att [skriva en kommentar i forumet](https://forum.civictech.se/t/civic-tech-lab-community-tools-mini-13e-april-kl-19-00-till-20-00/190).
 
 **Frågor?**
 
