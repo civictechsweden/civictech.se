@@ -28,12 +28,6 @@ To check the production build, run `JEKYLL_ENV=production bundle exec jekyll bui
 | `_data/menu.yml` | Swedish and English navigation |
 | `_includes/` | Shared elements such as the menu and footer |
 
-### Import from Medium
-
-Add article URLs to [`scripts/medium-blog-urls.txt`](scripts/medium-blog-urls.txt) and run
-`python3 scripts/import_medium_blog.py`. The importer processes the whole list and can
-overwrite existing posts. Review the changes in `_blog/` and `_uploads/blog/` before committing.
-
 ## Contribute and publish
 
 Open pull requests against `develop`. To publish, merge a pull request from `develop` into `main`.
