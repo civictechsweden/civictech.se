@@ -108,7 +108,6 @@ permalink: /projects/:title/
 description: Hackathons och Meetups för Sveriges Civic Tech-community
 plugins:
   - jekyll-seo-tag
-  - jemoji
   - jekyll-redirect-from
 sass:
   load_paths:
