@@ -1,9 +1,6 @@
-_site/
 public/
 resources/_gen/
 .hugo_build.lock
-.jekyll-cache/
-.jekyll-metadata
 *.DS_Store
 node_modules/
 tmp/
