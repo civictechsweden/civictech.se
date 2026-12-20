@@ -61,7 +61,7 @@ Dessa synpunkter sammantaget syftar till att få den svenska implementeringen at
 
 Vi delar utredningens syn på öppna data-lagen som en viktig möjliggörare för innovation och en utvecklad informationsmarknad. Vi menar dock att även transparens och öppenhet är centrala syften vad gäller öppna data och det saknas helt i förslaget. Öppna data är numer helt centrala för många journalister, forskare, intresseorganisationer och medborgare i strävan efter att förstå, belysa och kritiskt syna hur den offentliga förvaltningen bedrivs och i slutändan hur svenskarnas skattemedel används.
 
-EU-kommissionen har själva konstaterat att transparens är en av två grundvalar för lagstiftningen[[1]](#_ftn1) och det behöver återspeglas i den svenska syftesbeskrivningen. I flera av de länder som har kommit betydligt längre än Sverige, såsom Storbritannien och Kanada, anges transparens, öppenhet och insyn som centrala syften.[[2]](#_ftn2)
+EU-kommissionen har själva konstaterat att transparens är en av två grundvalar för lagstiftningen[^1] och det behöver återspeglas i den svenska syftesbeskrivningen. I flera av de länder som har kommit betydligt längre än Sverige, såsom Storbritannien och Kanada, anges transparens, öppenhet och insyn som centrala syften.[^2]
 
 Även principen “inbyggd öppenhet och öppenhet som standard” från EU-direktivets artikel 5.2 saknas i syftesbeskrivningen. Principen beskriver det öppna data-lagen bör sträva efter att uppnå. Dessa principer bör vara vägledande även för det svenska arbetet med öppna data och bör föras in i 1 §.
 
@@ -156,7 +156,7 @@ Införandet av “begäran om vidareutnyttjande” är välkommet och vi tolkar 
 
 Ytterligare en effekt lär bli att det är svårt att strukturera om och ändra tjänster när de redan är byggda, eftersom utvecklaren måste se till att källhänvisningarna upprätthålls i varje enskilt led. Krav på källhänvisning kan därför motverka inte bara nya tjänster, utan kan också motverka innovation och förnyelse i redan befintliga tjänster.
 
-Regeringen bör i förslag till Riksdagen förtydliga att villkor för användning (som t.ex. standardiserade licenser och rättighetsmärkningar som CC0 och CC-BY, något som också förespråkas av DIGG i deras nya rekommendationer för immaterialrätt[[3]](#_ftn3)) är delar i en begäran om vidareutnyttjande som, om de inte tillgodoses, ska vara grund för ett skriftligt motiverat beslut om att man avslår en begäran om vidareutnyttjande. Synpunkten ska läsas i ljuset av denna mening från utredningen:
+Regeringen bör i förslag till Riksdagen förtydliga att villkor för användning (som t.ex. standardiserade licenser och rättighetsmärkningar som CC0 och CC-BY, något som också förespråkas av DIGG i deras nya rekommendationer för immaterialrätt[^3]) är delar i en begäran om vidareutnyttjande som, om de inte tillgodoses, ska vara grund för ett skriftligt motiverat beslut om att man avslår en begäran om vidareutnyttjande. Synpunkten ska läsas i ljuset av denna mening från utredningen:
 
 “Det ska inte finnas något krav på att begäran har avslagits i sin helhet, utan det som är avgörande är att den information som omfattas av begäran tillhandahålls på ett sätt som inte stämmer överens med vad som angetts i begäran.”
 
@@ -254,13 +254,13 @@ Vi anser att det även ska vara möjligt att överklaga ett beslut om tilldelnin
 
 ### Allmänna synpunkter som inte är kopplade till en enskild paragraf
 
-Enligt den Europeiska kommissionens enhet för datapolitik och innovation (CNECT G1) kan upprättandet av en samordningsmekanism som övervakar implementeringen av öppna data-krav i hela administrationen ha en direkt inverkan på i vilken utsträckning data återanvänds. På grund av den svenska offentliga sektorns mycket decentraliserade karaktär kan detta vara särskilt relevant. Mekanismen skulle kunna identifiera utmaningar, möjligheter och god praxis från andra länder, samt innovativa tillvägagångssätt att genomföra det Öppna Data direktivet i Sverige. Den skulle kunna utformas i linje med Open Government Partnerships modell för regelbundna flerpartssamråd.[[4]](#_ftn4)
+Enligt den Europeiska kommissionens enhet för datapolitik och innovation (CNECT G1) kan upprättandet av en samordningsmekanism som övervakar implementeringen av öppna data-krav i hela administrationen ha en direkt inverkan på i vilken utsträckning data återanvänds. På grund av den svenska offentliga sektorns mycket decentraliserade karaktär kan detta vara särskilt relevant. Mekanismen skulle kunna identifiera utmaningar, möjligheter och god praxis från andra länder, samt innovativa tillvägagångssätt att genomföra det Öppna Data direktivet i Sverige. Den skulle kunna utformas i linje med Open Government Partnerships modell för regelbundna flerpartssamråd.[^4]
 
-[[1]](#_ftnref1) [https://ec.europa.eu/digital-single-market/en/european-legislation-reuse-public-sector-information](https://ec.europa.eu/digital-single-market/en/european-legislation-reuse-public-sector-information)
+[^1]: [https://ec.europa.eu/digital-single-market/en/european-legislation-reuse-public-sector-information](https://ec.europa.eu/digital-single-market/en/european-legislation-reuse-public-sector-information)
 
-[[2]](#_ftnref2) [https://www.gov.uk/government/publications/uk-national-data-strategy/national-data-strategy](https://www.gov.uk/government/publications/uk-national-data-strategy/national-data-strategy) 
- [https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=28108](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=28108)
+[^2]: [https://www.gov.uk/government/publications/uk-national-data-strategy/national-data-strategy](https://www.gov.uk/government/publications/uk-national-data-strategy/national-data-strategy)
+    [https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=28108](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=28108)
 
-[[3]](#_ftnref3) [https://www.digg.se/utveckling-av-digital-forvaltning/oppna-och-delade-data/offentliga-aktorer/vagledning-tillgangliggora/oppna-licenser-och-immaterialratt](https://www.digg.se/utveckling-av-digital-forvaltning/oppna-och-delade-data/offentliga-aktorer/vagledning-tillgangliggora/oppna-licenser-och-immaterialratt)
+[^3]: [https://www.digg.se/utveckling-av-digital-forvaltning/oppna-och-delade-data/offentliga-aktorer/vagledning-tillgangliggora/oppna-licenser-och-immaterialratt](https://www.digg.se/utveckling-av-digital-forvaltning/oppna-och-delade-data/offentliga-aktorer/vagledning-tillgangliggora/oppna-licenser-och-immaterialratt)
 
-[[4]](#_ftnref4) Se avsnitt “Spaces and platforms for dialogue and co-creation” på: [https://www.opengovpartnership.org/ogp-participation-co-creation-standards/](https://www.opengovpartnership.org/ogp-participation-co-creation-standards/)
+[^4]: Se avsnitt “Spaces and platforms for dialogue and co-creation” på: [https://www.opengovpartnership.org/ogp-participation-co-creation-standards/](https://www.opengovpartnership.org/ogp-participation-co-creation-standards/)
