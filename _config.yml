@@ -10,7 +10,6 @@ exclude:
   - scripts/
   - package.json
   - package-lock.json
-  - "PageSpeed Insights.html"
 collections:
   events:
     title: Events
