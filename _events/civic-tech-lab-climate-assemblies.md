@@ -23,7 +23,7 @@ links:
   url: https://www.linkedin.com/events/6795324227797999616/
 - title: Facebook event
   url: https://www.facebook.com/events/838600613681540
-ref: en
+ref: climate-assemblies
 
 ---
 We start on Tuesday with everything you need to know about climate assemblies and continue with a hands-on workshop on Thursday!

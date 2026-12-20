@@ -11,6 +11,6 @@ links:
   url: https://app.element.io/#/room/#civictechse:matrix.org
 - title: Skriv ett inlägg på vårt forum
   url: https://forum.civictech.se/
-ref: sv
+ref: welcome-to-our-forum
 
 ---

@@ -23,7 +23,7 @@ links:
   url: https://www.linkedin.com/events/civictechdemodag-uppt-cknytekni6843533164636372992/
 - title: Facebook-event
   url: https://www.facebook.com/events/190185966550178
-ref: sv
+ref: civic-tech-demodag
 
 ---
 ![](/uploads/demodag.jpg)
