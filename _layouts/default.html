@@ -9,6 +9,10 @@
     <link rel="preload" href="{{ '/assets/fonts/officecodeprod-regular-webfont.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 
+    {% if page.form.size > 0 %}
+      <link rel="stylesheet" href="{{ '/assets/css/forms.css' | relative_url }}">
+    {% endif %}
+
     {% assign banner = '/assets/images/civictech-banner.jpg' | absolute_url %}
     {% if page.image contains '.svg' %}
       {% comment %}Keep vector logos on the page and use a raster image in social cards.{% endcomment %}
