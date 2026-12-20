@@ -1,8 +1,8 @@
 <div class="column has-text-centered is-half-mobile is-one-quarter-tablet">
-	<a href="{{item.link}}" title="{{item.title}}">
-		<img class="partner-image" src="{{site.baseurl}}{{item.logo}}" alt="{{item.title}}">
+	<a href="{{item.link}}">
+		<img class="partner-image" src="{{site.baseurl}}{{item.logo}}" loading="lazy" alt="{% unless item.needs_text %}{{ item.title | escape }}{% endunless %}">
 		{% if item.needs_text %}
-		<h6>{{item.title}}</h6>
+		<p>{{item.title}}</p>
 		{% endif %}
 	</a>
 </div>

@@ -11,7 +11,7 @@ ref: projects
     <div class="columns is-multiline">
       {% assign projects=site.posts | where:"lang", page.lang %}
       {% for post in projects %}
-        {% include projects.html %}
+        {% include projects.html heading="h2" %}
       {% endfor %}
     </div>
   </div>

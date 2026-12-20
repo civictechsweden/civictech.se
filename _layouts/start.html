@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+<main>
 <section class="hero is-medium is-info is-front hero-image hero-cts">
   <!-- Hero head: will stick at the top -->
   <div class="hero-head">
@@ -8,7 +9,7 @@ layout: default
       <div class="container">
         <div class="navbar-brand">
           <a class="navbar-item">
-            <img src="{{site.baseurl}}/assets/images/cts-logo.svg" alt="Logo" width="232px" height="178px">
+            <img src="{{site.baseurl}}/assets/images/cts-logo.svg" alt="Civic Tech Sweden" width="232" height="178">
           </a>
           <span class="navbar-burger burger" data-target="navbarMenuHeroA">
             <span></span>
@@ -73,9 +74,9 @@ layout: default
       {% for item in page.principles %}
         <div class="column has-text-centered">
           <figure class="principle-image image is-128x128">
-            <img src="{{site.baseurl}}{{item.image}}" alt="">
+            <img src="{{site.baseurl}}{{item.image}}" width="128" height="128" alt="">
           </figure>
-          <h3 class="title is-4">{{item.title}}</h3>
+          <h2 class="title is-4">{{item.title}}</h2>
           <p class="principle-text">{{item.text}}</p>
         </div>
       {% endfor %}
@@ -103,6 +104,7 @@ layout: default
       <div class="column is-one-third">
         <a class="button is-black is-outlined is-fullwidth read-more" href="projects">{{site.t[page.lang].more-projects}}</a>
       </div>
+    </div>
   </div>
 </section>
 
@@ -140,4 +142,5 @@ layout: default
   </div>
 </section>
 
+</main>
 {% include footer.html %}

@@ -3,16 +3,15 @@
     {% if post.image and post.image != "" %}
       <div class="card-image">
         <figure class="image is-4by3">
-          <a href="{{ site.baseurl }}{{ post.url }}"
-            ><img src="{{ site.baseurl }}{{ post.image }}" alt=""
-          /></a>
+          <a href="{{ site.baseurl }}{{ post.url }}"><img src="{{ site.baseurl }}{{ post.image }}" alt="{{ post.title | escape }}" loading="lazy"></a>
         </figure>
       </div>
     {% endif %}
     <div class="card-content">
-      <h3 class="title has-text-centered">
+      {% assign heading = include.heading | default: "h3" %}
+      <{{ heading }} class="title has-text-centered">
         <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
-      </h3>
+      </{{ heading }}>
       {% if post.date %}
         <p class="has-text-centered is-size-7">
           <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
@@ -24,9 +23,7 @@
       {% endif %}
     </div>
     <div class="card-footer">
-      <a class="card-footer-item right" href="{{ site.baseurl }}{{ post.url }}"
-        ><img src="{{ site.baseurl }}/assets/images/pil.svg" alt="Läs mer"
-      /></a>
+      <a class="card-footer-item right" href="{{ site.baseurl }}{{ post.url }}" aria-label="{{ post.title | escape }}"><img src="{{ site.baseurl }}/assets/images/pil.svg" alt="" width="30" height="22"></a>
     </div>
   </div>
 </div>
