@@ -5,7 +5,7 @@ ref: project-presentation
 ingress-text: Ansök för att få ditt projekt antaget till Civic Tech Swedens hackathon.
 links:
 - title: Riktlinjer för projekt
-  url: "/about/#riktlinjer"
+  url: "/about/#arbetssätt"
 form:
 - id: namn
   title: Ditt namn

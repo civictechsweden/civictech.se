@@ -19,6 +19,6 @@ links:
 
 Kom och diskutera allt som har med öppen kunskap att göra och njut av något gott att dricka!
 
-Kom och gå som du vill, men skicka ett e-postmeddelande till [mailto:contact[at]okfn[dot]se](contact[at]okfn[dot]se) om du kommer så att vi kan få en uppskattning av hur många som kommer!
+Kom och gå som du vill, men skicka ett e-postmeddelande till [contact@okfn.se](mailto:contact@okfn.se) om du kommer så att vi kan få en uppskattning av hur många som kommer!
 
 Lokalen erbjuder drycker, snacks och mat till försäljning. Vi börjar klockan 18:00.

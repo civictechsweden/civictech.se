@@ -30,7 +30,7 @@ The goal is to look at the remiss process, by which the Swedish government gets 
 
 Until recently, the government has been storing these documents on paper in its archive rooms (even though it receives them on PDF since 2010), making them virtually unexploitable due to the high cost barrier of an FOIA request (I got a first estimate of at least 600 000kr) and the resources needed to scan them.
 
-Part of these documents are now available on its website, [regeringen.se](regeringen.se/remisser), but the lack of a working search engine, of a proper structure and of any kind of API or open data, still makes it hard to use them.
+Part of these documents are now available on its website, [regeringen.se](https://www.regeringen.se/remisser/), but the lack of a working search engine, of a proper structure and of any kind of API or open data, still makes it hard to use them.
 Our work consisted in writing a Python script that downloads all the documents and sorts them. The output, although imperfect, allows anyone to browse through the document in an easier way, and to see some statistics around the process.
 
 You can read more about the project on its [Github page](https://github.com/DinRiksdag/OpenRemiss).

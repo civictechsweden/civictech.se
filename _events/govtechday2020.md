@@ -40,4 +40,4 @@ Att delta under GovTech Day och vara med i utvecklingen av GovTech i Sverige är
 
 ### Civic Tech möter GovTech
 
-Missa inte Breakout Session nr 5 kl 13:30-14:20 – Civic Tech möter GovTech där Civic Tech Sweden visar en rad exempel på projekt och digitala verktyg för demokrati, delaktighet och transparens, bland annat [Öppen upphandling](https://civictech.se/projects/oppenupphandling/).
+Missa inte Breakout Session nr 5 kl 13:30-14:20 – Civic Tech möter GovTech där Civic Tech Sweden visar en rad exempel på projekt och digitala verktyg för demokrati, delaktighet och transparens, bland annat [Öppen upphandling](/projects/openup/).

@@ -27,7 +27,7 @@ Målet är att titta på remissprocessen, där regeringen får tidig feedback i 
 
 Historiskt har regeringen sparat dessa dokument på papper i sina arkivsalar (trotts att den får dem på PDF sedan 2010), vilket gör dem omöjligt att uforskas på grund av höga kostnader (de bedömde den själv till minst 600 000kr) och resurser som skuller behövas för att skanna dem.
 
-Nyligen började regeringen att publicera en del av dessa dokument på sin webbplats, [regeringen.se](regeringen.se/remisser), men utan en fungerande sökmotor, utan struktur och utan API eller öppna data, vilket gör det fortfarande svårt att använda dem.
+Nyligen började regeringen att publicera en del av dessa dokument på sin webbplats, [regeringen.se](https://www.regeringen.se/remisser/), men utan en fungerande sökmotor, utan struktur och utan API eller öppna data, vilket gör det fortfarande svårt att använda dem.
 Vårt arbete var att skapa ett Python skript som laddar ner alla dessa dokument och att sortera dem. Resultatet är fortfarande långt ifran perfekt men alla kan bläddra igenom dokumenten på ett enklare sätt och se statistik kring processen.
 
 Man kan läsa mer om projektet på sitt [Githubs sida](https://github.com/DinRiksdag/OpenRemiss).

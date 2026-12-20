@@ -5,7 +5,7 @@ ref: project-presentation
 ingress-text: Apply or your project to be part of Civic Tech Sweden's hackathons.
 links:
 - title: Guidelines for projects
-  url: "/en/about/#guidelines"
+  url: "/en/about/#way-of-working"
 form:
 - id: namn
   title: Your name

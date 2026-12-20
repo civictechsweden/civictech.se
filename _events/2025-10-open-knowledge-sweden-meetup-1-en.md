@@ -19,6 +19,6 @@ links:
 
 Come and discuss anything related to open knowledge and have something good to drink!
 
-Drop-in and out as you want but please send an e-mail at [mailto:contact[at]okfn[dot]se](contact[at]okfn[dot]se) if you're coming so that we can get an estimate of how many are coming!
+Drop-in and out as you want but please send an e-mail at [contact@okfn.se](mailto:contact@okfn.se) if you're coming so that we can get an estimate of how many are coming!
 
 The venue offers to sell you drinks, snacks and food. We start at 18:00.
