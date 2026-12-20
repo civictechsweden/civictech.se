@@ -1,0 +1,24 @@
+---
+title: "Open Knowledge Sweden Meetup #1"
+image: "/uploads/group-pic.webp"
+excerpt: "Kom och prata om öppen kunskap och till något att dricka och äta!"
+ingress_text: "Kom och prata om öppen kunskap och till något att dricka och äta"
+date: 2025-10-23T18:00:00+02:00
+event_date_desc: "23 oktober 2025, kl. 18-20"
+place: Best Western and hotel, Apelbergsgatan 40, 111 37 Stockholm, Sverige
+group: stockholm
+links:
+  - title: "Delta i chatten"
+    url: "https://app.element.io/#/room/#civictechse:matrix.org"
+  - title: "Registrera dig här!"
+    url: "mailto:contact@okfn.se"
+    style: "button"
+translationKey: 2025-10-open-knowledge-sweden-meetup-1
+---
+
+
+Kom och diskutera allt som har med öppen kunskap att göra och njut av något gott att dricka!
+
+Kom och gå som du vill, men skicka ett e-postmeddelande till [contact@okfn.se](mailto:contact@okfn.se) om du kommer så att vi kan få en uppskattning av hur många som kommer!
+
+Lokalen erbjuder drycker, snacks och mat till försäljning. Vi börjar klockan 18:00.

@@ -1,0 +1,36 @@
+baseURL: https://civictech.se/
+title: Civic Tech Sweden
+timeZone: Europe/Stockholm
+defaultContentLanguage: sv
+languages:
+  sv:
+    label: Svenska
+    locale: sv
+    weight: 1
+  en:
+    label: English
+    locale: en
+    weight: 2
+
+# Dates describe events, including upcoming ones.
+buildFuture: true
+disableKinds: [taxonomy, term, RSS, '404']
+permalinks:
+  page:
+    events: /:contentbasename/
+    groups: /:contentbasename/
+params:
+  description: Hackathons och Meetups för Sveriges Civic Tech-community
+markup:
+  goldmark:
+    renderer:
+      # Existing Markdown contains hand-written links, anchors and embeds.
+      unsafe: true
+module:
+  mounts:
+    - source: static
+      target: static
+    - source: LICENSE
+      target: static/LICENSE
+    - source: README.md
+      target: static/README.md

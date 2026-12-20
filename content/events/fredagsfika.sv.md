@@ -1,0 +1,31 @@
+---
+title: Fredagsfika (avslutat)
+image: "/uploads/fredagsfika.webp"
+excerpt: Var med på digitalt fika för folk i Civic Tech Sweden-communityn varje fredag
+  klockan 15!
+ingress_text: 'Var med på digitalt fika för folk i Civic Tech Sweden-communityn varje
+  fredag klockan 15! '
+date: 2021-01-29T15:00:00+01:00
+event_date_desc: Fredagar kl 15:00
+place: Online
+links:
+- title: Forum
+  url: https://forum.civictech.se/t/fredagsfika-kl-15-varje-vecka-fika-3-pm-every-friday/18/
+
+translationKey: fredagsfika
+---
+![](/uploads/fredagsfika.webp)
+
+Uppdaterat: vi har inte längre fredagsfika.
+
+Tidigare text:
+
+Om du är ny är du särskilt välkommen! Vi börjar varje fika med en introduktionsrunda och sedan samtalar vi om någon fråga eller lyssnar på någon kort presentation. Du är välkommen att stanna bara en stund eller en hel timme eller mer!
+
+Vi möts på [Zoom](https://us02web.zoom.us/j/87834088118?pwd=THAwK21CSGhTVWtSMWZJVzB3RG9MUT09) med Mötes-ID: 878 3408 8118 och lösenord 424242.
+
+Kolla gärna in [forumtråden om Fredagsfikat](https://forum.civictech.se/t/fredagsfika-kl-15-varje-vecka-fika-3-pm-every-friday/18) också för ev. extrainfo om tema för veckans fika!
+
+Välkommen!
+
+(Foto av [Chris Montgomery](https://unsplash.com/@cwmonty?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) på [Unsplash](https://unsplash.com/s/photos/coffee-computer?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText))
