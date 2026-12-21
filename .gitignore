@@ -4,4 +4,3 @@ resources/_gen/
 *.DS_Store
 node_modules/
 tmp/
-.lighthouseci/
