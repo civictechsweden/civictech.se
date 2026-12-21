@@ -35,10 +35,15 @@
         <dcterms:type rdf:resource="http://purl.org/adms/publishertype/NonGovernmentalOrganisation" />
         <dcterms:spatial rdf:resource="http://sws.geonames.org/2661886" />
     </foaf:Agent>
-    <rdf:Description rdf:about="http://sws.geonames.org/2661886">
-        <rdfs:label xml:lang="se">Sverige</rdfs:label>
+    <dcterms:Location rdf:about="http://sws.geonames.org/2661886">
+        <rdfs:label xml:lang="sv">Sverige</rdfs:label>
         <rdfs:label xml:lang="en">Sweden</rdfs:label>
-    </rdf:Description>
+    </dcterms:Location>
+    <!-- Sweden's extent and centroid in longitude/latitude, derived from Eurostat GISCO Countries 2024 (1:1M). -->
+    <dcterms:Location rdf:nodeID="swedenExtent">
+        <dcat:bbox rdf:datatype="http://www.opengis.net/ont/geosparql#wktLiteral">POLYGON((10.9656 55.3373, 24.1625 55.3373, 24.1625 69.0600, 10.9656 69.0600, 10.9656 55.3373))</dcat:bbox>
+        <dcat:centroid rdf:datatype="http://www.opengis.net/ont/geosparql#wktLiteral">POINT(16.2774 62.3756)</dcat:centroid>
+    </dcterms:Location>
     <dcat:Dataset rdf:about="https://github.com/civictechsweden/oppna-luftfartygsregistret">
         <dcterms:title xml:lang="sv">Svenska luftfartygsregistret</dcterms:title>
         <dcterms:title xml:lang="en">Swedish aircraft register</dcterms:title>
@@ -49,6 +54,7 @@
         <dcat:distribution rdf:resource="https://github.com/civictechsweden/oppna-luftfartygsregistret/blob/master/register.json" />
         <dcat:distribution rdf:resource="https://github.com/civictechsweden/oppna-luftfartygsregistret/blob/master/register_light.json" />
         <dcterms:spatial rdf:resource="http://sws.geonames.org/2661886" />
+        <dcterms:spatial rdf:nodeID="swedenExtent" />
         <dcat:keyword xml:lang="sv">Luftfartyg</dcat:keyword>
         <dcat:keyword xml:lang="en">Aircraft</dcat:keyword>
         <dcat:keyword xml:lang="sv">Register</dcat:keyword>
@@ -114,6 +120,7 @@
         <dcat:distribution rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/stations.csv" />
         <dcat:distribution rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/services.csv" />
         <dcterms:spatial rdf:resource="http://sws.geonames.org/2661886" />
+        <dcterms:spatial rdf:nodeID="swedenExtent" />
         <dcat:keyword xml:lang="sv">Återvinning</dcat:keyword>
         <dcat:keyword xml:lang="en">Recycling</dcat:keyword>
         <dcat:keyword xml:lang="sv">Avfall</dcat:keyword>
@@ -183,6 +190,7 @@
         <dcterms:publisher rdf:resource="https://civictech.se" />
         <dcat:distribution rdf:resource="https://raw.githubusercontent.com/civictechsweden/myndighetsdata/refs/heads/master/data/merged.json" />
         <dcterms:spatial rdf:resource="http://sws.geonames.org/2661886" />
+        <dcterms:spatial rdf:nodeID="swedenExtent" />
         <dcat:keyword xml:lang="sv">Myndighet</dcat:keyword>
         <dcat:keyword xml:lang="en">Government agency</dcat:keyword>
         <dcat:keyword xml:lang="sv">Register</dcat:keyword>
@@ -247,6 +255,7 @@
         <dcat:distribution rdf:resource="https://g0v.se/ud-avrader.json" />
         <dcat:distribution rdf:resource="https://g0v.se/uttalanden.json" />
         <dcterms:spatial rdf:resource="http://sws.geonames.org/2661886" />
+        <dcterms:spatial rdf:nodeID="swedenExtent" />
         <dcat:keyword xml:lang="sv">Regeringen</dcat:keyword>
         <dcat:keyword xml:lang="en">Government chancellery</dcat:keyword>
         <dcat:keyword xml:lang="sv">Lagstiftning</dcat:keyword>
