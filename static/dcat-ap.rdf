@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:vcard="http://www.w3.org/2006/vcard/ns#" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:dcatap="http://data.europa.eu/r5r/" xmlns:foaf="http://xmlns.com/foaf/0.1/">
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:dcterms="http://purl.org/dc/terms/"
+         xmlns:dcat="http://www.w3.org/ns/dcat#"
+         xmlns:dcatap="http://data.europa.eu/r5r/"
+         xmlns:foaf="http://xmlns.com/foaf/0.1/"
+         xmlns:owl="http://www.w3.org/2002/07/owl#">
     <dcat:Catalog rdf:about="https://github.com/civictechsweden/civictech.se">
         <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-11-02</dcterms:issued>
         <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-21</dcterms:modified>
@@ -13,7 +19,7 @@
         <dcat:dataset rdf:resource="https://github.com/civictechsweden/oppna-atervinningsdata" />
         <dcat:dataset rdf:resource="https://github.com/civictechsweden/myndighetsdata" />
         <dcat:dataset rdf:resource="https://github.com/civictechsweden/g0vse" />
-        <foaf:homepage rdf:resource="https://civictech.se" />
+        <foaf:homepage rdf:resource="https://civictech.se/" />
         <dcterms:language rdf:resource="http://publications.europa.eu/resource/authority/language/SWE" />
         <dcterms:language rdf:resource="http://publications.europa.eu/resource/authority/language/ENG" />
         <dcat:themeTaxonomy rdf:resource="http://publications.europa.eu/resource/authority/data-theme" />
@@ -21,6 +27,11 @@
     </dcat:Catalog>
     <foaf:Agent rdf:about="https://civictech.se">
         <foaf:name>Civic Tech Sweden</foaf:name>
+        <dcterms:description xml:lang="sv">Civic Tech Sweden är ett nätverk av personer, organisationer och offentliga aktörer som utvecklar digitala tjänster för öppenhet och demokratiskt deltagande.</dcterms:description>
+        <dcterms:description xml:lang="en">Civic Tech Sweden is a network of individuals, organisations and public bodies that develop digital services for transparency and democratic participation.</dcterms:description>
+        <foaf:homepage rdf:resource="https://civictech.se/" />
+        <foaf:mbox rdf:resource="mailto:hello@civictech.se" />
+        <owl:sameAs rdf:resource="https://civictech.se/owner.rdf" />
         <dcterms:type rdf:resource="http://purl.org/adms/publishertype/NonGovernmentalOrganisation" />
         <dcterms:spatial rdf:resource="http://sws.geonames.org/2661886" />
     </foaf:Agent>
