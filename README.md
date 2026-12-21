@@ -4,14 +4,12 @@
 
 ## Run locally
 
-Use [Hugo](https://gohugo.io/installation/) 0.172.4 and Node.js 26.
+Install [Hugo](https://gohugo.io/installation/) 0.172.4 and [Node.js](https://nodejs.org/en/download) 26 (includes npm).
 
-```sh
-npm ci
-npm run dev
-```
+1. Run `npm ci` from the repo root to install Tailwind CSS and its CLI. Repeat when `package-lock.json` changes.
+2. Run `hugo server` to preview the site at [localhost:1313](http://localhost:1313/). Hugo rebuilds the site and CSS as you edit.
 
-Open [localhost:1313](http://localhost:1313/). Run `npm run build` to generate the production site in `public/`.
+To build the production site in `public/`, run `hugo --gc --cleanDestinationDir`.
 
 ## Edit content
 

@@ -10,9 +10,5 @@
   "devDependencies": {
     "@tailwindcss/cli": "4.3.5",
     "tailwindcss": "4.3.5"
-  },
-  "scripts": {
-    "build": "hugo --gc --cleanDestinationDir",
-    "dev": "hugo server"
   }
 }
