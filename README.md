@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Open [localhost:1313](http://localhost:1313/). Run `npm run build && npm run check` to verify the production site.
+Open [localhost:1313](http://localhost:1313/). Run `npm run build` to generate the production site in `public/`.
 
 ## Edit content
 
