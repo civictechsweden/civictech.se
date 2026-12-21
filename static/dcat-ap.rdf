@@ -31,8 +31,8 @@
     <dcat:Dataset rdf:about="https://github.com/civictechsweden/oppna-luftfartygsregistret">
         <dcterms:title xml:lang="sv">Svenska luftfartygsregistret</dcterms:title>
         <dcterms:title xml:lang="en">Swedish aircraft register</dcterms:title>
-        <dcterms:description xml:lang="sv">Det svenska luftfartygsregistret exporterat på JSON och CSV från Transportstyrelsens webbplats. OBS: Uppgifterna samlas tack vare så kallat data scraping en gång i månaden och kan vara felaktiga eller ouppdaterade. Transportstyrelsen är inte involverad med publiceringen.</dcterms:description>
-        <dcterms:description xml:lang="en">The Swedish aircraft register exported as JSON and CSV from the website of Transportstyrelsen. WARNING: The data is fetched using so called data scraping once a month, the information can be inaccurate or out of date. Transportstyrelsen are in no way involved in the publication of the dataset.</dcterms:description>
+        <dcterms:description xml:lang="sv">Uppgifter ur Transportstyrelsens luftfartygsregister i CSV och JSON. Projektet hämtar uppgifter från Transportstyrelsens webbplats en gång i månaden. Uppgifterna kan innehålla fel eller vara inaktuella. Transportstyrelsen medverkar inte i publiceringen.</dcterms:description>
+        <dcterms:description xml:lang="en">Swedish aircraft register data in CSV and JSON. The project collects the data monthly from the Swedish Transport Agency’s website. The data may be inaccurate or out of date. The agency is not involved in this publication.</dcterms:description>
         <dcterms:publisher rdf:resource="https://civictech.se" />
         <dcat:distribution rdf:resource="https://github.com/civictechsweden/oppna-luftfartygsregistret/blob/master/register.csv" />
         <dcat:distribution rdf:resource="https://github.com/civictechsweden/oppna-luftfartygsregistret/blob/master/register.json" />
@@ -95,8 +95,8 @@
     <dcat:Dataset rdf:about="https://github.com/civictechsweden/oppna-atervinningsdata">
         <dcterms:title xml:lang="sv">Sveriges återvinningsstationer</dcterms:title>
         <dcterms:title xml:lang="en">Swedish recycling stations</dcterms:title>
-        <dcterms:description xml:lang="sv">Detta projekt samlar data om svenska återvinningsstationer (återvinningsstationer) med hjälp av Avfall Sveriges öppna API:er. Datat konverteras till CSV och JSON. OBS: Uppgifterna samlas en gång per dag och kan vara felaktiga eller ouppdaterade. Avfall Sverige är inte involverat med publiceringen.</dcterms:description>
-        <dcterms:description xml:lang="en">This project collects data on Swedish recycling stations using Avfall Sverige's open APIs, making them available as JSON and CSV.WARNING: The data is fetched daily so the information can be inaccurate or out of date. Avfall Sverige are in no way involved in the publication of the dataset.</dcterms:description>
+        <dcterms:description xml:lang="sv">Uppgifter om svenska återvinningsstationer och deras tjänster från Avfall Sveriges öppna API:er, i CSV och JSON. Den automatiska insamlingen är pausad och uppgifterna kan vara inaktuella. Avfall Sverige medverkar inte i publiceringen.</dcterms:description>
+        <dcterms:description xml:lang="en">Swedish recycling stations and their services in CSV and JSON, sourced from Avfall Sverige’s public APIs. Automated collection is paused and the data may be out of date. Avfall Sverige is not involved in this publication.</dcterms:description>
         <dcterms:publisher rdf:resource="https://civictech.se" />
         <dcat:distribution rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/stations.json" />
         <dcat:distribution rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/stations_with_services.json" />
@@ -109,10 +109,10 @@
         <dcat:keyword xml:lang="en">Waste</dcat:keyword>
         <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/ENVI" />
         <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-10-24</dcterms:issued>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-06</dcterms:modified>
         <dcat:contactPoint rdf:resource="https://forum.civictech.se" />
         <dcterms:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC" />
         <dcterms:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/" />
-        <dcterms:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/MONTHLY" />
         <dcterms:temporal>
             <dcterms:PeriodOfTime>
                 <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-10-24</dcat:startDate>
@@ -167,8 +167,8 @@
     <dcat:Dataset rdf:about="https://github.com/civictechsweden/myndighetsdata">
         <dcterms:title xml:lang="sv">Myndighetsdata</dcterms:title>
         <dcterms:title xml:lang="en">Myndighetsdata</dcterms:title>
-        <dcterms:description xml:lang="sv">Detta projekt samlar data från olika myndighetsregister och tillgängliggör dem i ett standardiserat format. Det försöker också att sammanfoga registren. OBS: Projektet är oberoende och det kan förekomma ouppdaterade eller felaktiga uppgifter.</dcterms:description>
-        <dcterms:description xml:lang="en">This project collects data from the various government agency registers and makes it available in a standardised format. It also attemts to merge the registers. WARNING: This project is independent and out of date or incorrect information can be present in the data.</dcterms:description>
+        <dcterms:description xml:lang="sv">Projektet sammanför uppgifter om svenska myndigheter från flera register i ett gemensamt format. Projektet är oberoende och uppgifterna kan innehålla fel eller vara inaktuella.</dcterms:description>
+        <dcterms:description xml:lang="en">This independent project combines information on Swedish government agencies from several registers in a common format. The data may be inaccurate or out of date.</dcterms:description>
         <dcterms:publisher rdf:resource="https://civictech.se" />
         <dcat:distribution rdf:resource="https://raw.githubusercontent.com/civictechsweden/myndighetsdata/refs/heads/master/data/merged.json" />
         <dcterms:spatial rdf:resource="http://sws.geonames.org/2661886" />
@@ -203,8 +203,8 @@
     <dcat:Dataset rdf:about="https://github.com/civictechsweden/g0vse">
         <dcterms:title xml:lang="sv">g0vse</dcterms:title>
         <dcterms:title xml:lang="en">g0vse</dcterms:title>
-        <dcterms:description xml:lang="sv">Nästan alla sidor och dokument från regeringen.se som öppna data. Pressmeddelanden, remissvar, promemorior... OBS: Uppgifterna samlas tack vare så kallat data scraping en gång i månaden och kan vara felaktiga eller ouppdaterade. Regeringskansliet är inte involverat med publiceringen.</dcterms:description>
-        <dcterms:description xml:lang="en">Almost all of regeringen.se available as open data. Press releases, public enquiries, reports... WARNING: The data is fetched using so called data scraping once a month, the information can be inaccurate or out of date. Regeringskansliet are in no way involved in the publication of the dataset.</dcterms:description>
+        <dcterms:description xml:lang="sv">Sidor och dokument från regeringen.se, bland annat pressmeddelanden, remissvar och promemorior. Projektet hämtar uppgifter dagligen. Uppgifterna kan innehålla fel eller vara inaktuella. Regeringskansliet medverkar inte i publiceringen.</dcterms:description>
+        <dcterms:description xml:lang="en">Pages and documents from regeringen.se, including press releases, consultation responses and memoranda. The project collects data daily. The data may be inaccurate or out of date. The Government Offices of Sweden are not involved in this publication.</dcterms:description>
         <dcterms:publisher rdf:resource="https://civictech.se" />
         <dcat:distribution rdf:resource="https://g0v.se/api/items.json" />
         <dcat:distribution rdf:resource="https://g0v.se/api/codes.json" />
