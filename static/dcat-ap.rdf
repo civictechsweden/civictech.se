@@ -23,11 +23,6 @@
         <foaf:name>Civic Tech Sweden</foaf:name>
         <dcterms:type rdf:resource="http://purl.org/adms/publishertype/NonGovernmentalOrganisation" />
         <dcterms:spatial rdf:resource="http://sws.geonames.org/2661886" />
-        <dcterms:temporal>
-            <dcterms:PeriodOfTime rdf:nodeID="node1e07u274fx1">
-                <dcat:endDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2099-12-31</dcat:endDate>
-            </dcterms:PeriodOfTime>
-        </dcterms:temporal>
     </foaf:Agent>
     <rdf:Description rdf:about="http://sws.geonames.org/2661886">
         <rdfs:label xml:lang="se">Sverige</rdfs:label>
@@ -58,7 +53,7 @@
         <dcterms:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/" />
         <dcterms:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/MONTHLY" />
         <dcterms:temporal>
-            <dcterms:PeriodOfTime rdf:nodeID="node1e07u274fx1">
+            <dcterms:PeriodOfTime>
                 <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-09-01</dcat:startDate>
             </dcterms:PeriodOfTime>
         </dcterms:temporal>
@@ -119,7 +114,7 @@
         <dcterms:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/" />
         <dcterms:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/MONTHLY" />
         <dcterms:temporal>
-            <dcterms:PeriodOfTime rdf:nodeID="node1e07u274fx2">
+            <dcterms:PeriodOfTime>
                 <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-10-24</dcat:startDate>
             </dcterms:PeriodOfTime>
         </dcterms:temporal>
@@ -188,7 +183,7 @@
         <dcterms:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/" />
         <dcterms:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/IRREG" />
         <dcterms:temporal>
-            <dcterms:PeriodOfTime rdf:nodeID="node1e07u274fx2">
+            <dcterms:PeriodOfTime>
                 <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-04-22</dcat:startDate>
             </dcterms:PeriodOfTime>
         </dcterms:temporal>
@@ -252,8 +247,8 @@
         <dcterms:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/" />
         <dcterms:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/DAILY" />
         <dcterms:temporal>
-            <dcterms:PeriodOfTime rdf:nodeID="node1e07u274fx2">
-                <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-04-21</dcat:startDate>
+            <dcterms:PeriodOfTime>
+                <dcat:startDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">1904-12-21</dcat:startDate>
             </dcterms:PeriodOfTime>
         </dcterms:temporal>
         <foaf:page rdf:resource="https://g0v.se" />
