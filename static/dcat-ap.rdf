@@ -85,7 +85,7 @@
         <dcat:accessURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-luftfartygsregistret/master/register.csv" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-luftfartygsregistret/master/register.csv" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://github.com/civictechsweden/oppna-luftfartygsregistret/blob/master/register_light.json">
         <dcterms:title xml:lang="sv">Register (utan anonyma)</dcterms:title>
@@ -96,7 +96,7 @@
         <dcat:accessURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-luftfartygsregistret/master/register_light.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-luftfartygsregistret/master/register_light.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://github.com/civictechsweden/oppna-luftfartygsregistret/blob/master/register.json">
         <dcterms:title xml:lang="sv">Register (innan rensning, med listan av anonymerade ägare)</dcterms:title>
@@ -107,7 +107,7 @@
         <dcat:accessURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-luftfartygsregistret/master/register.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-luftfartygsregistret/master/register.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Dataset rdf:about="https://github.com/civictechsweden/oppna-atervinningsdata">
         <dcterms:title xml:lang="sv">Sveriges återvinningsstationer</dcterms:title>
@@ -147,7 +147,7 @@
         <dcat:accessURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/stations.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/stations.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/stations_with_services.json">
         <dcterms:title xml:lang="sv">Återvinningsstationer med tillhörande tjänster</dcterms:title>
@@ -158,7 +158,7 @@
         <dcat:accessURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/stations_with_services.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/stations_with_services.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/stations.csv">
         <dcterms:title xml:lang="sv">Återvinningsstationer</dcterms:title>
@@ -169,7 +169,7 @@
         <dcat:accessURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/stations.csv" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/stations.csv" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/services.csv">
         <dcterms:title xml:lang="sv">Tjänster vid återvinningsstationer</dcterms:title>
@@ -180,7 +180,7 @@
         <dcat:accessURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/services.csv" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/oppna-atervinningsdata/refs/heads/master/data/services.csv" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Dataset rdf:about="https://github.com/civictechsweden/myndighetsdata">
         <dcterms:title xml:lang="sv">Myndighetsdata</dcterms:title>
@@ -217,7 +217,7 @@
         <dcat:accessURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/myndighetsdata/refs/heads/master/data/merged.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://raw.githubusercontent.com/civictechsweden/myndighetsdata/refs/heads/master/data/merged.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Dataset rdf:about="https://github.com/civictechsweden/g0vse">
         <dcterms:title xml:lang="sv">g0vse</dcterms:title>
@@ -282,7 +282,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/api/items.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/api/items.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/api/codes.json">
         <dcterms:title xml:lang="sv">Kategorikoder</dcterms:title>
@@ -293,7 +293,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/api/codes.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/api/codes.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/api/latest_updated.json">
         <dcterms:title xml:lang="sv">Hälsokoll</dcterms:title>
@@ -304,7 +304,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/api/latest_updated.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/api/latest_updated.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/rattsliga-dokument/departementsserien-och-promemorior.json">
         <dcterms:title xml:lang="sv">Departementsserier och Promemorior</dcterms:title>
@@ -315,7 +315,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/rattsliga-dokument/departementsserien-och-promemorior.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/rattsliga-dokument/departementsserien-och-promemorior.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/rattsliga-dokument/forordningsmotiv.json">
         <dcterms:title xml:lang="sv">Förordningsmotiv</dcterms:title>
@@ -326,7 +326,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/rattsliga-dokument/forordningsmotiv.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/rattsliga-dokument/forordningsmotiv.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/rattsliga-dokument/kommittedirektiv.json">
         <dcterms:title xml:lang="sv">Kommittédirektiv</dcterms:title>
@@ -337,7 +337,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/rattsliga-dokument/kommittedirektiv.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/rattsliga-dokument/kommittedirektiv.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/rattsliga-dokument/lagradsremiss.json">
         <dcterms:title xml:lang="sv">Lagrådsremiss</dcterms:title>
@@ -348,7 +348,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/rattsliga-dokument/lagradsremiss.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/rattsliga-dokument/lagradsremiss.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/rattsliga-dokument/proposition.json">
         <dcterms:title xml:lang="sv">Proposition</dcterms:title>
@@ -359,7 +359,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/rattsliga-dokument/proposition.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/rattsliga-dokument/proposition.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/rattsliga-dokument/skrivelse.json">
         <dcterms:title xml:lang="sv">Skrivelse</dcterms:title>
@@ -370,7 +370,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/rattsliga-dokument/skrivelse.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/rattsliga-dokument/skrivelse.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/rattsliga-dokument/statens-offentliga-utredningar.json">
         <dcterms:title xml:lang="sv">Statens offentliga utredningar</dcterms:title>
@@ -381,7 +381,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/rattsliga-dokument/statens-offentliga-utredningar.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/rattsliga-dokument/statens-offentliga-utredningar.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/rattsliga-dokument/sveriges-internationella-overenskommelser.json">
         <dcterms:title xml:lang="sv">Sveriges internationella överenskommelser</dcterms:title>
@@ -392,7 +392,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/rattsliga-dokument/sveriges-internationella-overenskommelser.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/rattsliga-dokument/sveriges-internationella-overenskommelser.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/faktapromemoria.json">
         <dcterms:title xml:lang="sv">Faktapromemoria</dcterms:title>
@@ -403,7 +403,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/faktapromemoria.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/faktapromemoria.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/informationsmaterial.json">
         <dcterms:title xml:lang="sv">Informationsmaterial</dcterms:title>
@@ -414,7 +414,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/informationsmaterial.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/informationsmaterial.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/internationella-mr-granskningar-av-sverige.json">
         <dcterms:title xml:lang="sv">Internationella MR-granskningar av Sverige</dcterms:title>
@@ -425,7 +425,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/internationella-mr-granskningar-av-sverige.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/internationella-mr-granskningar-av-sverige.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/kommenterade-dagordningar.json">
         <dcterms:title xml:lang="sv">Kommenterade Dagordningar</dcterms:title>
@@ -436,7 +436,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/kommenterade-dagordningar.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/kommenterade-dagordningar.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/rapporter.json">
         <dcterms:title xml:lang="sv">Rapporter</dcterms:title>
@@ -447,7 +447,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/rapporter.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/rapporter.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/remisser.json">
         <dcterms:title xml:lang="sv">Remisser</dcterms:title>
@@ -458,7 +458,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/remisser.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/remisser.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/regeringsuppdrag.json">
         <dcterms:title xml:lang="sv">Regeringsuppdrag</dcterms:title>
@@ -469,7 +469,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/regeringsuppdrag.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/regeringsuppdrag.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/regeringsarenden.json">
         <dcterms:title xml:lang="sv">Regeringsärenden</dcterms:title>
@@ -480,7 +480,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/regeringsarenden.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/regeringsarenden.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/sakrad.json">
         <dcterms:title xml:lang="sv">Säkrad</dcterms:title>
@@ -491,7 +491,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/sakrad.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/sakrad.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/strategier-for-internationellt-bistand.json">
         <dcterms:title xml:lang="sv">Strategier för Internationellt Bistånd</dcterms:title>
@@ -502,7 +502,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/strategier-for-internationellt-bistand.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/strategier-for-internationellt-bistand.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/overenskommelser-och-avtal.json">
         <dcterms:title xml:lang="sv">Överenskommelser och Avtal</dcterms:title>
@@ -513,7 +513,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/overenskommelser-och-avtal.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/overenskommelser-och-avtal.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/arendeforteckningar.json">
         <dcterms:title xml:lang="sv">ÄrendeFörteckningar</dcterms:title>
@@ -524,7 +524,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/arendeforteckningar.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/arendeforteckningar.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/artiklar.json">
         <dcterms:title xml:lang="sv">Artiklar</dcterms:title>
@@ -535,7 +535,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/artiklar.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/artiklar.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/debattartiklar.json">
         <dcterms:title xml:lang="sv">Debattartiklar</dcterms:title>
@@ -546,7 +546,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/debattartiklar.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/debattartiklar.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/pressmeddelanden.json">
         <dcterms:title xml:lang="sv">Pressmeddelanden</dcterms:title>
@@ -557,7 +557,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/pressmeddelanden.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/pressmeddelanden.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/tal.json">
         <dcterms:title xml:lang="sv">Tal</dcterms:title>
@@ -568,7 +568,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/tal.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/tal.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/ud-avrader.json">
         <dcterms:title xml:lang="sv">UD Avråder</dcterms:title>
@@ -579,7 +579,7 @@
         <dcat:accessURL rdf:resource="https://g0v.se/ud-avrader.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/ud-avrader.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
     <dcat:Distribution rdf:about="https://g0v.se/uttalanden.json">
         <dcterms:title xml:lang="sv">Uttalanden</dcterms:title>
@@ -590,6 +590,6 @@
         <dcat:accessURL rdf:resource="https://g0v.se/uttalanden.json" />
         <dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
         <dcat:downloadURL rdf:resource="https://g0v.se/uttalanden.json" />
-        <dcatap:availability rdf:resource="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL" />
+        <dcatap:availability rdf:resource="http://data.europa.eu/r5r/availability/experimental" />
     </dcat:Distribution>
 </rdf:RDF>
